@@ -1,9 +1,0 @@
-# Заголовки хостинга (Cloudflare Pages / Netlify формат; для другого хостинга — те же значения). REVIEW_SEC R9.
-/*
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://mugzpapozmuryzkfqldr.supabase.co; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' blob: data: https://mugzpapozmuryzkfqldr.supabase.co wss://mugzpapozmuryzkfqldr.supabase.co https://www.gstatic.com https://fonts.gstatic.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
-  X-Content-Type-Options: nosniff
-  X-Frame-Options: DENY
-  Referrer-Policy: strict-origin-when-cross-origin
-  Permissions-Policy: camera=(self), microphone=(), geolocation=(), payment=()
-  Strict-Transport-Security: max-age=31536000; includeSubDomains
-  Cross-Origin-Opener-Policy: same-origin

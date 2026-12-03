@@ -21,10 +21,13 @@
   // заказ: #o= (новые ссылки) или ?o= (старые); без токена в адресе — из сессии вкладки (s.js убирает токен из адреса)
   var hq = new URLSearchParams(location.hash.replace(/^#/, ''));
   var o = (hq.get('o') || q.get('o') || '').trim().toLowerCase(), s = (q.get('s') || '').trim().toLowerCase();
-  if (!o && !s) { try { o = sessionStorage.getItem('aruu_cur_o') || ''; } catch (e) { o = ''; } }
+  // приложение из блоков (конструктор 0.4): ?a=<slug> — конфиг и витрина одним запросом
+  var a = (q.get('a') || '').trim().toLowerCase();
+  if (!o && !s && !a) { try { o = sessionStorage.getItem('aruu_cur_o') || ''; } catch (e) { o = ''; } }
   var fn, k, v;
   if (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(o)) { fn = 'aruu_order_status'; k = 'p_order_id'; v = o; }
   else if (/^[a-z0-9][a-z0-9-]{1,38}[a-z0-9]$/.test(s)) { fn = 'aruu_storefront'; k = 'p_slug'; v = s; }
+  else if (/^[a-z0-9][a-z0-9-]{1,38}[a-z0-9]$/.test(a)) { fn = 'aruu_app_site'; k = 'p_slug'; v = a; }
   if (!fn) return;
   // GET без своих заголовков — «простой» запрос: браузер не тратит лишний круг на OPTIONS
   var url = C.supa + '/rest/v1/rpc/' + fn + '?' + k + '=' + encodeURIComponent(v) + '&apikey=' + C.anon;

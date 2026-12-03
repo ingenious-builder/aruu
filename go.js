@@ -39,11 +39,27 @@
     location.replace(new URL(target, base).href);
     return;
   }
-  var l = document.createElement('link');
-  l.rel = 'preload';
-  l.as = 'script';
-  l.href = 'main.dart.js';
-  document.head.appendChild(l);
+  // perf 03.12: HTML-копия первого экрана (index.html #ob) — когда Flutter покажет знакомство: нет входа в этой вкладке
+  // (сессия Supabase — в sessionStorage, см. session_web.dart) и в адресе ничего, кроме lang/theme
+  try {
+    var plain = !location.hash && Array.from(new URLSearchParams(location.search).keys()).every(function (k) { return k === 'lang' || k === 'theme'; });
+    var authed = false;
+    for (var st of [sessionStorage, localStorage]) for (var i = 0; i < st.length; i++) if (/^sb-.*-auth-token$/.test(st.key(i) || '')) authed = true;
+    if (plain && !authed) document.documentElement.classList.add('ob');
+  } catch (e) {}
+  function pre(href, as, cors) {
+    var l = document.createElement('link');
+    l.rel = 'preload';
+    l.as = as;
+    l.href = href;
+    if (cors) l.crossOrigin = 'anonymous';
+    document.head.appendChild(l);
+  }
+  pre('main.dart.js', 'script');
+  // шрифты и манифесты Flutter качает только после запуска main.dart.js — заранее, параллельно (fetch, тот же режим cors)
+  ['assets/FontManifest.json', 'assets/AssetManifest.bin.json', 'assets/fonts/MaterialIcons-Regular.otf', 'assets/assets/fonts/Inter-Regular.ttf',
+    'assets/assets/fonts/Inter-Medium.ttf', 'assets/assets/fonts/Inter-SemiBold.ttf', 'assets/assets/fonts/InterTight-SemiBold.ttf',
+    'assets/assets/fonts/InterTight-Bold.ttf', 'assets/assets/fonts/RobotoStub.ttf'].forEach(function (u) { pre(u, 'fetch', true); });
   var sc = document.createElement('script');
   sc.src = 'flutter_bootstrap.js';
   sc.async = true;

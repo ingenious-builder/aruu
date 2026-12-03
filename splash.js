@@ -22,6 +22,11 @@
     m.style.cssText = 'margin-top:14px;font:500 15px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;opacity:.7;color:' + getComputedStyle(s.querySelector('.w')).color;
     s.appendChild(m);
   }
+  // кыргызский ?lang=ky — тексты HTML-копии первого экрана (#ob, data-ky)
+  if (/[?&]lang=ky/.test(location.search)) {
+    var ks = s.querySelectorAll('[data-ky]');
+    for (var i = 0; i < ks.length; i++) ks[i].textContent = ks[i].getAttribute('data-ky');
+  }
   function hide() {
     if (!s) return;
     s.classList.add('done');
@@ -30,5 +35,5 @@
     setTimeout(function () { el.remove(); }, 320);
   }
   window.addEventListener('flutter-first-frame', hide);
-  setTimeout(hide, 20000); // страховка
+  setTimeout(hide, 90000); // страховка (на 3G первый кадр Flutter ~20 с — раньше заставка уходила в пустоту)
 })();

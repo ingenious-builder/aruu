@@ -7,6 +7,14 @@
 (function () {
   // адрес и anon-ключ Supabase задаёт boot.js (те же, что lib/data/supa.dart); в рамке boot.js страницу уже остановил
   if (window.__aruuFramed || !window.ARUU) return;
+  // ?a=<slug> — приложение из блоков (конструктор 0.4): рисует a.js по схеме v2, витрина ниже не нужна
+  if (/^[a-z0-9-]{3,40}$/.test((new URLSearchParams(location.search).get('a') || '').trim().toLowerCase())) {
+    document.documentElement.setAttribute('data-app', '');
+    var sc = document.querySelector('link[href="s.css"]'); if (sc) sc.remove(); // стили витрины не нужны — свои в a.css
+    var ac = document.createElement('link'); ac.rel = 'stylesheet'; ac.href = 'a.css'; document.head.appendChild(ac);
+    var aj = document.createElement('script'); aj.src = 'a.js'; document.head.appendChild(aj);
+    return;
+  }
   var SUPA = window.ARUU.supa, ANON = window.ARUU.anon;
   var UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
   var SLUG = /^[a-z0-9][a-z0-9-]{1,38}[a-z0-9]$/;
@@ -49,7 +57,17 @@
       headers: { apikey: ANON, Authorization: 'Bearer ' + ANON, 'Content-Type': 'application/json' },
       body: JSON.stringify(body),
     }).then(parse, net);
-  }
+  }  // ── метка источника (?utm_source=…&utm_medium=… или ?src=…): переход на витрину и источник заказа — для «Откуда заказы» ──
+  var ADSRC = (function () {
+    var clean = function (x) { return String(x || '').toLowerCase().replace(/[^a-z0-9_-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 24); };
+    var a = clean(Q.get('utm_source') || Q.get('src')), m = clean(Q.get('utm_medium'));
+    var v = a ? (m ? a + '-' + m : a).slice(0, 40) : '';
+    try { if (slug && v) sessionStorage.setItem('aruu_src_' + slug, v); else if (slug) v = sessionStorage.getItem('aruu_src_' + slug) || ''; } catch (e) {}
+    if (!/^[a-z0-9][a-z0-9_-]{1,39}$/.test(v)) return '';
+    if (slug && (Q.get('utm_source') || Q.get('src'))) rpcPost('aruu_ads_hit', { p_slug: slug, p_src: v }).catch(function () {});
+    return v;
+  })();
+
   // первый запрос уже отправил boot.js — берём его ответ, если он про то же самое
   var early = window.ARUU.first, firstKey = token ? 'aruu_order_status:' + token : slug ? 'aruu_storefront:' + slug : '';
   var first = !firstKey ? null : early && early.key === firstKey ? early.res.then(parse, net)
@@ -946,6 +964,7 @@
       rpcPost('aruu_place_order', body).then(function (r) {
         if (!r || r.ok !== true) throw new ApiErr(r && r.error);
         var tk = str(r.track || r.order_id);
+        if (ADSRC && UUID.test(tk)) rpcPost('aruu_ads_mark_order', { p_token: tk, p_src: ADSRC }).catch(function () {});
         rememberOrder(tk, S.b.slug, int(r.number));
         lsSet('aruu_remember', rem.checked ? '1' : null);
         lsSet('aruu_name', rem.checked ? name.value.trim() : null);

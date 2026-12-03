@@ -13,6 +13,15 @@
     s.style.background = bg;
     s.querySelector('.w').style.color = dark ? '#ECEFEA' : '#1F2421';
   }
+  // витрина по ?s=slug: человек должен понять, что попал куда надо, пока грузится Flutter
+  if (/[?&]s=[^&]/.test(location.search)) {
+    var ky = /^ky/i.test(navigator.language || '');
+    var m = document.createElement('div');
+    m.className = 'm';
+    m.textContent = ky ? 'Меню жүктөлүүдө…' : 'Загружаем меню…';
+    m.style.cssText = 'margin-top:14px;font:500 15px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;opacity:.7;color:' + getComputedStyle(s.querySelector('.w')).color;
+    s.appendChild(m);
+  }
   function hide() {
     if (!s) return;
     s.classList.add('done');

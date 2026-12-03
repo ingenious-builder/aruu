@@ -1,8 +1,8 @@
 {
     "name": "ARUU — витрина и заказы",
     "short_name": "ARUU",
-    "start_url": ".",
-    "scope": ".",
+    "start_url": "/aruu/",
+    "scope": "/aruu/",
     "display": "standalone",
     "background_color": "#F3F3EF",
     "theme_color": "#0F8A62",
@@ -32,5 +32,11 @@
             "type": "image/png",
             "purpose": "maskable"
         }
+    ],
+    "id": "/aruu/",
+    "lang": "ru",
+    "categories": [
+        "business",
+        "shopping"
     ]
 }

@@ -17,8 +17,10 @@
   <base href="/aruu/">
 
   <meta charset="UTF-8">
+  <!-- Первым скриптом: защита от встраивания в рамку (кликджекинг). frame-ancestors на GitHub Pages не задать. -->
+  <script src="frame.js"></script>
   <!-- CSP (REVIEW_SEC R9). Flutter web: canvaskit/skwasm (wasm-unsafe-eval, gstatic), шрифты fonts.gstatic.com,
-       Supabase (REST/Storage/Realtime). frame-ancestors в meta не работает — он в заголовках хостинга (web/_headers).
+       Supabase (REST/Storage/Realtime). frame-ancestors в meta не работает — он в заголовках хостинга (web/_headers), а на GitHub Pages их нет: от рамки защищает frame.js.
        Встроенных скриптов нет: заставку убирает splash.js (script-src 'self'). -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://mugzpapozmuryzkfqldr.supabase.co; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' blob: data: https://mugzpapozmuryzkfqldr.supabase.co wss://mugzpapozmuryzkfqldr.supabase.co https://www.gstatic.com https://fonts.gstatic.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -82,6 +84,7 @@
   </div>
   <script src="splash.js" defer></script>
   <script src="push.js"></script>
+  <script src="install.js"></script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader

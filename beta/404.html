@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/aruu/beta/">
+
+  <meta charset="UTF-8">
+  <!-- Первым скриптом: защита от встраивания в рамку (кликджекинг). frame-ancestors на GitHub Pages не задать. -->
+  <script src="frame.js"></script>
+  <!-- Вторым: покупатель по старой ссылке (?s=, ?o=, /aruu/<slug>) — сразу на лёгкую витрину s/, без загрузки Flutter.
+       Иначе go.js сам подключает main.dart.js (preload) и flutter_bootstrap.js. -->
+  <script src="go.js"></script>
+  <!-- CSP (REVIEW_SEC R9). Flutter web: canvaskit/skwasm (wasm-unsafe-eval, gstatic), шрифты fonts.gstatic.com,
+       Supabase (REST/Storage/Realtime). frame-ancestors в meta не работает — он в заголовках хостинга (web/_headers), а на GitHub Pages их нет: от рамки защищает frame.js.
+       Встроенных скриптов нет: заставку убирает splash.js (script-src 'self'). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://mugzpapozmuryzkfqldr.supabase.co; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' blob: data: https://mugzpapozmuryzkfqldr.supabase.co wss://mugzpapozmuryzkfqldr.supabase.co https://www.gstatic.com https://fonts.gstatic.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="theme-color" content="#F3F3EF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1311" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="ARUU: витрина, каталог, AI-фото и заказы для малого бизнеса Бишкека">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ARUU — витрина и заказы для бизнеса">
+  <meta property="og:description" content="Витрина, каталог, AI-фото и заказы для малого бизнеса Бишкека">
+  <meta property="og:image" content="https://ingenious-builder.github.io/aruu/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://ingenious-builder.github.io/aruu/og.png">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="ARUU">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>ARUU — витрина и заказы для бизнеса</title>
+  <link rel="manifest" href="manifest.json">
+  <!-- main.dart.js (preload) и flutter_bootstrap.js подключает go.js — только если это не покупатель по ссылке витрины;
+       соединение с сервером движка (CanvasKit) открывается заранее -->
+  <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+  <!-- Заставка до первого кадра Flutter: фон приложения, знак ARUU, словесный знак и бегущая полоска.
+       Светлая/тёмная — по теме телефона. -->
+  <style>
+    html, body { margin: 0; height: 100%; background: #F3F3EF; }
+    #splash { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+              background: #F3F3EF; transition: opacity .28s ease-out; z-index: 10; }
+    #splash img { width: 88px; height: 88px; border-radius: 21px; box-shadow: 0 14px 32px rgba(12, 125, 88, .22); }
+    #splash .w { margin-top: 22px; font: 500 19px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+                 letter-spacing: 8px; padding-left: 8px; color: #1F2421; }
+    #splash .bar { margin-top: 26px; width: 120px; height: 3px; border-radius: 2px; background: rgba(12, 125, 88, .14); overflow: hidden; }
+    #splash .bar i { display: block; width: 40%; height: 100%; border-radius: 2px; background: #0C7D58;
+                     animation: run 1.15s cubic-bezier(.45, 0, .25, 1) infinite; }
+    @keyframes run { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+    #splash.done { opacity: 0; pointer-events: none; }
+    @media (prefers-color-scheme: dark) {
+      html, body, #splash { background: #0F1311; }
+      #splash .w { color: #ECEFEA; }
+      #splash .bar { background: rgba(52, 184, 136, .18); }
+      #splash .bar i { background: #34B888; }
+      #splash img { box-shadow: none; }
+    }
+    @media (prefers-reduced-motion: reduce) { #splash .bar i { animation: none; width: 100%; opacity: .5; } }
+  </style>
+</head>
+<body>
+  <div id="splash" role="progressbar" aria-label="ARUU загружается">
+    <img alt="" src="data:image/webp;base64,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">
+    <div class="w">ARUU</div>
+    <div class="bar"><i></i></div>
+  </div>
+  <script src="splash.js" defer></script>
+  <script src="push.js"></script>
+  <script src="install.js"></script>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <!-- flutter_bootstrap.js подключает go.js (async) -->
+</body>
+</html>

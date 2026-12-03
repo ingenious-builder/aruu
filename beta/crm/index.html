@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<!-- Отдельный адрес CRM: /aruu/crm/?b=<slug> → кабинет ARUU с ?crm=<slug>: после входа (владелец или мастер) сразу «моя CRM».
+     Свой скрипт без встроенного кода (CSP), slug проверяется белым списком символов. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>CRM — ARUU</title>
+<script src="crm.js"></script>
+</head>
+<body>
+<noscript>Чтобы открыть CRM, включите JavaScript.</noscript>
+</body>
+</html>

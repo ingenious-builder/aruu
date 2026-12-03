@@ -7,6 +7,14 @@
 (function () {
   // адрес и anon-ключ Supabase задаёт boot.js (те же, что lib/data/supa.dart); в рамке boot.js страницу уже остановил
   if (window.__aruuFramed || !window.ARUU) return;
+  // ?w=<slug> — сайт бизнеса (конструктор «Сайт»): рисует w.js по схеме сайта v1; ?w=_p — предпросмотр внутри редактора
+  if (/^([a-z0-9-]{3,40}|_p)$/.test((new URLSearchParams(location.search).get('w') || '').trim().toLowerCase())) {
+    document.documentElement.setAttribute('data-site', '');
+    var sc0 = document.querySelector('link[href="s.css"]'); if (sc0) sc0.remove();
+    var wc = document.createElement('link'); wc.rel = 'stylesheet'; wc.href = 'w.css'; document.head.appendChild(wc);
+    var wj = document.createElement('script'); wj.src = 'w.js'; document.head.appendChild(wj);
+    return;
+  }
   // ?a=<slug> — приложение из блоков (конструктор 0.4): рисует a.js по схеме v2, витрина ниже не нужна
   if (/^[a-z0-9-]{3,40}$/.test((new URLSearchParams(location.search).get('a') || '').trim().toLowerCase())) {
     document.documentElement.setAttribute('data-app', '');

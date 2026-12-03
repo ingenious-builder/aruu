@@ -54,6 +54,14 @@
       return j;
     });
   }
+  // Чтение (aruu_crm_public, aruu_crm_slots — все параметры строки): «простой» POST без своих заголовков —
+  // форма и apikey в адресе, браузер не тратит лишний круг на OPTIONS (на 3G это ~0,5–1 с). Запись — как раньше, JSON.
+  function read(fn, body) {
+    var f = new URLSearchParams();
+    Object.keys(body).forEach(function (k) { f.append(k, body[k]); });
+    return fetch(SUPA + '/rest/v1/rpc/' + fn + '?apikey=' + ANON, { method: 'POST', credentials: 'omit', cache: 'no-store', body: f })
+      .then(parse, function () { throw new Error('NET'); });
+  }
   function rpc(fn, body) {
     return fetch(SUPA + '/rest/v1/rpc/' + fn, {
       method: 'POST', credentials: 'omit', cache: 'no-store',
@@ -167,7 +175,7 @@
     if (!S.svc || !S.date) return;
     var want = S.date;
     S.slots = null;
-    rpc('aruu_crm_slots', { p_slug: slug, p_service: S.svc.id, p_date: S.date }).then(function (r) {
+    read('aruu_crm_slots', { p_slug: slug, p_service: S.svc.id, p_date: S.date }).then(function (r) {
       if (S.date !== want) return;
       S.slots = r.slots || []; if (S.step === 2) render();
     }, function (e) { S.slots = []; toast(ERR[e.message] || t('Нет связи. Повторите.')); if (S.step === 2) render(); });
@@ -271,8 +279,22 @@
     app.appendChild(box);
   }
 
+  // цвет бизнеса из настроек CRM (оттенок 0–360) — как в самой CRM; нет — фирменный ARUU
+  function brand(h) {
+    if (typeof h !== 'number' || !isFinite(h) || h < 0 || h > 360) return;
+    var dark = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches, r = document.documentElement.style;
+    function c(s, l) { return 'hsl(' + Math.round(h) + ' ' + s + '% ' + l + '%)'; }
+    r.setProperty('--primary', dark ? c(50, 55) : c(62, 36));
+    r.setProperty('--on-primary', '#FFFFFF');
+    r.setProperty('--primary-ink', dark ? c(60, 72) : c(62, 30));
+    r.setProperty('--primary-soft', dark ? c(45, 20) : c(55, 92));
+    r.setProperty('--hero-top', dark ? c(55, 32) : c(60, 34));
+    r.setProperty('--hero-bottom', dark ? c(55, 20) : c(60, 22));
+    var m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute('content', dark ? c(55, 20) : c(60, 34));
+  }
+
   if (!/^[a-z0-9][a-z0-9-]{1,38}[a-z0-9]$/.test(slug)) { fail('CRM_OFF'); return; }
-  rpc('aruu_crm_public', { p_slug: slug }).then(function (d) {
-    S.b = d; document.title = t('Запись — ') + d.business.name; render();
+  read('aruu_crm_public', { p_slug: slug }).then(function (d) {
+    S.b = d; document.title = t('Запись — ') + d.business.name; brand(d.business.hue); render();
   }, function (e) { fail(e.message); });
 })();

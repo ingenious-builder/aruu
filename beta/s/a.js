@@ -31,6 +31,12 @@
       return j;
     }, function () { throw 'NET'; });
   }
+  // чтение со строковыми параметрами — «простой» POST (форма, apikey в адресе): без лишнего круга OPTIONS
+  function read(fn, body) {
+    var f = new URLSearchParams();
+    Object.keys(body).forEach(function (k) { f.append(k, body[k]); });
+    return fetch(SUPA + '/rest/v1/rpc/' + fn + '?apikey=' + ANON, { method: 'POST', credentials: 'omit', body: f }).then(parse, function () { throw 'NET'; });
+  }
   function rpc(fn, body) {
     return fetch(SUPA + '/rest/v1/rpc/' + fn, { method: 'POST', credentials: 'omit', headers: { apikey: ANON, Authorization: 'Bearer ' + ANON, 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
       .then(parse, function () { throw 'NET'; });
@@ -57,7 +63,10 @@
   function s(v, max) { return typeof v === 'string' ? v.slice(0, max || 300) : ''; }
   var MON = ['янв', 'фев', 'мар', 'апр', 'мая', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'], WD = ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'];
   function ymd(d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
-  function img(p) { return typeof p === 'string' && /^[0-9a-f-]{36}\/(pub\/)?[\w.-]+$/.test(p) && p.indexOf('..') < 0 ? SUPA + '/storage/v1/object/public/aruu-public/' + p : null; }
+  function img(p) {
+    if (typeof p === 'string' && /^demo\/[a-z0-9_]{1,40}$/.test(p)) return new URL('../assets/assets/' + p + '.webp', location.href).href; // фото-пример шаблона (app/assets/demo)
+    return typeof p === 'string' && /^[0-9a-f-]{36}\/(pub\/)?[\w.-]+$/.test(p) && p.indexOf('..') < 0 ? SUPA + '/storage/v1/object/public/aruu-public/' + p : null;
+  }
 
   // ── цвета: та же формула, что SitePalette (site.dart) ──
   var PRESET_BG = { coffee: '#FBF5EC', rose: '#FFF5F8', mint: '#F2FBF7', mono: '#FFFFFF' };
@@ -92,7 +101,21 @@
     if (k === 'gis' && URLRE.test(v) && /^https?:\/\/(www\.)?2gis\.(kg|ru|kz)\//.test(v)) return v.replace(/^http:/, 'https:');
     return null;
   }
-  var CICON = { wa: '💬', tg: '✈️', tel: '📞', ig: '📷', web: '🌐', gis: '🗺️' };
+  // значки кнопок связи — те же Material-значки, что в приложении (kContactIcons в blocks.dart), а не эмодзи
+  var CICON = {
+    wa: 'M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z',
+    tg: 'M2.01 21L23 12 2.01 3 2 10l15 2-15 2z',
+    tel: 'M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z',
+    ig: 'M12 15.2a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4zM9 2 7.17 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2h-3.17L15 2H9zm3 15c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z',
+    web: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14A8.2 8.2 0 0 1 4 12c0-.69.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2s.06 1.34.14 2H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66c-.09-.66-.16-1.32-.16-2s.07-1.35.16-2h4.68c.09.65.16 1.32.16 2s-.07 1.34-.16 2zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14c.08-.66.14-1.32.14-2s-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2h-3.38z',
+    gis: 'M20.5 3l-.16.03L15 5.1 9 3 3.36 4.9c-.21.07-.36.25-.36.48V20.5c0 .28.22.5.5.5l.16-.03L9 18.9l6 2.1 5.64-1.9c.21-.07.36-.25.36-.48V3.5c0-.28-.22-.5-.5-.5zM15 19l-6-2.11V5l6 2.11V19z',
+    clock: 'M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z'
+  };
+  function cIcon(k, size) {
+    var NS = 'http://www.w3.org/2000/svg', sv = document.createElementNS(NS, 'svg'), p = document.createElementNS(NS, 'path');
+    sv.setAttribute('viewBox', '0 0 24 24'); sv.setAttribute('width', String(size || 20)); sv.setAttribute('height', String(size || 20)); sv.setAttribute('aria-hidden', 'true');
+    p.setAttribute('d', CICON[k] || CICON.web); p.setAttribute('fill', 'currentColor'); sv.appendChild(p); return sv;
+  }
   // значки вкладок — контуры Material (как в APK), рисуем SVG через DOM
   var PICON = {
     home: 'M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z', list: 'M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z',
@@ -148,10 +171,10 @@
   var B = {
     hero: function (b) {
       var bz = biz(), title = s(P(b, 'title', S.cfg.name), 60), sub = s(P(b, 'text', S.cfg.tagline || ''), 160), style = P(b, 'style', 'cover');
-      var logo = P(b, 'logo', true) !== false ? img(bz.logo_path) : null, cover = P(b, 'cover', true) !== false ? img(bz.cover_path) : null;
+      var logo = P(b, 'logo', true) !== false ? img(bz.logo_path) : null, cover = P(b, 'img', '') ? img(P(b, 'img', '')) : (P(b, 'cover', true) !== false ? img(bz.cover_path) : null);
       var lg = P(b, 'logo', true) !== false ? h('div', { class: 'logo' }, [logo ? h('img', { src: logo, alt: '' }) : h('span', { text: (title.charAt(0) || 'A').toUpperCase() })]) : null;
       var hours = bz.theme && typeof bz.theme.hours === 'string' ? s(bz.theme.hours, 120) : '';
-      if (style === 'cover') return h('section', { class: 'hero' }, [cover ? h('img', { class: 'cv', src: cover, alt: '' }) : null, h('div', { class: 'shade' }), h('div', { class: 'hin' }, [lg, h('div', {}, [h('h1', { text: title }), sub ? h('p', { text: sub }) : null, hours ? h('small', { text: '🕘 ' + hours }) : null])])]);
+      if (style === 'cover') return h('section', { class: 'hero' }, [cover ? h('img', { class: 'cv', src: cover, alt: '' }) : null, h('div', { class: 'shade' }), h('div', { class: 'hin' }, [lg, h('div', {}, [h('h1', { text: title }), sub ? h('p', { text: sub }) : null, hours ? h('small', { class: 'hrs' }, [cIcon('clock', 14), document.createTextNode(' ' + hours)]) : null])])]);
       return h('section', { class: 'card herocard' + (style === 'center' ? ' center' : '') }, [cover ? h('img', { class: 'cv2', src: cover, alt: '' }) : null, h('div', { class: 'hrow' }, [lg, h('h1', { text: title })]), sub ? h('p', { text: sub }) : null]);
     },
     catalog: function (b) {
@@ -163,7 +186,7 @@
       var search = P(b, 'search', true) !== false ? h('input', { class: 'search', type: 'search', placeholder: 'Поиск', value: st.q, on: { input: function (e) { st.q = e.target.value; clearTimeout(st.t); st.t = setTimeout(render, 250); } } }) : null;
       return h('section', {}, [head(P(b, 'title', '')), search,
         P(b, 'cats', true) !== false && cats.length > 1 ? h('div', { class: 'chips' }, [null].concat(cats).map(function (c) { return h('button', { class: 'chip' + ((c ? c.id : null) === st.cat ? ' on' : ''), text: c ? s(c.title, 60) : 'Все', on: { click: function () { st.cat = c ? c.id : null; render(); } } }); })) : null,
-        list.length ? null : h('p', { class: 'muted pad', text: 'Пока пусто' }),
+        list.length ? null : h('p', { class: 'muted pad', text: items().length ? 'Ничего не найдено' : 'Каталог скоро появится' }),
         h('div', { class: grid ? 'grid' : 'list' }, list.map(function (p) {
           var old = Number(p.old_price) > Number(p.price);
           return h('div', { class: 'item card' }, [pic(p), h('div', { class: 'ib' }, [h('div', { class: 'it', text: s(p.title, 120) }), !grid && p.description ? h('div', { class: 'id', text: s(p.description, 200) }) : null,
@@ -191,7 +214,7 @@
       else { var m = function (x) { return (+x.slice(0, 2)) * 60 + (+x.slice(3)); }, f = m(P(b, 'from', '09:00')), to = m(P(b, 'to', '19:00')), step = Math.max(15, Math.min(240, P(b, 'step', 60) | 0)); for (var x = f; x + step <= to; x += step) times.push(('0' + (x / 60 | 0)).slice(-2) + ':' + ('0' + x % 60).slice(-2)); }
       function pickDay(d) {
         st.day = d; st.time = null;
-        if (crm && st.svc) { st.slots = null; st.loading = true; render(); rpc('aruu_crm_slots', { p_slug: slug, p_service: st.svc, p_date: ymd(d) }).then(function (j) { st.slots = (j && j.slots || []).filter(function (x) { return typeof x === 'string'; }); }, function () { st.slots = []; }).then(function () { st.loading = false; render(); }); }
+        if (crm && st.svc) { st.slots = null; st.loading = true; render(); read('aruu_crm_slots', { p_slug: slug, p_service: st.svc, p_date: ymd(d) }).then(function (j) { st.slots = (j && j.slots || []).filter(function (x) { return typeof x === 'string'; }); }, function () { st.slots = []; }).then(function () { st.loading = false; render(); }); }
         else render();
       }
       var masters = (P(b, 'masters', []) || []).filter(function (x) { return typeof x === 'string'; });
@@ -306,7 +329,7 @@
     buttons: function (b) {
       var its = (P(b, 'items', []) || []).filter(function (x) { return x && contact(x.k, x.v); });
       if (!its.length) return null;
-      return h('section', {}, [head(P(b, 'title', '')), h('div', { class: 'btns' }, its.map(function (x, i) { var u = contact(x.k, x.v); return h('a', { class: 'cbtn' + (i ? '' : ' main'), href: u, target: u.indexOf('tel:') === 0 ? null : '_blank', rel: 'noopener' }, [h('i', { text: CICON[x.k] || '🔗' }), h('span', { text: s(x.l, 24) || s(x.v, 40) })]); }))]);
+      return h('section', {}, [head(P(b, 'title', '')), h('div', { class: 'btns' }, its.map(function (x, i) { var u = contact(x.k, x.v); return h('a', { class: 'cbtn' + (i ? '' : ' main'), href: u, target: u.indexOf('tel:') === 0 ? null : '_blank', rel: 'noopener' }, [h('i', {}, [cIcon(x.k, 19)]), h('span', { text: s(x.l, 24) || s(x.v, 40) })]); }))]);
     },
     faq: function (b) {
       var its = (P(b, 'items', []) || []).filter(function (x) { return x && typeof x === 'object'; });
@@ -342,13 +365,13 @@
   function fail(code) { app.textContent = ''; app.removeAttribute('aria-busy'); app.appendChild(h('div', { class: 'empty' }, [h('h2', { text: err(code) }), h('p', { text: 'Проверьте ссылку или откройте позже' })])); }
 
   if (!slug) return fail('BUSINESS_NOT_FOUND');
-  var first = window.ARUU.first && window.ARUU.first.key === 'aruu_app_site:' + slug ? window.ARUU.first.res.then(parse, function () { throw 'NET'; }).catch(function () { return rpc('aruu_app_site', { p_slug: slug }); }) : rpc('aruu_app_site', { p_slug: slug });
+  var first = window.ARUU.first && window.ARUU.first.key === 'aruu_app_site:' + slug ? window.ARUU.first.res.then(parse, function () { throw 'NET'; }).catch(function () { return read('aruu_app_site', { p_slug: slug }); }) : rpc('aruu_app_site', { p_slug: slug });
   first.then(function (j) {
     if (!j || !j.ok || !j.config || !Array.isArray(j.config.pages)) throw 'SITE_NOT_FOUND';
     S.cfg = j.config; S.store = j.store && j.store.business ? j.store : { business: {}, products: [], categories: [] };
     document.title = s(S.cfg.name, 30) || 'ARUU';
     applyTheme(S.cfg.theme || {});
     var needCrm = blocksAll().some(function (b) { return b.type === 'booking' || b.type === 'prices'; });
-    return needCrm ? rpc('aruu_crm_public', { p_slug: slug }).then(function (c) { S.crm = c && c.ok && Array.isArray(c.services) && c.services.length ? c : null; }, function () { S.crm = null; }) : null;
+    return needCrm ? read('aruu_crm_public', { p_slug: slug }).then(function (c) { S.crm = c && c.ok && Array.isArray(c.services) && c.services.length ? c : null; }, function () { S.crm = null; }) : null;
   }).then(function () { render(); }, function (e) { fail(typeof e === 'string' ? e : 'BAD'); });
 })();

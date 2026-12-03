@@ -70,23 +70,29 @@
 
   // ── цвета: та же формула, что SitePalette (site.dart) ──
   var PRESET_BG = { coffee: '#FBF5EC', rose: '#FFF5F8', mint: '#F2FBF7', mono: '#FFFFFF' };
+  var FONTS = ['sans', 'serif', 'rounded', 'condensed', 'onest', 'mont', 'play'];
   function rgb(x) { return /^#[0-9A-Fa-f]{6}$/.test(x || '') ? [parseInt(x.slice(1, 3), 16), parseInt(x.slice(3, 5), 16), parseInt(x.slice(5, 7), 16)] : null; }
   function hex(c) { return '#' + c.map(function (v) { return ('0' + Math.round(v).toString(16)).slice(-2); }).join(''); }
   function mix(a, b, t) { return [0, 1, 2].map(function (i) { return a[i] + (b[i] - a[i]) * t; }); }
   function lum(c) { var f = c.map(function (v) { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }); return 0.2126 * f[0] + 0.7152 * f[1] + 0.0722 * f[2]; }
   function applyTheme(t) {
     var pr = rgb(t.primary) || [14, 124, 102], ac = rgb(t.accent) || [242, 179, 61], dark = t.mode === 'dark';
-    var bg = dark ? mix(rgb('#0F1113'), pr, 0.05) : (PRESET_BG[t.preset] ? rgb(PRESET_BG[t.preset]) : mix(rgb('#F7F7F5'), pr, 0.035));
+    var own = rgb(t.bg); if (own && (lum(own) < 0.2) !== dark) own = null; // свой фон палитры — только если подходит режиму
+    var bg = own || (dark ? mix(rgb('#0F1113'), pr, 0.05) : (PRESET_BG[t.preset] ? rgb(PRESET_BG[t.preset]) : mix(rgb('#F7F7F5'), pr, 0.035)));
     var prim = dark && lum(pr) < 0.18 ? mix(pr, [255, 255, 255], 0.45) : pr;
     var v = {
-      '--bg': hex(bg), '--sf': dark ? hex(mix(rgb('#1A1D21'), pr, 0.04)) : '#ffffff', '--ink': dark ? '#F3F1EE' : '#15171A', '--ink2': dark ? '#A3A6AB' : '#6B7079',
-      '--line': dark ? '#2A2E33' : hex(mix(rgb('#E6E7EA'), pr, 0.06)), '--pr': hex(prim), '--on': lum(prim) > 0.45 ? '#111111' : '#ffffff', '--ac': hex(ac),
+      '--bg': hex(bg), '--sf': dark ? hex(own ? mix(own, [255, 255, 255], 0.06) : mix(rgb('#1A1D21'), pr, 0.04)) : '#ffffff', '--ink': dark ? '#F3F1EE' : '#15171A', '--ink2': dark ? '#A3A6AB' : '#6B7079',
+      '--line': dark ? '#2A2E33' : hex(mix(rgb('#E6E7EA'), pr, 0.06)), '--pr': hex(prim), '--on': lum(prim) > 0.45 ? '#111111' : '#ffffff', '--ac': hex(ac), '--pi': dark ? '#ffffff' : hex(prim),
       '--soft': hex(mix(prim, dark ? [0, 0, 0] : [255, 255, 255], dark ? 0.72 : 0.88)), '--r': Math.max(0, Math.min(28, t.radius | 0)) + 'px', '--field': dark ? '#23272C' : '#F6F6F4'
     };
-    var st = document.documentElement.style;
+    var st = document.documentElement.style, el = document.documentElement;
     for (var k in v) st.setProperty(k, v[k]);
-    document.documentElement.setAttribute('data-font', ['serif', 'rounded', 'condensed'].indexOf(t.font) >= 0 ? t.font : 'sans');
-    document.documentElement.setAttribute('data-mode', dark ? 'dark' : 'light');
+    var font = FONTS.indexOf(t.font) >= 0 ? t.font : 'sans';
+    el.setAttribute('data-font', font);
+    el.setAttribute('data-head', FONTS.indexOf(t.head) >= 0 ? t.head : font);
+    el.setAttribute('data-btn', ['soft', 'outline', 'pill'].indexOf(t.btn) >= 0 ? t.btn : 'fill');
+    el.setAttribute('data-icons', ['outlined', 'sharp'].indexOf(t.icons) >= 0 ? t.icons : 'rounded');
+    el.setAttribute('data-mode', dark ? 'dark' : 'light');
   }
 
   // ── ссылки кнопок: зеркало contactUri (blocks.dart) ──
@@ -113,7 +119,7 @@
   };
   function cIcon(k, size) {
     var NS = 'http://www.w3.org/2000/svg', sv = document.createElementNS(NS, 'svg'), p = document.createElementNS(NS, 'path');
-    sv.setAttribute('viewBox', '0 0 24 24'); sv.setAttribute('width', String(size || 20)); sv.setAttribute('height', String(size || 20)); sv.setAttribute('aria-hidden', 'true');
+    sv.setAttribute('class', 'ic'); sv.setAttribute('viewBox', '0 0 24 24'); sv.setAttribute('width', String(size || 20)); sv.setAttribute('height', String(size || 20)); sv.setAttribute('aria-hidden', 'true');
     p.setAttribute('d', CICON[k] || CICON.web); p.setAttribute('fill', 'currentColor'); sv.appendChild(p); return sv;
   }
   // значки вкладок — контуры Material (как в APK), рисуем SVG через DOM
@@ -128,14 +134,57 @@
     gift: 'M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm0 13H4v-2h16v2zm0-5H4V8h16v6z',
     chat: 'M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z'
   };
-  function svgIcon(name) {
+  var XI = {
+    grid: 'M3 3v8h8V3H3zm6 6H5V5h4v4zm-6 4v8h8v-8H3zm6 6H5v-4h4v4zm4-16v8h8V3h-8zm6 6h-4V5h4v4zm-6 4v8h8v-8h-8zm6 6h-4v-4h4v4z',
+    tag: 'M21.41 11.58l-9-9C12.05 2.22 11.55 2 11 2H4c-1.1 0-2 .9-2 2v7c0 .55.22 1.05.59 1.42l9 9c.36.36.86.58 1.41.58.55 0 1.05-.22 1.41-.59l7-7c.37-.36.59-.86.59-1.41 0-.55-.23-1.06-.59-1.42zM5.5 7C4.67 7 4 6.33 4 5.5S4.67 4 5.5 4 7 4.67 7 5.5 6.33 7 5.5 7z',
+    pin: 'M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z',
+    person: 'M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z',
+    coffee: 'M18.5 3H6c-1.1 0-2 .9-2 2v5.71c0 3.83 2.95 7.18 6.78 7.29 3.96.12 7.22-3.06 7.22-7v-1h.5c1.93 0 3.5-1.57 3.5-3.5S20.43 3 18.5 3zM16 5v3H6V5h10zm2.5 5H18V5h.5c.83 0 1.5.67 1.5 1.5S19.33 10 18.5 10zM4 19h16v2H4z',
+    cut: 'M9.64 7.64c.23-.5.36-1.05.36-1.64 0-2.21-1.79-4-4-4S2 3.79 2 6s1.79 4 4 4c.59 0 1.14-.13 1.64-.36L10 12l-2.36 2.36C7.14 14.13 6.59 14 6 14c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4c0-.59-.13-1.14-.36-1.64L12 14l7 7h3v-1L9.64 7.64zM6 8c-1.1 0-2-.89-2-2s.9-2 2-2 2 .89 2 2-.9 2-2 2zm0 12c-1.1 0-2-.89-2-2s.9-2 2-2 2 .89 2 2-.9 2-2 2zm6-7.5c-.28 0-.5-.22-.5-.5s.22-.5.5-.5.5.22.5.5-.22.5-.5.5zM19 3l-6 6 2 2 7-7V3z',
+    heart: 'M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z',
+    car: 'M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z',
+    chev: 'M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z',
+    ticket: 'M22 10V6c0-1.1-.9-2-2-2H4c-1.1 0-1.99.9-1.99 2v4c1.1 0 1.99.9 1.99 2s-.89 2-2 2v4c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2v-4c-1.1 0-2-.9-2-2s.9-2 2-2zm-9 7.5h-2v-2h2v2zm0-4.5h-2v-2h2v2zm0-4.5h-2v-2h2v2z',
+    dir: 'M21.71 11.29l-9-9a.996.996 0 0 0-1.41 0l-9 9a.996.996 0 0 0 0 1.41l9 9c.39.39 1.02.39 1.41 0l9-9a.996.996 0 0 0 0-1.41zM14 14.5V12h-4v3H8v-4c0-.55.45-1 1-1h5V7.5l3.5 3.5-3.5 3.5z',
+    support: 'M21 12.22C21 6.73 16.74 3 12 3c-4.69 0-9 3.65-9 9.28-.6.34-1 .98-1 1.72v2c0 1.1.9 2 2 2h1v-6.1c0-3.87 3.13-7 7-7s7 3.13 7 7V19h-8v2h8c1.1 0 2-.9 2-2v-1.22c.59-.31 1-.92 1-1.64v-2.3c0-.7-.41-1.31-1-1.62z',
+    loy: 'M21.41 11.58l-9-9C12.05 2.22 11.55 2 11 2H4c-1.1 0-2 .9-2 2v7c0 .55.22 1.05.59 1.42l9 9c.36.36.86.58 1.41.58.55 0 1.05-.22 1.41-.59l7-7c.37-.36.59-.86.59-1.41 0-.55-.23-1.06-.59-1.42zM12 17l-3-3 1-1 2 2 4-4 1 1-5 5z'
+  };
+  var STAMP = { cup: 'coffee', cut: 'cut', bag: 'cart', star: 'star', heart: 'heart', car: 'car' };
+  function ic(name, size) {
     var NS = 'http://www.w3.org/2000/svg', sv = document.createElementNS(NS, 'svg'), p = document.createElementNS(NS, 'path');
-    sv.setAttribute('viewBox', '0 0 24 24'); sv.setAttribute('width', '23'); sv.setAttribute('height', '23'); sv.setAttribute('aria-hidden', 'true');
-    p.setAttribute('d', PICON[name] || PICON.star); p.setAttribute('fill', 'currentColor'); sv.appendChild(p); return sv;
+    sv.setAttribute('viewBox', '0 0 24 24'); sv.setAttribute('width', String(size || 22)); sv.setAttribute('height', String(size || 22)); sv.setAttribute('aria-hidden', 'true'); sv.setAttribute('class', 'ic');
+    p.setAttribute('d', XI[name] || PICON[name] || CICON[name] || PICON.star); p.setAttribute('fill', 'currentColor'); sv.appendChild(p); return sv;
+  }
+  function svgIcon(name) { return ic(name, 23); }
+  function lazy(u) { var im = h('img', { src: u, alt: '', loading: 'lazy', decoding: 'async' }); im.addEventListener('error', function () { im.remove(); }); return im; }
+  function priceBox(p, cls) { var old = Number(p.old_price) > Number(p.price); return h('div', { class: 'pb ' + (cls || '') }, [old ? h('s', { text: money(p.old_price) }) : null, h('b', { class: old ? 'sale' : '', text: money(p.price) })]); }
+  function mapEl() {
+    var NS = 'http://www.w3.org/2000/svg', sv = document.createElementNS(NS, 'svg'); sv.setAttribute('viewBox', '0 0 300 150'); sv.setAttribute('preserveAspectRatio', 'xMidYMid slice'); sv.setAttribute('class', 'xmap'); sv.setAttribute('aria-hidden', 'true');
+    function el(n, a) { var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); sv.appendChild(e); }
+    el('rect', { width: 300, height: 150, class: 'mb' });
+    for (var x = -20; x < 300; x += 70) el('line', { x1: x, y1: 0, x2: x + 40, y2: 150, class: 'mr' });
+    for (var y = 20; y < 150; y += 48) el('line', { x1: 0, y1: y, x2: 300, y2: y - 10, class: 'mr' });
+    el('circle', { cx: 216, cy: 45, r: 26, class: 'mg' });
+    var w = h('div', { class: 'xmapw' }, []); w.appendChild(sv); w.appendChild(h('i', {}, [ic('pin', 44)])); return w;
+  }
+  var TL = { hero: ['grid', 'Шапка и обложка', 'Логотип, название, фото'], catalog: ['grid', 'Каталог товаров', ''], prices: ['list', 'Прайс услуг', ''], promos: ['tag', 'Акции', ''], loyalty: ['loy', 'Карта лояльности', ''], booking: ['calendar', 'Запись на услугу', 'Выбрать время'], hours: ['clock', 'Часы работы', 'Часы работы'], contacts: ['pin', 'Контакты и карта', 'Как добраться'], reviews: ['star', 'Отзывы', ''], gallery: ['image', 'Галерея работ', 'Смотреть'], cart: ['cart', 'Заказ и корзина', ''], news: ['chat', 'Новости', ''], form: ['list', 'Форма заявки', 'Оставить заявку'], buttons: ['chat', 'Кнопки связи', 'Написать нам'], profile: ['person', 'Профиль гостя', 'Мой профиль'], stories: ['image', 'Сторис', 'Кружки с фото'], banner: ['tag', 'Баннер', 'Крупная акция с кнопкой'], about: ['info', 'О нас', 'Рассказ о бизнесе'], faq: ['info', 'Вопросы и ответы', 'Частые вопросы'] };
+  // S-окошко: иконка, заголовок и короткая подпись (как _Mini в blocks_x.dart)
+  function miniInfo(b) {
+    var d = TL[b.type] || ['star', b.type, ''], bz = biz(), it = items(), l = S.store.loyalty, its = (b.p && b.p.items) || [], sub = d[2];
+    if (b.type === 'catalog') sub = it.length + ' позиций';
+    else if (b.type === 'prices') sub = it.length ? 'от ' + money(Math.min.apply(null, it.map(function (p) { return Number(p.price); }))) : '';
+    else if (b.type === 'promos') sub = it.filter(function (p) { return Number(p.old_price) > Number(p.price); }).length + ' акций';
+    else if (b.type === 'loyalty') sub = l ? 'Каждый ' + (l.every_n | 0 || 6) + '-й — подарок' : 'Скоро';
+    else if (b.type === 'hours') sub = bz.theme && bz.theme.hours ? s(bz.theme.hours, 60) : sub;
+    else if (b.type === 'contacts') sub = bz.address ? s(bz.address, 60) : sub;
+    else if (b.type === 'reviews') sub = its.length + ' отзывов';
+    else if (b.type === 'cart') sub = count() ? money(sum()) : 'Пока пусто';
+    else if (b.type === 'news') sub = its[0] ? s(its[0].t, 60) : '';
+    return { i: d[0], t: s(P(b, 'title', ''), 40) || d[1], s: sub };
   }
 
   // ── состояние ──
-  var S = { cfg: null, store: null, crm: null, tab: 0, cart: [] };
+  var S = { cfg: null, store: null, crm: null, tab: 0, cart: [], sheet: null };
   function blocksAll() { var r = []; (S.cfg.pages || []).forEach(function (p) { (p.blocks || []).forEach(function (b) { if (!b.hidden) r.push(b); }); }); return r; }
   function hasBlock(t) { return blocksAll().some(function (b) { return b.type === t; }); }
   function P(b, k, d) { var v = b.p ? b.p[k] : undefined; return v === undefined || v === null || v === '' ? d : v; }
@@ -154,7 +203,7 @@
   function pic(p, cls) {
     var u = img(p && (p.ai_photo_path || p.photo_path));
     var e = h('div', { class: 'pic ' + (cls || '') });
-    if (u) { var im = h('img', { src: u, alt: '', loading: 'lazy' }); e.appendChild(im); } else e.appendChild(h('span', { text: (s(p && p.title, 1) || '•').toUpperCase() }));
+    if (u) e.appendChild(lazy(u)); else e.appendChild(h('span', { text: (s(p && p.title, 1) || '•').toUpperCase() }));
     return e;
   }
   function addBtn(p) {
@@ -171,34 +220,42 @@
   var B = {
     hero: function (b) {
       var bz = biz(), title = s(P(b, 'title', S.cfg.name), 60), sub = s(P(b, 'text', S.cfg.tagline || ''), 160), style = P(b, 'style', 'cover');
-      var logo = P(b, 'logo', true) !== false ? img(bz.logo_path) : null, cover = P(b, 'img', '') ? img(P(b, 'img', '')) : (P(b, 'cover', true) !== false ? img(bz.cover_path) : null);
-      var lg = P(b, 'logo', true) !== false ? h('div', { class: 'logo' }, [logo ? h('img', { src: logo, alt: '' }) : h('span', { text: (title.charAt(0) || 'A').toUpperCase() })]) : null;
+      var showLogo = P(b, 'logo', true) !== false, logo = showLogo ? img(bz.logo_path) : null;
+      var cover = P(b, 'img', '') ? img(P(b, 'img', '')) : (P(b, 'cover', true) !== false ? img(bz.cover_path) : null);
+      function lg(cls) { return showLogo ? h('div', { class: 'logo ' + cls }, [logo ? h('img', { src: logo, alt: '', decoding: 'async' }) : h('span', { text: (title.charAt(0) || 'A').toUpperCase() })]) : null; }
       var hours = bz.theme && typeof bz.theme.hours === 'string' ? s(bz.theme.hours, 120) : '';
-      if (style === 'cover') return h('section', { class: 'hero' }, [cover ? h('img', { class: 'cv', src: cover, alt: '' }) : null, h('div', { class: 'shade' }), h('div', { class: 'hin' }, [lg, h('div', {}, [h('h1', { text: title }), sub ? h('p', { text: sub }) : null, hours ? h('small', { class: 'hrs' }, [cIcon('clock', 14), document.createTextNode(' ' + hours)]) : null])])]);
-      return h('section', { class: 'card herocard' + (style === 'center' ? ' center' : '') }, [cover ? h('img', { class: 'cv2', src: cover, alt: '' }) : null, h('div', { class: 'hrow' }, [lg, h('h1', { text: title })]), sub ? h('p', { text: sub }) : null]);
+      if (style === 'cover') return h('section', { class: 'hero' }, [cover ? h('img', { class: 'cv', src: cover, alt: '', decoding: 'async', fetchpriority: 'high' }) : null, h('div', { class: 'shade' }), h('div', { class: 'hin' }, [lg('s62'), h('div', {}, [h('h1', { text: title }), sub ? h('p', { text: sub }) : null, hours ? h('small', { class: 'hrs' }, [cIcon('clock', 14), document.createTextNode(' ' + hours)]) : null])])]);
+      if (style === 'minimal') return h('section', { class: 'hmin' }, [lg('s44'), h('h1', { text: title }), sub ? h('p', { text: sub }) : null, h('div', { class: 'bar' })]);
+      if (style === 'split') return h('section', { class: 'card split' }, [h('div', { class: 'sp' }, [lg('s40'), h('h1', { text: title }), sub ? h('p', { text: sub }) : null]), h('div', { class: 'spimg' }, [cover ? h('img', { src: cover, alt: '', decoding: 'async' }) : null])]);
+      return h('section', { class: 'card herocard' + (style === 'center' ? ' center' : '') }, [cover ? h('img', { class: 'cv2', src: cover, alt: '', loading: 'lazy', decoding: 'async' }) : null, h('div', { class: 'hrow' }, [lg('s52'), h('h1', { text: title })]), sub ? h('p', { text: sub }) : null]);
     },
     catalog: function (b) {
       var st = b._st || (b._st = { q: '', cat: null });
       var cats = (S.store.categories || []).filter(function (c) { return items().some(function (p) { return p.category_id === c.id; }); });
       var list = items().filter(function (p) { return (!st.cat || p.category_id === st.cat) && (!st.q || s(p.title).toLowerCase().indexOf(st.q.toLowerCase()) >= 0); });
       var lim = P(b, 'limit', 0) | 0; if (lim > 0) list = list.slice(0, lim);
-      var grid = P(b, 'layout', 'grid') === 'grid';
-      var search = P(b, 'search', true) !== false ? h('input', { class: 'search', type: 'search', placeholder: 'Поиск', value: st.q, on: { input: function (e) { st.q = e.target.value; clearTimeout(st.t); st.t = setTimeout(render, 250); } } }) : null;
+      var lay = P(b, 'layout', 'grid'), grid = lay === 'grid';
+      var search = P(b, 'search', true) !== false ? h('input', { class: 'search', type: 'search', placeholder: 'Поиск', 'aria-label': 'Поиск', value: st.q, on: { input: function (e) { st.q = e.target.value; clearTimeout(st.t); st.t = setTimeout(render, 250); } } }) : null;
+      var body;
+      if (lay === 'carousel') body = h('div', { class: 'hscroll' }, list.map(function (p) { return h('div', { class: 'card cc' }, [pic(p, 'wide'), h('div', { class: 'it2', text: s(p.title, 80) }), h('div', { class: 'ir' }, [priceBox(p), addBtn(p)])]); }));
+      else if (lay === 'big') body = h('div', {}, list.map(function (p) { return h('div', { class: 'card bigi' }, [pic(p, 'w16'), h('div', { class: 'ir' }, [h('div', { class: 'bt' }, [h('h3', { text: s(p.title, 120) }), p.description ? h('div', { class: 'id', text: s(p.description, 200) }) : null, priceBox(p, 'lg')]), addBtn(p)])]); }));
+      else if (lay === 'compact') body = list.length ? h('div', { class: 'card rows' }, list.map(function (p) { return h('div', { class: 'row cmp' }, [h('span', { text: s(p.title, 120) }), priceBox(p, 'inl'), addBtn(p)]); })) : null;
+      else body = h('div', { class: grid ? 'grid' : 'list' }, list.map(function (p) {
+        var old = Number(p.old_price) > Number(p.price);
+        return h('div', { class: 'item card' }, [pic(p), h('div', { class: 'ib' }, [h('div', { class: 'it', text: s(p.title, 120) }), !grid && p.description ? h('div', { class: 'id', text: s(p.description, 200) }) : null,
+          h('div', { class: 'ir' }, [h('div', {}, [old ? h('s', { text: money(p.old_price) }) : null, h('b', { class: old ? 'sale' : '', text: money(p.price) })]), addBtn(p)])])]);
+      }));
       return h('section', {}, [head(P(b, 'title', '')), search,
         P(b, 'cats', true) !== false && cats.length > 1 ? h('div', { class: 'chips' }, [null].concat(cats).map(function (c) { return h('button', { class: 'chip' + ((c ? c.id : null) === st.cat ? ' on' : ''), text: c ? s(c.title, 60) : 'Все', on: { click: function () { st.cat = c ? c.id : null; render(); } } }); })) : null,
-        list.length ? null : h('p', { class: 'muted pad', text: items().length ? 'Ничего не найдено' : 'Каталог скоро появится' }),
-        h('div', { class: grid ? 'grid' : 'list' }, list.map(function (p) {
-          var old = Number(p.old_price) > Number(p.price);
-          return h('div', { class: 'item card' }, [pic(p), h('div', { class: 'ib' }, [h('div', { class: 'it', text: s(p.title, 120) }), !grid && p.description ? h('div', { class: 'id', text: s(p.description, 200) }) : null,
-            h('div', { class: 'ir' }, [h('div', {}, [old ? h('s', { text: money(p.old_price) }) : null, h('b', { class: old ? 'sale' : '', text: money(p.price) })]), addBtn(p)])])]);
-        }))]);
+        list.length ? null : h('p', { class: 'muted pad', text: items().length ? 'Ничего не найдено' : 'Каталог скоро появится' }), body]);
     },
     prices: function (b) {
       var rows = S.crm ? S.crm.services.map(function (x) { return [s(x.title, 120), (x.price_from ? 'от ' : '') + money(x.price), (x.duration_min | 0) + ' мин']; })
         : items().map(function (p) { return [s(p.title, 120), money(p.price), s(p.description, 120)]; });
-      var cards = P(b, 'layout', 'list') === 'cards';
+      var lay = P(b, 'layout', 'list');
       return h('section', {}, [head(P(b, 'title', '')), rows.length ? null : h('p', { class: 'muted pad', text: 'Прайс скоро появится' }),
-        cards ? h('div', {}, rows.map(function (r) { return h('div', { class: 'card prc' }, [h('i'), h('div', {}, [h('b', { text: r[0] }), r[2] ? h('small', { text: r[2] }) : null]), h('strong', { text: r[1] })]); }))
+        lay === 'grid' ? h('div', { class: 'pgrid' }, rows.map(function (r) { return h('div', { class: 'pcell' }, [h('span', { text: r[0] }), h('b', { text: r[1] })]); }))
+          : lay === 'cards' ? h('div', {}, rows.map(function (r) { return h('div', { class: 'card prc' }, [h('i'), h('div', {}, [h('b', { text: r[0] }), r[2] ? h('small', { text: r[2] }) : null]), h('strong', { text: r[1] })]); }))
           : rows.length ? h('div', { class: 'card rows' }, rows.map(function (r) { return h('div', { class: 'row' }, [h('div', {}, [h('span', { text: r[0] }), r[2] ? h('small', { text: r[2] }) : null]), h('b', { text: r[1] })]); })) : null,
         P(b, 'note', '') ? h('p', { class: 'muted pad', text: s(P(b, 'note', ''), 200) }) : null]);
     },
@@ -261,27 +318,55 @@
         } } })])]);
     },
     promos: function (b) {
-      var sale = items().filter(function (p) { return Number(p.old_price) > Number(p.price); });
-      return h('section', {}, [head(P(b, 'title', ''), P(b, 'text', '')), sale.length ? h('div', { class: 'hscroll' }, sale.map(function (p) {
-        return h('div', { class: 'card promo' }, [h('div', { class: 'pw' }, [pic(p), h('em', { text: '−' + Math.round(100 - p.price * 100 / p.old_price) + '%' })]), h('div', { class: 'it', text: s(p.title, 60) }), h('div', { class: 'ir' }, [h('b', { class: 'sale', text: money(p.price) }), addBtn(p)])]);
-      })) : h('div', { class: 'card muted', text: 'Акций пока нет' })]);
+      var sale = items().filter(function (p) { return Number(p.old_price) > Number(p.price); }), lk = P(b, 'look', 'carousel');
+      function pct(p) { return '−' + Math.round(100 - p.price * 100 / p.old_price) + '%'; }
+      var body;
+      if (!sale.length) body = h('div', { class: 'card muted', text: 'Акций пока нет' });
+      else if (lk === 'grid') body = h('div', { class: 'grid pg2' }, sale.map(function (p) { return h('div', { class: 'card' }, [h('div', { class: 'pw' }, [pic(p), h('em', { text: pct(p) })]), h('div', { class: 'it', text: s(p.title, 60) }), h('div', { class: 'ir' }, [priceBox(p), addBtn(p)])]); }));
+      else if (lk === 'banner') body = h('div', {}, sale.map(function (p) { return h('div', { class: 'card pban' }, [pic(p), h('div', { class: 'ib' }, [h('span', { class: 'bdg', text: pct(p) }), h('h3', { text: s(p.title, 60) }), h('div', { class: 'ir' }, [priceBox(p, 'lg'), addBtn(p)])])]); }));
+      else body = h('div', { class: 'hscroll' }, sale.map(function (p) {
+        return h('div', { class: 'card promo' }, [h('div', { class: 'pw' }, [pic(p), h('em', { text: pct(p) })]), h('div', { class: 'it', text: s(p.title, 60) }), h('div', { class: 'ir' }, [h('b', { class: 'sale', text: money(p.price) }), addBtn(p)])]);
+      }));
+      return h('section', {}, [head(P(b, 'title', ''), P(b, 'text', '')), body]);
     },
     loyalty: function (b) {
-      var l = S.store.loyalty, n = l && l.every_n ? l.every_n | 0 : 6, dots = [];
-      for (var i = 0; i < Math.max(3, Math.min(10, n)); i++) dots.push(h('i', { class: i < 2 ? 'on' : '' }));
-      return h('section', {}, [head(P(b, 'title', ''), P(b, 'text', '')), h('div', { class: 'loy' }, [h('b', { text: s(S.cfg.name, 30) }), h('h3', { text: l ? 'Каждый ' + n + '-й — ' + (s(l.gift || l.category, 60) || 'в подарок') : 'Карта гостя скоро заработает' }), h('div', { class: 'dots' }, dots), h('small', { text: 'Назовите номер телефона при заказе — отметки ставим сами' })])]);
+      var l = S.store.loyalty, lk = P(b, 'look', 'card'), icon = STAMP[P(b, 'icon', 'cup')] || 'coffee', got = 2;
+      var n = l && l.every_n ? l.every_n | 0 : 6;
+      var gift = l ? 'Каждый ' + n + '-й — ' + (s(l.gift || l.category, 60) || 'в подарок') : 'Карта гостя скоро заработает';
+      if (lk === 'progress') {
+        n = Math.max(3, Math.min(12, n));
+        var bar = h('i'); bar.style.width = Math.round(got * 100 / n) + '%';
+        return h('section', {}, [head(P(b, 'title', ''), P(b, 'text', '')), h('div', { class: 'card' }, [h('div', { class: 'lrow' }, [ic(icon, 22), h('b', { text: gift })]), h('div', { class: 'pbar' }, [bar]), h('small', { class: 'muted', text: 'Ещё ' + (n - got) + ' до подарка' })])]);
+      }
+      if (lk === 'stamps') {
+        n = Math.max(3, Math.min(12, n));
+        var per = n <= 6 ? n : Math.ceil(n / 2), g = h('div', { class: 'stamps' });
+        g.style.gridTemplateColumns = 'repeat(' + per + ', minmax(0, 56px))';
+        for (var i = 0; i < n; i++) g.appendChild(h('i', { class: i < got ? 'on' : i === n - 1 ? 'gift' : '' }, [ic(i === n - 1 ? 'gift' : icon, 24)]));
+        return h('section', {}, [head(P(b, 'title', ''), P(b, 'text', '')), h('div', { class: 'card' }, [h('h3', { class: 'lh', text: gift }), g, h('small', { class: 'muted', text: 'Назовите номер телефона при заказе — отметки ставим сами' })])]);
+      }
+      var dots = [];
+      for (var j = 0; j < Math.max(3, Math.min(10, n)); j++) dots.push(h('i', { class: j < 2 ? 'on' : '' }));
+      return h('section', {}, [head(P(b, 'title', ''), P(b, 'text', '')), h('div', { class: 'loy' }, [h('b', { text: s(S.cfg.name, 30) }), h('h3', { text: gift }), h('div', { class: 'dots' }, dots), h('small', { text: 'Назовите номер телефона при заказе — отметки ставим сами' })])]);
     },
     gallery: function (b) {
-      var its = (P(b, 'items', []) || []).filter(function (x) { return x && typeof x === 'object'; }), pairs = P(b, 'layout', 'grid') === 'pairs';
-      function ph(p, tag) { var u = img(p); return h('div', { class: 'pic' }, [u ? h('img', { src: u, alt: '', loading: 'lazy' }) : h('span', { text: '◻' }), tag ? h('em', { text: tag }) : null]); }
-      if (!its.length) { var fb = items().filter(function (p) { return img(p.ai_photo_path || p.photo_path); }).slice(0, 6); return fb.length ? h('section', {}, [head(P(b, 'title', '')), h('div', { class: 'gal' }, fb.map(function (p) { return pic(p); }))]) : null; }
-      return h('section', {}, [head(P(b, 'title', '')), pairs ? h('div', {}, its.map(function (x) { return h('div', { class: 'card pair' }, [h('div', { class: 'two' }, [ph(x.b, 'ДО'), ph(x.a, 'ПОСЛЕ')]), x.cap ? h('b', { text: s(x.cap, 80) }) : null]); }))
-        : h('div', { class: 'gal' }, its.map(function (x) { return ph(x.a); }))]);
+      var its = (P(b, 'items', []) || []).filter(function (x) { return x && typeof x === 'object'; }), lay = P(b, 'layout', 'grid'), pairs = lay === 'pairs';
+      function ph(p, tag) { var u = img(p); return h('div', { class: 'pic' }, [u ? lazy(u) : h('span', { text: '◻' }), tag ? h('em', { text: tag }) : null]); }
+      if (!its.length) { its = items().filter(function (p) { return img(p.ai_photo_path || p.photo_path); }).slice(0, 6).map(function (p) { return { a: p.ai_photo_path || p.photo_path, cap: s(p.title, 80) }; }); pairs = false; if (!its.length) return null; }
+      var body;
+      if (pairs) body = h('div', {}, its.map(function (x) { return h('div', { class: 'card pair' }, [h('div', { class: 'two' }, [ph(x.b, 'ДО'), ph(x.a, 'ПОСЛЕ')]), x.cap ? h('b', { text: s(x.cap, 80) }) : null]); }));
+      else if (lay === 'carousel') body = h('div', { class: 'hscroll gcar' }, its.map(function (x) { return ph(x.a); }));
+      else if (lay === 'big') body = h('div', { class: 'gbig' }, its.map(function (x) { return h('figure', {}, [ph(x.a), x.cap ? h('figcaption', { text: s(x.cap, 80) }) : null]); }));
+      else body = h('div', { class: 'gal' }, its.map(function (x) { return ph(x.a); }));
+      return h('section', {}, [head(P(b, 'title', '')), body]);
     },
     news: function (b) {
-      var its = (P(b, 'items', []) || []).filter(function (x) { return x && typeof x === 'object'; });
+      var its = (P(b, 'items', []) || []).filter(function (x) { return x && typeof x === 'object'; }), lk = P(b, 'look', 'list');
       if (!its.length) return null;
-      return h('section', {}, [head(P(b, 'title', ''))].concat(its.map(function (n) { var d = /^\d{4}-\d{2}-\d{2}$/.test(n.d || '') ? new Date(n.d + 'T00:00:00') : null; return h('div', { class: 'card news' }, [d ? h('small', { text: d.getDate() + ' ' + MON[d.getMonth()] + ' ' + d.getFullYear() }) : null, h('h3', { text: s(n.t, 80) }), n.x ? h('p', { text: s(n.x, 500) }) : null]); })));
+      function dt(n) { var d = /^\d{4}-\d{2}-\d{2}$/.test(n.d || '') ? new Date(n.d + 'T00:00:00') : null; return d ? d.getDate() + ' ' + MON[d.getMonth()] + ' ' + d.getFullYear() : ''; }
+      if (lk === 'timeline') return h('section', {}, [head(P(b, 'title', '')), h('div', { class: 'tline' }, its.map(function (n) { return h('div', { class: 'tl1' }, [h('i'), h('div', {}, [dt(n) ? h('small', { text: dt(n) }) : null, h('h3', { text: s(n.t, 80) }), n.x ? h('p', { text: s(n.x, 500) }) : null])]); }))]);
+      if (lk === 'cards') return h('section', {}, [head(P(b, 'title', '')), h('div', { class: 'hscroll' }, its.map(function (n) { return h('div', { class: 'ncard' }, [dt(n) ? h('small', { text: dt(n) }) : null, h('h3', { text: s(n.t, 80) }), n.x ? h('p', { text: s(n.x, 500) }) : null]); }))]);
+      return h('section', {}, [head(P(b, 'title', ''))].concat(its.map(function (n) { return h('div', { class: 'card news' }, [dt(n) ? h('small', { text: dt(n) }) : null, h('h3', { text: s(n.t, 80) }), n.x ? h('p', { text: s(n.x, 500) }) : null]); })));
     },
     form: function (b) {
       var st = b._st || (b._st = { v: {} });
@@ -308,33 +393,88 @@
       } } })]))]);
     },
     reviews: function (b) {
-      var its = (P(b, 'items', []) || []).filter(function (x) { return x && typeof x === 'object'; });
+      var its = (P(b, 'items', []) || []).filter(function (x) { return x && typeof x === 'object'; }), lk = P(b, 'look', 'carousel');
       if (!its.length) return null;
-      return h('section', {}, [head(P(b, 'title', '')), h('div', { class: 'hscroll' }, its.map(function (r) { var n = Math.max(1, Math.min(5, r.s | 0 || 5)); return h('div', { class: 'card rev' }, [h('div', { class: 'stars', text: '★★★★★'.slice(0, n) + '☆☆☆☆☆'.slice(0, 5 - n) }), h('p', { text: s(r.x, 300) }), h('b', { text: s(r.n, 40) })]); }))]);
+      function stars(r) { var n = Math.max(1, Math.min(5, r.s | 0 || 5)); return h('div', { class: 'stars', text: '★★★★★'.slice(0, n) + '☆☆☆☆☆'.slice(0, 5 - n) }); }
+      if (lk === 'quote') { var r0 = its[0]; return h('section', {}, [head(P(b, 'title', '')), h('div', { class: 'card quote' }, [h('div', { class: 'qm', text: '“' }), h('p', { text: s(r0.x, 300) }), stars(r0), h('b', { text: s(r0.n, 40) }), its.length > 1 ? h('small', { class: 'muted', text: 'и ещё ' + (its.length - 1) + ' отзывов' }) : null])]); }
+      if (lk === 'cards') return h('section', {}, [head(P(b, 'title', ''))].concat(its.map(function (r) { return h('div', { class: 'card rvc' }, [h('div', { class: 'rvh' }, [h('i', { text: (s(r.n, 40).charAt(0) || '?').toUpperCase() }), h('b', { text: s(r.n, 40) }), stars(r)]), h('p', { text: s(r.x, 300) })]); })));
+      return h('section', {}, [head(P(b, 'title', '')), h('div', { class: 'hscroll' }, its.map(function (r) { return h('div', { class: 'card rev' }, [stars(r), h('p', { text: s(r.x, 300) }), h('b', { text: s(r.n, 40) })]); }))]);
     },
-    about: function (b) { var t = s(P(b, 'text', biz().description || ''), 1500); return t ? h('section', {}, [head(P(b, 'title', '')), h('div', { class: 'card txt', text: t })]) : null; },
+    about: function (b) {
+      var t = s(P(b, 'text', biz().description || ''), 1500), lk = P(b, 'look', 'card'); if (!t) return null;
+      return h('section', {}, [head(P(b, 'title', '')), lk === 'plain' ? h('p', { class: 'aplain', text: t }) : lk === 'quote' ? h('blockquote', { class: 'aquote', text: t }) : h('div', { class: 'card txt', text: t })]);
+    },
     contacts: function (b) {
-      var bz = biz(), addr = s(P(b, 'address', bz.address || ''), 200), rows = [];
-      if (addr) rows.push(P(b, 'map', true) !== false ? h('a', { class: 'ln', href: 'https://2gis.kg/bishkek/search/' + encodeURIComponent(addr), target: '_blank', rel: 'noopener' }, [h('i', { text: '📍' }), h('span', { text: addr })]) : h('div', { class: 'ln' }, [h('i', { text: '📍' }), h('span', { text: addr })]));
-      var tel = contact('tel', s(bz.phone, 30)); if (tel) rows.push(h('a', { class: 'ln', href: tel }, [h('i', { text: '📞' }), h('span', { text: s(bz.phone, 30) })]));
-      var wa = contact('wa', s(bz.whatsapp, 30)); if (wa) rows.push(h('a', { class: 'ln', href: wa, target: '_blank', rel: 'noopener' }, [h('i', { text: '💬' }), h('span', { text: 'WhatsApp' })]));
-      var hr = bz.theme && typeof bz.theme.hours === 'string' ? s(bz.theme.hours, 120) : ''; if (hr) rows.push(h('div', { class: 'ln' }, [h('i', { text: '🕘' }), h('span', { text: hr })]));
+      var bz = biz(), addr = s(P(b, 'address', bz.address || ''), 200), rows = [], lk = P(b, 'look', 'card');
+      var gis = 'https://2gis.kg/bishkek/search/' + encodeURIComponent(addr), tel = contact('tel', s(bz.phone, 30)), wa = contact('wa', s(bz.whatsapp, 30));
+      if (lk !== 'card' && (addr || bz.phone)) {
+        if (lk === 'compact') return h('section', {}, [head(P(b, 'title', '')), h('div', { class: 'xchips' }, [
+          addr ? h('a', { class: 'xchip', href: gis, target: '_blank', rel: 'noopener' }, [ic('pin', 18), h('span', { text: 'Маршрут' })]) : null,
+          tel ? h('a', { class: 'xchip', href: tel }, [ic('phone', 18), h('span', { text: 'Позвонить' })]) : null,
+          wa ? h('a', { class: 'xchip', href: wa, target: '_blank', rel: 'noopener' }, [ic('chat', 18), h('span', { text: 'WhatsApp' })]) : null])]);
+        return h('section', {}, [head(P(b, 'title', '')), h('div', { class: 'card' }, [mapEl(), addr ? h('b', { class: 'maddr', text: addr }) : null, bz.phone ? h('div', { class: 'muted', text: s(bz.phone, 30) }) : null,
+          h('div', { class: 'mbtns' }, [addr ? h('a', { class: 'btn', href: gis, target: '_blank', rel: 'noopener' }, [ic('dir', 18), document.createTextNode(' Маршрут')]) : null, tel ? h('a', { class: 'btn alt', href: tel }, [ic('phone', 18), document.createTextNode(' Позвонить')]) : null])])]);
+      }
+      if (addr) rows.push(P(b, 'map', true) !== false ? h('a', { class: 'ln', href: gis, target: '_blank', rel: 'noopener' }, [h('i', {}, [ic('pin', 22)]), h('span', { text: addr })]) : h('div', { class: 'ln' }, [h('i', {}, [ic('pin', 22)]), h('span', { text: addr })]));
+      if (tel) rows.push(h('a', { class: 'ln', href: tel }, [h('i', {}, [ic('phone', 22)]), h('span', { text: s(bz.phone, 30) })]));
+      if (wa) rows.push(h('a', { class: 'ln', href: wa, target: '_blank', rel: 'noopener' }, [h('i', {}, [ic('chat', 22)]), h('span', { text: 'WhatsApp' })]));
+      var hr = bz.theme && typeof bz.theme.hours === 'string' ? s(bz.theme.hours, 120) : ''; if (hr) rows.push(h('div', { class: 'ln' }, [h('i', {}, [ic('clock', 22)]), h('span', { text: hr })]));
       return rows.length ? h('section', {}, [head(P(b, 'title', '')), h('div', { class: 'card lns' }, rows)]) : null;
     },
     hours: function (b) {
-      var rows = (P(b, 'rows', []) || []).filter(function (x) { return x && typeof x === 'object'; }), bz = biz(), hr = bz.theme && typeof bz.theme.hours === 'string' ? s(bz.theme.hours, 120) : '';
+      var rows = (P(b, 'rows', []) || []).filter(function (x) { return x && typeof x === 'object'; }), bz = biz(), hr = bz.theme && typeof bz.theme.hours === 'string' ? s(bz.theme.hours, 120) : '', lk = P(b, 'look', 'card');
       if (!rows.length && !hr) return null;
-      return h('section', {}, [head(P(b, 'title', '')), h('div', { class: 'card rows' }, rows.length ? rows.map(function (r) { return h('div', { class: 'row' }, [h('span', { text: s(r.d, 20) }), h('b', { text: s(r.t, 20) })]); }) : [h('div', { class: 'row' }, [h('span', { text: '🕘 ' + hr })])])]);
+      var line = rows.length ? rows.map(function (r) { return s(r.d, 20) + ' ' + s(r.t, 20); }).join(' · ') : hr;
+      if (lk === 'compact') return h('div', { class: 'hcmp' }, [ic('clock', 18), h('span', { text: line })]);
+      if (lk === 'today') {
+        var m = /(\d{1,2}):(\d{2})\s*[–-]\s*(\d{1,2}):(\d{2})/.exec(line), open = null, until = '';
+        if (m) { var now = new Date(), a = +m[1] * 60 + +m[2], z = +m[3] * 60 + +m[4], t = now.getHours() * 60 + now.getMinutes(); open = z > a ? t >= a && t < z : t >= a || t < z; until = open ? 'до ' + m[3] + ':' + m[4] : 'откроемся в ' + m[1] + ':' + m[2]; }
+        return h('section', {}, [head(P(b, 'title', '')), h('div', { class: 'card hnow' + (open === null ? '' : open ? ' yes' : ' no') }, [h('i'), h('div', {}, [h('b', { text: open === null ? 'Часы работы' : open ? 'Открыто сейчас' : 'Сейчас закрыто' }), h('small', { text: until ? until + ' · ' + line : line })])])]);
+      }
+      return h('section', {}, [head(P(b, 'title', '')), h('div', { class: 'card rows' }, rows.length ? rows.map(function (r) { return h('div', { class: 'row' }, [h('span', { text: s(r.d, 20) }), h('b', { text: s(r.t, 20) })]); }) : [h('div', { class: 'row' }, [h('span', { class: 'hrline' }, [ic('clock', 20), document.createTextNode(' ' + hr)])])])]);
     },
     buttons: function (b) {
-      var its = (P(b, 'items', []) || []).filter(function (x) { return x && contact(x.k, x.v); });
+      var its = (P(b, 'items', []) || []).filter(function (x) { return x && contact(x.k, x.v); }), lk = P(b, 'look', 'pills');
       if (!its.length) return null;
-      return h('section', {}, [head(P(b, 'title', '')), h('div', { class: 'btns' }, its.map(function (x, i) { var u = contact(x.k, x.v); return h('a', { class: 'cbtn' + (i ? '' : ' main'), href: u, target: u.indexOf('tel:') === 0 ? null : '_blank', rel: 'noopener' }, [h('i', {}, [cIcon(x.k, 19)]), h('span', { text: s(x.l, 24) || s(x.v, 40) })]); }))]);
+      function lab(x) { return s(x.l, 24) || s(x.v, 40); }
+      function a(x, cls, kids) { var u = contact(x.k, x.v); return h('a', { class: cls + ' k-' + x.k, href: u, target: u.indexOf('tel:') === 0 ? null : '_blank', rel: 'noopener' }, kids); }
+      var body;
+      if (lk === 'grid') body = h('div', { class: 'bgrid' }, its.map(function (x) { return a(x, 'bg1', [ic(x.k, 20), h('span', { text: lab(x) })]); }));
+      else if (lk === 'list') body = h('div', { class: 'card blist' }, its.map(function (x) { return a(x, 'bl1', [ic(x.k, 22), h('span', { text: lab(x) }), ic('chev', 22)]); }));
+      else if (lk === 'round') body = h('div', { class: 'bround' }, its.map(function (x) { return a(x, 'br1', [h('i', {}, [ic(x.k, 24)]), h('span', { text: lab(x) })]); }));
+      else body = h('div', { class: 'btns' }, its.map(function (x, i) { return a(x, 'cbtn' + (i ? '' : ' main'), [h('i', {}, [ic(x.k, 19)]), h('span', { text: lab(x) })]); }));
+      return h('section', {}, [head(P(b, 'title', '')), body]);
     },
     faq: function (b) {
       var its = (P(b, 'items', []) || []).filter(function (x) { return x && typeof x === 'object'; });
       if (!its.length) return null;
       return h('section', {}, [head(P(b, 'title', ''))].concat(its.map(function (q) { return h('details', { class: 'card faq' }, [h('summary', { text: s(q.q, 120) }), h('p', { text: s(q.a, 600) })]); })));
+    },
+    stories: function (b) {
+      var own = (P(b, 'items', []) || []).filter(function (x) { return x && typeof x === 'object'; }).map(function (x) { return { u: img(x.img), t: s(x.t, 30) }; });
+      var its = own.length ? own : items().filter(function (p) { return img(p.ai_photo_path || p.photo_path); }).slice(0, 8).map(function (p) { return { u: img(p.ai_photo_path || p.photo_path), t: s(p.title, 30) }; });
+      if (!its.length) return null;
+      var lk = P(b, 'look', 'circles'), t = P(b, 'title', '');
+      return h('section', { class: 'xst ' + lk }, [t ? head(t) : h('div', { class: 'sgap' }), h('div', { class: 'hscroll' }, its.map(function (x) {
+        var ph = h('div', { class: 'xph' }, [x.u ? lazy(x.u) : h('span', { text: (x.t.charAt(0) || '•').toUpperCase() })]);
+        if (lk === 'circles') return h('div', { class: 'xs1' }, [h('div', { class: 'ring' }, [h('div', { class: 'ri' }, [ph])]), h('span', { text: x.t })]);
+        return h('div', { class: 'xs1' }, [ph, h('div', { class: 'bars' }, [h('i', { class: 'on' }), h('i'), h('i')]), h('div', { class: 'cap', text: x.t })]);
+      }))]);
+    },
+    banner: function (b) {
+      var lk = P(b, 'look', 'photo'), im = P(b, 'img', '') ? img(P(b, 'img', '')) : null, title = s(P(b, 'title', 'Акция недели'), 60), sub = s(P(b, 'text', ''), 160), btn = s(P(b, 'btn', ''), 24), to = P(b, 'to', '');
+      var onImg = lk === 'photo' && im;
+      function go() { var pages = (S.cfg.pages || []).filter(function (p) { return p && Array.isArray(p.blocks); }), i = pages.findIndex(function (p) { return p.id === to; }); if (i >= 0) { S.tab = i; S.sheet = null; render(); window.scrollTo(0, 0); } }
+      var body = h('div', { class: 'xbb' }, [h('h2', { text: title }), sub ? h('p', { text: sub }) : null, btn ? h('button', { class: 'btn xbtn' + (onImg || lk === 'gradient' ? ' wh' : ''), text: btn, on: { click: go } }) : null]);
+      if (lk === 'coupon') return h('section', { class: 'xb coupon' }, [body, h('span', { class: 'sep' }), ic('ticket', 40)]);
+      return h('section', { class: 'xb ' + (onImg ? 'photo' : 'plain') }, [onImg ? lazy(im) : null, onImg ? h('div', { class: 'ov' }) : h('div', { class: 'blob' }), body]);
+    },
+    profile: function (b) {
+      var list = P(b, 'look', 'card') === 'list', bz = biz(), l = S.store.loyalty, wa = contact('wa', s(bz.whatsapp, 30));
+      function row(i, t, end, href) { return h(href ? 'a' : 'div', href ? { class: 'prow', href: href, target: '_blank', rel: 'noopener' } : { class: 'prow' }, [ic(i, 22), h('span', { text: t }), end]); }
+      var rows = [row('list', 'Мои заказы', h('small', { class: 'muted', text: count() ? 'в корзине ' + count() : '' })), row('loy', 'Мои штампы', h('b', { class: 'muted', text: l ? '2 / ' + (l.every_n | 0 || 6) : '—' }))];
+      if (wa) rows.push(row('support', 'Написать в поддержку', ic('chev', 22), wa));
+      return h('section', {}, [head(P(b, 'title', ''), P(b, 'text', '')), list ? null : h('div', { class: 'card pcard' }, [h('i', {}, [ic('person', 28)]), h('div', {}, [h('b', { text: 'Гость' }), h('small', { class: 'muted', text: 'Имя и телефон — при первом заказе' })])]), h('div', { class: 'card prows' }, rows)]);
     }
   };
 
@@ -345,10 +485,24 @@
     var y = window.scrollY, same = render.last === t;
     app.textContent = '';
     var main = h('main', { class: 'pg' });
-    pg.blocks.forEach(function (b, i) {
-      if (b.hidden || !B[b.type]) return;
-      try { var el = B[b.type](b); if (el) { if (i === 0 && b.type === 'hero' && P(b, 'style', 'cover') === 'cover') el.classList.add('first'); main.appendChild(el); } } catch (e) { /* битый блок не роняет страницу */ }
-    });
+    var vis = pg.blocks.filter(function (b) { return b && !b.hidden && B[b.type]; });
+    function wrap(b, el) { var sz = ['s', 'm', 'l', 'w'].indexOf(P(b, 'size', 'm')) >= 0 ? P(b, 'size', 'm') : 'm'; return h('div', { class: 'blk sz-' + sz + (P(b, 'look', '') === 'plain' ? ' plain' : ''), 'data-b': b.type }, [el]); }
+    function tile(b) {
+      var m = miniInfo(b);
+      return h('button', { class: 'mini', on: { click: function () { var c = Object.assign({}, b, { p: Object.assign({}, b.p, { size: 'm' }) }); c._st = b._st || (b._st = {}); S.sheet = c; render(); } } }, [h('i', {}, [ic(m.i, 21)]), h('b', { text: m.t }), h('small', { text: m.s })]);
+    }
+    for (var i = 0; i < vis.length; i++) {
+      var b = vis[i];
+      try {
+        if (P(b, 'size', 'm') === 's') {
+          var pair = [b]; if (i + 1 < vis.length && P(vis[i + 1], 'size', 'm') === 's') pair.push(vis[++i]);
+          main.appendChild(h('div', { class: 'srow' }, [tile(pair[0]), pair[1] ? tile(pair[1]) : h('span')]));
+          continue;
+        }
+        var el = B[b.type](b);
+        if (el) { if (i === 0 && b.type === 'hero' && P(b, 'style', 'cover') === 'cover') el.classList.add('first'); main.appendChild(wrap(b, el)); }
+      } catch (e) { /* битый блок не роняет страницу */ }
+    }
     app.appendChild(main);
     var cartHere = pg.blocks.some(function (b) { return b.type === 'cart' && !b.hidden; });
     var cartPage = pages.findIndex(function (p) { return p.blocks.some(function (b) { return b.type === 'cart' && !b.hidden; }); });
@@ -357,11 +511,20 @@
       var badge = count() && p.blocks.some(function (b) { return b.type === 'cart'; });
       return h('button', { class: i === t ? 'on' : '', on: { click: function () { S.tab = i; render(); window.scrollTo(0, 0); } } }, [h('i', {}, [svgIcon(p.icon), badge ? h('em', { text: String(count()) }) : null]), h('span', { text: s(p.t, 20) })]);
     })));
+    var oldSheet = document.querySelector('.xsheet'), sy = oldSheet ? oldSheet.scrollTop : 0;
+    if (S.sheet && B[S.sheet.type]) {
+      var sb = null; try { sb = B[S.sheet.type](S.sheet); } catch (e) { sb = null; }
+      var shell = h('div', { class: 'xsheet', role: 'dialog', 'aria-modal': 'true' }, [h('div', { class: 'grab' }), wrap(S.sheet, sb || h('p', { class: 'muted pad' }))]);
+      app.appendChild(h('div', { class: 'xbg', on: { click: function () { S.sheet = null; render(); } } }));
+      app.appendChild(shell); shell.scrollTop = sy;
+    }
+    document.documentElement.classList.toggle('xlock', !!S.sheet);
     app.removeAttribute('aria-busy');
     if (same) window.scrollTo(0, y);
     render.last = t;
   }
 
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && S.sheet) { S.sheet = null; render(); } });
   function fail(code) { app.textContent = ''; app.removeAttribute('aria-busy'); app.appendChild(h('div', { class: 'empty' }, [h('h2', { text: err(code) }), h('p', { text: 'Проверьте ссылку или откройте позже' })])); }
 
   if (!slug) return fail('BUSINESS_NOT_FOUND');

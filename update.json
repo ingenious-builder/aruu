@@ -1,8 +1,8 @@
 {
-    "version":  "0.6.0",
-    "build":  19,
-    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.6.0/ARUU-v0.6.0-arm64.apk",
-    "sha256":  "9a52d851ac52cce9e3b75ce0defa2c2ba7496099001995a26d9224a9351ad200",
-    "notes":  "Новые значки «изумрудное стекло»; логотипы и ИИ-картинки по описанию; «Для себя» открывается сразу; «Чем занимаетесь?» подбирается по названию; защита: пароль при удалении аккаунта, закрыта утечка напоминаний CRM",
+    "version":  "0.6.1",
+    "build":  20,
+    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.6.1/ARUU-v0.6.1-arm64.apk",
+    "sha256":  "5539feda3d82641304490c6b222ad210ee8664722d5739fe32f814841af426dc",
+    "notes":  "CRM: календарь «неделя» на ПК с переносом записей, напоминания клиентам за 2 часа",
     "force":  false
 }

@@ -1,6 +1,6 @@
 // ARUU — первый (блокирующий, крошечный) скрипт лёгкой витрины.
 // 1) Защита от встраивания в рамку — та же логика, что web/frame.js (REVIEW_SEC2 п. 2).
-// 2) Сразу запускает запрос данных (витрина ?s= или заказ ?o=), не дожидаясь основного s.js: экономит время на Slow 4G.
+// 2) Сразу запускает запрос данных (витрина ?s= или заказ #o= / ?o=), не дожидаясь основного s.js: экономит время на Slow 4G.
 // Адрес и anon-ключ Supabase — те же, что в приложении (lib/data/supa.dart: supaUrl, supaAnon).
 (function () {
   var framed;
@@ -18,7 +18,10 @@
   };
   if (!window.fetch || !window.URLSearchParams) return;
   var q = new URLSearchParams(location.search);
-  var o = (q.get('o') || '').trim().toLowerCase(), s = (q.get('s') || '').trim().toLowerCase();
+  // заказ: #o= (новые ссылки) или ?o= (старые); без токена в адресе — из сессии вкладки (s.js убирает токен из адреса)
+  var hq = new URLSearchParams(location.hash.replace(/^#/, ''));
+  var o = (hq.get('o') || q.get('o') || '').trim().toLowerCase(), s = (q.get('s') || '').trim().toLowerCase();
+  if (!o && !s) { try { o = sessionStorage.getItem('aruu_cur_o') || ''; } catch (e) { o = ''; } }
   var fn, k, v;
   if (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(o)) { fn = 'aruu_order_status'; k = 'p_order_id'; v = o; }
   else if (/^[a-z0-9][a-z0-9-]{1,38}[a-z0-9]$/.test(s)) { fn = 'aruu_storefront'; k = 'p_slug'; v = s; }

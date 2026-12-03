@@ -19,6 +19,9 @@
   <meta charset="UTF-8">
   <!-- Первым скриптом: защита от встраивания в рамку (кликджекинг). frame-ancestors на GitHub Pages не задать. -->
   <script src="frame.js"></script>
+  <!-- Вторым: покупатель по старой ссылке (?s=, ?o=, /aruu/<slug>) — сразу на лёгкую витрину s/, без загрузки Flutter.
+       Иначе go.js сам подключает main.dart.js (preload) и flutter_bootstrap.js. -->
+  <script src="go.js"></script>
   <!-- CSP (REVIEW_SEC R9). Flutter web: canvaskit/skwasm (wasm-unsafe-eval, gstatic), шрифты fonts.gstatic.com,
        Supabase (REST/Storage/Realtime). frame-ancestors в meta не работает — он в заголовках хостинга (web/_headers), а на GitHub Pages их нет: от рамки защищает frame.js.
        Встроенных скриптов нет: заставку убирает splash.js (script-src 'self'). -->
@@ -48,9 +51,8 @@
 
   <title>ARUU — витрина и заказы для бизнеса</title>
   <link rel="manifest" href="manifest.json">
-  <!-- Раньше начать загрузку: код приложения качается сразу, параллельно с загрузчиком Flutter;
+  <!-- main.dart.js (preload) и flutter_bootstrap.js подключает go.js — только если это не покупатель по ссылке витрины;
        соединение с сервером движка (CanvasKit) открывается заранее -->
-  <link rel="preload" href="main.dart.js" as="script">
   <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
   <!-- Заставка до первого кадра Flutter: фон приложения, знак ARUU, словесный знак и бегущая полоска.
        Светлая/тёмная — по теме телефона. -->
@@ -93,6 +95,6 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-  <script src="flutter_bootstrap.js" async></script>
+  <!-- flutter_bootstrap.js подключает go.js (async) -->
 </body>
 </html>

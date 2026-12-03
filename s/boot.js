@@ -1,0 +1,30 @@
+// ARUU — первый (блокирующий, крошечный) скрипт лёгкой витрины.
+// 1) Защита от встраивания в рамку — та же логика, что web/frame.js (REVIEW_SEC2 п. 2).
+// 2) Сразу запускает запрос данных (витрина ?s= или заказ ?o=), не дожидаясь основного s.js: экономит время на Slow 4G.
+// Адрес и anon-ключ Supabase — те же, что в приложении (lib/data/supa.dart: supaUrl, supaAnon).
+(function () {
+  var framed;
+  try { framed = window.top !== window.self; } catch (e) { framed = true; }
+  if (framed) {
+    document.documentElement.style.display = 'none';
+    window.__aruuFramed = true;
+    try { window.top.location.replace(window.self.location.href); } catch (e) { /* sandbox / чужой origin — остаёмся пустыми */ }
+    try { window.stop(); } catch (e) {}
+    return;
+  }
+  var C = window.ARUU = {
+    supa: 'https://mugzpapozmuryzkfqldr.supabase.co',
+    anon: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im11Z3pwYXBvem11cnl6a2ZxbGRyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTM1MTU1MjgsImV4cCI6MjEwOTA5MTUyOH0.y2BkmNMW4OpYxQZL6JBECcRBZzIA-hH5013J1GJwjt4',
+  };
+  if (!window.fetch || !window.URLSearchParams) return;
+  var q = new URLSearchParams(location.search);
+  var o = (q.get('o') || '').trim().toLowerCase(), s = (q.get('s') || '').trim().toLowerCase();
+  var fn, k, v;
+  if (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(o)) { fn = 'aruu_order_status'; k = 'p_order_id'; v = o; }
+  else if (/^[a-z0-9][a-z0-9-]{1,38}[a-z0-9]$/.test(s)) { fn = 'aruu_storefront'; k = 'p_slug'; v = s; }
+  if (!fn) return;
+  // GET без своих заголовков — «простой» запрос: браузер не тратит лишний круг на OPTIONS
+  var url = C.supa + '/rest/v1/rpc/' + fn + '?' + k + '=' + encodeURIComponent(v) + '&apikey=' + C.anon;
+  C.first = { key: fn + ':' + v, res: fetch(url, { credentials: 'omit', cache: 'no-store' }) };
+  C.first.res.catch(function () {});
+})();

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<!-- Лёгкая витрина покупателя ARUU (/aruu/s/?s=<slug>, заказ — ?o=<токен>): чистый HTML/CSS/JS без Flutter.
+     CSP: только свои скрипты и стили (никаких встроенных), данные и фото — только Supabase проекта.
+     CSP — первым, до ссылок на ресурсы: иначе браузер не начинает качать их заранее. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: https://mugzpapozmuryzkfqldr.supabase.co; connect-src https://mugzpapozmuryzkfqldr.supabase.co; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://mugzpapozmuryzkfqldr.supabase.co" crossorigin>
+<link rel="preconnect" href="https://mugzpapozmuryzkfqldr.supabase.co">
+<link rel="stylesheet" href="s.css">
+<script src="s.js" defer></script>
+<!-- boot.js — крошечный и блокирующий: защита от рамки (как ../frame.js) до первой отрисовки и сразу запрос данных -->
+<script src="boot.js"></script>
+<meta name="theme-color" content="#F3F3EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1311" media="(prefers-color-scheme: dark)">
+<meta name="description" content="Меню и заказ онлайн — ARUU">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Меню и заказ онлайн — ARUU">
+<meta property="og:description" content="Выберите в меню и оформите заказ без звонков">
+<meta property="og:image" content="https://ingenious-builder.github.io/aruu/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>Меню — ARUU</title>
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+</head>
+<body>
+<div id="app" aria-busy="true">
+  <div class="sk-wrap" aria-hidden="true">
+    <div class="sk sk-cover"></div>
+    <div class="sk sk-line"></div>
+    <div class="sk sk-line short"></div>
+    <div class="sk sk-row"></div>
+    <div class="sk sk-row"></div>
+    <div class="sk sk-row"></div>
+    <div class="sk sk-row"></div>
+  </div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript><p class="nojs">Чтобы заказать, включите JavaScript в браузере.</p></noscript>
+</body>
+</html>

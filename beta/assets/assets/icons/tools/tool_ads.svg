@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"><defs><linearGradient id="ads-hd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f9a6f"/><stop offset="1" stop-color="#0a4f3a"/></linearGradient><linearGradient id="ads-bk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f9a6f"/><stop offset="1" stop-color="#0a4f3a"/></linearGradient><linearGradient id="ads-c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fc495"/><stop offset="1" stop-color="#0f6b4f"/></linearGradient><linearGradient id="ads-rm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9f6e8"/><stop offset="1" stop-color="#1f9a6f"/></linearGradient></defs><ellipse cx="64" cy="117" rx="40" ry="5" fill="#0f6b4f" opacity=".18"/><g transform="rotate(-14 58 64)">
+<path d="M46 76L52 100Q53 104 57 103L62 102Q66 101 65 97L59 76Z" fill="url(#ads-hd)"/>
+<rect x="18" y="49" width="20" height="30" rx="7" fill="url(#ads-bk)"/>
+<path d="M32 50L80 28Q86 26 86 32V96Q86 102 80 100L32 78Z" fill="url(#ads-c)"/>
+<ellipse cx="86" cy="64" rx="9" ry="36" fill="url(#ads-rm)"/><ellipse cx="87.5" cy="64" rx="5.5" ry="29" fill="#0a4f3a"/>
+<path d="M36 53L78 34" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" opacity=".4"/>
+<rect x="44" y="58" width="22" height="12" rx="6" fill="#f6b445"/></g>
+<path d="M104 40Q113 56 108 74" stroke="#f6b445" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M115 28Q128 54 120 84" stroke="#ffd889" stroke-width="6" fill="none" stroke-linecap="round"/></svg>

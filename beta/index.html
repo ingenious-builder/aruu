@@ -28,8 +28,8 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://mugzpapozmuryzkfqldr.supabase.co; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' blob: data: https://mugzpapozmuryzkfqldr.supabase.co wss://mugzpapozmuryzkfqldr.supabase.co https://www.gstatic.com https://fonts.gstatic.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="theme-color" content="#F3F3EF" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0F1311" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#DCE9E1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0D1411" media="(prefers-color-scheme: dark)">
   <meta name="description" content="ARUU: витрина, каталог, AI-фото и заказы для малого бизнеса Бишкека">
   <meta property="og:type" content="website">
   <meta property="og:title" content="ARUU — витрина и заказы для бизнеса">
@@ -57,14 +57,15 @@
   <!-- Заставка до первого кадра Flutter: фон приложения, знак ARUU, словесный знак и бегущая полоска.
        Светлая/тёмная — по теме телефона. -->
   <style>
-    html, body { margin: 0; height: 100%; background: #F3F3EF; }
+    html, body { margin: 0; height: 100%; background: #DCE9E1; }
+    /* «Матовое стекло»: заставка в тон размытого фона гор (assets/glass/bg_main.webp) */
     #splash { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
-              background: #F3F3EF; transition: opacity .28s ease-out; z-index: 10; }
-    #splash img { width: 88px; height: 88px; border-radius: 21px; box-shadow: 0 14px 32px rgba(12, 125, 88, .22); }
+              background: linear-gradient(180deg, #E8F0F2 0%, #DCE9E1 45%, #CFE0C9 100%); transition: opacity .28s ease-out; z-index: 10; }
+    #splash img { width: 88px; height: 88px; border-radius: 21px; box-shadow: 0 14px 32px rgba(14, 140, 99, .22); }
     #splash .w { margin-top: 22px; font: 500 19px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-                 letter-spacing: 8px; padding-left: 8px; color: #1F2421; }
-    #splash .bar { margin-top: 26px; width: 120px; height: 3px; border-radius: 2px; background: rgba(12, 125, 88, .14); overflow: hidden; }
-    #splash .bar i { display: block; width: 40%; height: 100%; border-radius: 2px; background: #0C7D58;
+                 letter-spacing: 8px; padding-left: 8px; color: #173328; }
+    #splash .bar { margin-top: 26px; width: 120px; height: 3px; border-radius: 2px; background: rgba(14, 140, 99, .14); overflow: hidden; }
+    #splash .bar i { display: block; width: 40%; height: 100%; border-radius: 2px; background: #0E8C63;
                      animation: run 1.15s cubic-bezier(.45, 0, .25, 1) infinite; }
     @keyframes run { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
     #splash.done { opacity: 0; pointer-events: none; }
@@ -76,29 +77,29 @@
     html.ob #splash > img, html.ob #splash > .w, html.ob #splash > .bar { display: none; }
     html.ob #splash { justify-content: flex-start; align-items: stretch; }
     html.ob #ob { display: flex; flex-direction: column; width: 100%; max-width: 560px; margin: 0 auto; height: 100%; box-sizing: border-box;
-                  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #1F2421; }
+                  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #173328; }
     #ob .hd { display: flex; align-items: center; height: 68px; padding: 0 20px; }
     #ob .hd img { width: 36px; height: 36px; border-radius: 10px; }
     #ob .hd b { margin-left: 14px; font-weight: 500; font-size: 18px; letter-spacing: 7px; }
     #ob .hd span { margin-left: auto; font-size: 14px; font-weight: 500; color: #5B625E; }
-    #ob .card { flex: 1 1 auto; min-height: 260px; max-height: 492px; margin: 0 20px; border-radius: 30px; background: #DDEFE6;
+    #ob .card { flex: 1 1 auto; min-height: 260px; max-height: 492px; margin: 0 20px; border-radius: 30px; background: rgba(255, 255, 255, .52); border: 1px solid rgba(255, 255, 255, .75);
                 display: flex; align-items: center; justify-content: center; }
     #ob .grid { display: grid; grid-template-columns: repeat(3, 84px); gap: 12px; margin-top: 30px; }
     #ob .t { width: 84px; height: 84px; border-radius: 20px; background: #fff; box-shadow: 0 6px 16px rgba(12, 60, 40, .08);
              display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding-bottom: 14px; box-sizing: border-box;
-             font-size: 11.5px; color: #1F2421; }
+             font-size: 11.5px; color: #173328; }
     #ob .t i { width: 22px; height: 22px; border-radius: 6px; background: #D5E9DF; margin-bottom: 10px; }
     #ob .t.c { background: linear-gradient(160deg, #0E8A60, #0A5E42); justify-content: center; padding: 0; }
     #ob .t.c img { width: 52px; height: 52px; border-radius: 14px; }
     #ob .tx { padding: 28px 20px 0; }
-    #ob .n { font-size: 13px; font-weight: 600; letter-spacing: 2px; color: #0C7D58; }
+    #ob .n { font-size: 13px; font-weight: 600; letter-spacing: 2px; color: #0E8C63; }
     #ob h1 { margin: 14px 0 10px; font-size: 27px; line-height: 1.15; font-weight: 700; letter-spacing: -.3px; }
     #ob p { margin: 0; font-size: 15.5px; line-height: 1.45; color: #5B625E; }
     #ob .ft { display: flex; align-items: center; padding: 22px 20px 16px; margin-top: auto; }
     #ob .tx { padding-top: 34px !important; }
     #ob .dots i { display: inline-block; width: 8px; height: 8px; border-radius: 4px; background: #D6DAD7; margin-right: 6px; }
-    #ob .dots i:first-child { width: 26px; background: #0C7D58; }
-    #ob .go { margin-left: auto; height: 54px; padding: 0 24px; border-radius: 27px; background: #0C7D58; color: #fff; opacity: .55;
+    #ob .dots i:first-child { width: 26px; background: #0E8C63; }
+    #ob .go { margin-left: auto; height: 54px; padding: 0 24px; border-radius: 27px; background: #0E8C63; color: #fff; opacity: .55;
               display: flex; align-items: center; font-size: 16px; font-weight: 600; }
     #ob .ld { position: absolute; left: 0; right: 0; bottom: 4px; text-align: center; font-size: 12px; color: #8A918D; }
     #ob img { box-shadow: none; }
@@ -107,10 +108,10 @@
       #ob .t i { background: #24382E; } #ob .hd span, #ob p { color: #A9B1AC; } #ob .dots i { background: #39413C; }
     }
     @media (prefers-color-scheme: dark) {
-      html, body, #splash { background: #0F1311; }
+      html, body, #splash { background: #0D1411; } #splash { background: linear-gradient(180deg, #121C18, #0D1411 60%, #0F1A14); }
       #splash .w { color: #ECEFEA; }
       #splash .bar { background: rgba(52, 184, 136, .18); }
-      #splash .bar i { background: #34B888; }
+      #splash .bar i { background: #2FB383; }
       #splash img { box-shadow: none; }
     }
     @media (prefers-reduced-motion: reduce) { #splash .bar i { animation: none; width: 100%; opacity: .5; } }

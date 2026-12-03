@@ -171,7 +171,7 @@ button{font:inherit;color:inherit}
 .hint{margin-top:22px;font-size:14px;color:var(--muted)}
 @media (min-width:1024px){.ai{grid-template-columns:1fr 1fr;gap:72px}.hint{display:none}}
 
-.ba{--pos:50%;position:relative;aspect-ratio:1;border-radius:var(--r-l);overflow:hidden;background:var(--surface);box-shadow:var(--sh-2);touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none;max-width:560px;margin:0 auto}
+.ba{--pos:50%;position:relative;aspect-ratio:4/5;border-radius:var(--r-l);overflow:hidden;background:var(--surface);box-shadow:var(--sh-2);touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none;max-width:560px;margin:0 auto}
 .ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
 .ba__after{transition:opacity .35s var(--ease)}
 .ba__after.is-swap{opacity:0}

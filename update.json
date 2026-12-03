@@ -1,8 +1,8 @@
 {
-    "version":  "0.1.0",
-    "build":  4,
-    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.1.0/ARUU-v0.1.0-arm64.apk",
-    "sha256":  "21701e563203a304095da714a3ab220877a331612d5398f8e0ab0a070636feb5",
-    "notes":  "Первый выпуск: кабинет, каталог, AI-фото на H3, витрина, заказы, маркетинг, QR, ru/ky",
+    "version":  "0.1.1",
+    "build":  5,
+    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.1.1/ARUU-v0.1.1-arm64.apk",
+    "sha256":  "294a8ecea7157bf4de9ab26ff2e203371ab4629a7b98229136361c004feb8952",
+    "notes":  "Витрина заново: компактная шапка, хиты, открыто/закрыто по часам, живая демо-кофейня. Версия для компьютера с боковым меню. Заставка и загрузка быстрее (шрифты 950→140 КБ). Принять заказ в одно касание. Суммы с пробелами.",
     "force":  false
 }

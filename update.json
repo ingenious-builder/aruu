@@ -1,8 +1,8 @@
 {
-    "version":  "0.6.5",
-    "build":  24,
-    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.6.5/ARUU-v0.6.5-arm64.apk",
-    "sha256":  "7cb43b4613a7ee94a4f015ea902e76637acbf09e912ff607e4a66315e5189d37",
-    "notes":  "Значки инструментов: объёмные (вариант B), новые «ИИ-помощник» и «Текст»",
+    "version":  "0.6.6",
+    "build":  25,
+    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.6.6/ARUU-v0.6.6-arm64.apk",
+    "sha256":  "6b73b7c0fed4600d776fa0b732fb374364cd39e5d3ce9135f59babb562bb18a2",
+    "notes":  "CRM: календарь недели, напоминание клиенту за 2 часа; демо CRM — одно заведение, записи в рабочие часы",
     "force":  false
 }

@@ -1,8 +1,8 @@
 {
-    "version":  "0.6.4",
-    "build":  23,
-    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.6.4/ARUU-v0.6.4-arm64.apk",
-    "sha256":  "15bfade038eef2b3055a62fc57acad75b99bc6c89798f1416b3fe3c8c6710fa9",
-    "notes":  "Значки инструментов: объёмные 3D (вариант B)",
+    "version":  "0.6.5",
+    "build":  24,
+    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.6.5/ARUU-v0.6.5-arm64.apk",
+    "sha256":  "7cb43b4613a7ee94a4f015ea902e76637acbf09e912ff607e4a66315e5189d37",
+    "notes":  "Значки инструментов: объёмные (вариант B), новые «ИИ-помощник» и «Текст»",
     "force":  false
 }

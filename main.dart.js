@@ -74420,7 +74420,7 @@ return a.p(0,B.at)?s.y:s.d},
 $S:9}
 A.xj.prototype={
 t(a){var s,r=null,q=t.q.a(A.w(a).c.h(0,A.T(t.R))).k4,p=this.d,o=this.c
-switch("C"){case"A":return new A.k3(A.e7(r,r,r,new A.Nv(A.cpr(o),q,r,r),new A.a4(p,p)),r)
+switch("B"){case"A":return new A.k3(A.e7(r,r,r,new A.Nv(A.cpr(o),q,r,r),new A.a4(p,p)),r)
 case"B":s=A.cpr(o)
 return A.Fn(A.z5("assets/tool3d/"+s+".webp",B.a1,r,new A.bh1(this,s,q),!1,B.dC,B.fc,!1,p,p),p)
 case"C":return new A.auN(A.cpr(o),p,r)
@@ -74433,7 +74433,7 @@ A.adE.prototype={
 t(a){var s,r,q,p,o,n,m=this,l=null,k=t.q.a(A.w(a).c.h(0,A.T(t.R)))
 k.toString
 s=m.d
-switch("C"){case"A":r=m.c
+switch("B"){case"A":r=m.c
 q=B.byQ[B.f.X(r.a,11)]
 return new A.k3(A.e7(A.Fn(A.a3(r,B.E,l,s*0.58),s),l,l,new A.Nv(l,k.k4,q,l),new A.a4(s,s)),l)
 case"B":r=A.ak(s*0.3)

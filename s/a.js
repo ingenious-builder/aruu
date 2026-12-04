@@ -297,7 +297,7 @@
         h('div', { class: 'chips days' }, days.map(function (d) { return h('button', { class: 'chip day' + (st.day && ymd(st.day) === ymd(d) ? ' on' : ''), on: { click: function () { pickDay(d); } } }, [h('b', { text: d.getDate() + ' ' + MON[d.getMonth()] }), h('small', { text: WD[d.getDay()] })]); })),
         h('div', { class: 'lbl', text: 'Время' }),
         crm && !st.svc ? h('p', { class: 'muted', text: 'Сначала выберите услугу' }) : st.loading ? h('p', { class: 'muted', text: 'Ищем свободное время…' }) : st.day && !times.length ? h('p', { class: 'muted', text: 'На этот день свободного времени нет' }) : null,
-        st.day ? h('div', { class: 'chips' }, times.map(function (t) { return h('button', { class: 'chip' + (st.time === t ? ' on' : ''), text: t, on: { click: function () { st.time = t; render(); } } }); })) : null,
+        st.day ? h('div', { class: 'chips' }, times.map(function (t) { return h('button', { class: 'chip' + (st.time === t ? ' on' : ''), text: t, on: { click: function () { st.time = t; render(); } } }); })) : h('p', { class: 'muted', text: 'Сначала выберите день' }),
         nm.el, ph.el, send])]);
     },
     cart: function (b) {

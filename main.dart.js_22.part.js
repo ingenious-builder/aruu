@@ -1,12 +1,12 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B={
-cIw(){if($.ma.length!==0)return
+cIC(){if($.mc.length!==0)return
 var y=new A.am(Date.now(),0,!1).b1(-18e7)
 new A.am(Date.now(),0,!1).b1(-6e7)
-$.ma.push(new C.jP("demo-1","\u041a\u043e\u0444\u0435\u0439\u043d\u044f \u0421\u0430\u0439","kg.aruu.c.sai_coffee","","app",D.fT,1,174e5,null,"demo.apk",y))}},C,D
+$.mc.push(new C.jQ("demo-1","\u041a\u043e\u0444\u0435\u0439\u043d\u044f \u0421\u0430\u0439","kg.aruu.c.sai_coffee","","app",D.fT,1,174e5,null,"demo.apk",y))}},C,D
 A=c[0]
 B=a.updateHolder(c[13],B)
 C=c[14]
 D=c[16]
 var z=a.updateTypes([])};
-(a=>{a["43L3FkdV5+vQupfXWoxtfDOjjhA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["ype6rwqLEafUV1MqQkjxBmi81AA="]=a.current})($__dart_deferred_initializers__);

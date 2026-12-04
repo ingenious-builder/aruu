@@ -1,8 +1,8 @@
 {
-    "version":  "0.6.2",
-    "build":  21,
-    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.6.2/ARUU-v0.6.2-arm64.apk",
-    "sha256":  "e25ad2a2dd026c63e415d8f9f552dfac3616c7f6937cc9a9e1e8b6612ffc6eb4",
-    "notes":  "Стеклянные экраны ИИ-фото и студии, листы вместо диалогов, исправлены вылезания в CRM и калькуляторе, витрина: карточка лояльности и выбор времени, ИИ в конструкторе, загрузка своего фото",
+    "version":  "0.6.3",
+    "build":  22,
+    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.6.3/ARUU-v0.6.3-arm64.apk",
+    "sha256":  "d0273f397857b3312a98be71dd81eef9e767ba0f5f165344c9be57863fbbc17e",
+    "notes":  "Новые значки инструментов: чистые линейные с цветной точкой (вариант C)",
     "force":  false
 }

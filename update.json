@@ -1,8 +1,8 @@
 {
-    "version":  "0.6.3",
-    "build":  22,
-    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.6.3/ARUU-v0.6.3-arm64.apk",
-    "sha256":  "d0273f397857b3312a98be71dd81eef9e767ba0f5f165344c9be57863fbbc17e",
-    "notes":  "Новые значки инструментов: чистые линейные с цветной точкой (вариант C)",
+    "version":  "0.6.4",
+    "build":  23,
+    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.6.4/ARUU-v0.6.4-arm64.apk",
+    "sha256":  "15bfade038eef2b3055a62fc57acad75b99bc6c89798f1416b3fe3c8c6710fa9",
+    "notes":  "Значки инструментов: объёмные 3D (вариант B)",
     "force":  false
 }

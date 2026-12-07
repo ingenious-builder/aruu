@@ -1,12 +1,9 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B={
-cHX(){if($.md.length!==0)return
-var y=new A.an(Date.now(),0,!1).b0(-18e7)
-new A.an(Date.now(),0,!1).b0(-6e7)
-$.md.push(new C.jR("demo-1","\u041a\u043e\u0444\u0435\u0439\u043d\u044f \u0421\u0430\u0439","kg.aruu.c.sai_coffee","","app",D.fW,1,174e5,null,"demo.apk",y))}},C,D
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B
 A=c[0]
-B=a.updateHolder(c[13],B)
-C=c[14]
-D=c[16]
-var z=a.updateTypes([])};
-(a=>{a["DlxTjwVPatOY6rDeABqUd23b2/E="]=a.current})($__dart_deferred_initializers__);
+B=c[66]
+var z=a.updateTypes([]);(function constants(){var y=a.makeConstList
+B.N_=new A.bz(4e5)
+B.DE=new A.H(61487,"MaterialIcons",!1)
+B.lY=y(["\u044f\u043d\u0432","\u0444\u0435\u0432","\u043c\u0430\u0440","\u0430\u043f\u0440","\u043c\u0430\u044f","\u0438\u044e\u043d","\u0438\u044e\u043b","\u0430\u0432\u0433","\u0441\u0435\u043d","\u043e\u043a\u0442","\u043d\u043e\u044f","\u0434\u0435\u043a"],A.am("w<m>"))})()};
+(a=>{a["W3MSsUTIuVaIajfrVP4Wb0ZxvTI="]=a.current})($__dart_deferred_initializers__);

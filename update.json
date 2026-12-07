@@ -1,8 +1,8 @@
 {
-    "version":  "0.7.5",
-    "build":  32,
-    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.7.5/ARUU-v0.7.5-arm64.apk",
-    "sha256":  "8083cab2e5779a505b8ef9312c7451de4359582e72dcd174f7084b0396535b23",
-    "notes":  "Знакомство и вход на фоне гор, один список «Что дальше» с шагом уведомлений о заказах, превью вывески видно при вводе текста, значки 3c в меню ПК",
+    "version":  "0.7.6",
+    "build":  33,
+    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.7.6/ARUU-v0.7.6-arm64.apk",
+    "sha256":  "9fab9016857c6731fa8c7e9feb9e6382e01cefccd00c7eab5e4b09d931e989ac",
+    "notes":  "Шапки-пилюли у «Мой бизнес» и «Заказы»; маски телефона +996 и госномера; «Любой свободный мастер» при записи; заставка с горами; «Хиты» под категориями; карточка «Сегодня» для услуг",
     "force":  false
 }

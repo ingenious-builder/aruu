@@ -8,22 +8,18 @@
   var t = /[?&]theme=(dark|light)/.exec(location.search), saved = null;
   try { saved = JSON.parse(localStorage.getItem('flutter.aruu_theme') || 'null'); } catch (e) {}
   if (!t && (saved === 'dark' || (saved === 'system' && matchMedia('(prefers-color-scheme: dark)').matches))) t = [0, 'dark'];
-  if (t) {
-    var dark = t[1] === 'dark';
-    var bg = dark ? '#0F1311' : '#F3F3EF';
-    document.documentElement.style.background = bg;
-    document.body.style.background = bg;
-    s.style.background = bg;
-    s.querySelector('.w').style.color = dark ? '#ECEFEA' : '#1F2421';
+  // 0.7.6 (UX3 № 28): фон — фото гор, тёмная тема — вечерние горы; белой заливки нет
+  if (t && t[1] === 'dark') {
+    s.classList.add('dk');
+    document.documentElement.style.background = '#1B2430';
+    document.body.style.background = '#1B2430';
+    s.querySelector('.w').style.color = '#ECEFEA';
   }
   // витрина по ?s=slug: человек должен понять, что попал куда надо, пока грузится Flutter
   if (/[?&]s=[^&]/.test(location.search)) {
     var ky = /^ky/i.test(navigator.language || '');
-    var m = document.createElement('div');
-    m.className = 'm';
-    m.textContent = ky ? 'Меню жүктөлүүдө…' : 'Загружаем меню…';
-    m.style.cssText = 'margin-top:14px;font:500 15px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;opacity:.7;color:' + getComputedStyle(s.querySelector('.w')).color;
-    s.appendChild(m);
+    var m = s.querySelector('.m');
+    if (m) { m.removeAttribute('data-ky'); m.textContent = ky ? 'Меню жүктөлүүдө…' : 'Загружаем меню…'; }
   }
   // кыргызский ?lang=ky — тексты HTML-копии первого экрана (#ob, data-ky)
   if (/[?&]lang=ky/.test(location.search)) {

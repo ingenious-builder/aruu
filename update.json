@@ -1,8 +1,8 @@
 {
-    "version":  "0.7.7",
-    "build":  34,
-    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.7.7/ARUU-v0.7.7-arm64.apk",
-    "sha256":  "6948c173bc52d5ca537aeffba1dc3357678748454db796401322cfed577457f4",
-    "notes":  "Навигация под большой палец",
+    "version":  "0.7.8",
+    "build":  35,
+    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.7.8/ARUU-v0.7.8-arm64.apk",
+    "sha256":  "e11258b7a49b668aae78cfa3f3010b2ec46a8e770db0aea2c5a289eb8f3ed103",
+    "notes":  "Что нового: ИИ-тексты, «Анализ ниши», реклама, советы по продажам и опрос CRM отвечают за секунды — без очереди видеокарты. Доставка с витрины видна в заказе. Кыргызский перевод снова полный.",
     "force":  false
 }

@@ -4,7 +4,7 @@ b3b(d){var y,x=null,w=$.a8n()
 if(w.b.test(d))return new A.pr("assets/"+d+".webp",x,x)
 y=A.BS(d)
 return y==null?x:new A.my(y,1,x,C.jE)},
-cgv(d){var y
+cgx(d){var y
 A:{if("tires"===d||"sto"===d){y="tires"
 break A}if("carwash"===d){y="carwash"
 break A}if("beauty"===d){y="salon"
@@ -31,7 +31,7 @@ C=c[2]
 D=a.updateHolder(c[23],D)
 B=c[53]
 var z=a.updateTypes(["hC<Y>?(m)"]);(function installTearOffs(){var y=a._static_1
-y(D,"cBM","b3b",0)})();(function constants(){B.nb=new A.v(1,0.054901960784313725,0.48627450980392156,0.4,C.x)
+y(D,"cBN","b3b",0)})();(function constants(){B.nb=new A.v(1,0.054901960784313725,0.48627450980392156,0.4,C.x)
 B.lz=new A.H(63025,"MaterialIcons",!1)
 B.qz=new A.H(983198,"MaterialIcons",!1)
 B.Pk=new A.H(983632,"MaterialIcons",!1)
@@ -47,5 +47,5 @@ B.pG=new A.v(1,0.7843137254901961,0.6627450980392157,0.49411764705882355,C.x)
 B.Pm=new A.H(983730,"MaterialIcons",!1)
 B.Lb=new A.v(1,0.984313725490196,0.9607843137254902,0.9254901960784314,C.x)
 B.OS=new A.H(62987,"MaterialIcons",!1)})();(function lazyInitializers(){var y=a.lazyFinal
-y($,"d9r","a8n",()=>A.ah("^demo/[a-z0-9_]{1,40}$",!0,!1))})()};
-(a=>{a["4Hof5eWoXrKk9CZzA4j2lbuPNQI="]=a.current})($__dart_deferred_initializers__);
+y($,"d9u","a8n",()=>A.ah("^demo/[a-z0-9_]{1,40}$",!0,!1))})()};
+(a=>{a["jaBJvuvL92SrKrlv50O/xT4Ipq8="]=a.current})($__dart_deferred_initializers__);

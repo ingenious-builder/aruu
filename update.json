@@ -1,8 +1,8 @@
 {
-    "version":  "0.6.6",
-    "build":  25,
-    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.6.6/ARUU-v0.6.6-arm64.apk",
-    "sha256":  "6b73b7c0fed4600d776fa0b732fb374364cd39e5d3ce9135f59babb562bb18a2",
-    "notes":  "CRM: календарь недели, напоминание клиенту за 2 часа; демо CRM — одно заведение, записи в рабочие часы",
+    "version":  "0.7.1",
+    "build":  28,
+    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.7.1/ARUU-v0.7.1-arm64.apk",
+    "sha256":  "9d54185925b4887424caee4af353a3394dfd377d94c91067716d7aa4b58eb12b",
+    "notes":  "Новый дизайн «стекло над горами» во всём приложении: «Для себя», CRM, витрина, ИИ-фото.",
     "force":  false
 }

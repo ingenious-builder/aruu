@@ -2,7 +2,7 @@
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B
 A=c[0]
 B=c[65]
-var z=a.updateTypes([]);(function constants(){B.AC=new A.kv(1,-1)
-B.P0=new A.F(63288,"MaterialIcons",!1)
-B.aeh=new A.kP("WhatsApp",null,null,null,null,null,null,null,null,null,null)})()};
-(a=>{a["hvCef6EU0szZBvsZ6gqn1gHEKpI="]=a.current})($__dart_deferred_initializers__);
+var z=a.updateTypes([]);(function constants(){B.AD=new A.kw(1,-1)
+B.P_=new A.H(63288,"MaterialIcons",!1)
+B.aek=new A.kQ("WhatsApp",null,null,null,null,null,null,null,null,null,null)})()};
+(a=>{a["2faSKUuGM0wXN8hk9YVMMTdhNnw="]=a.current})($__dart_deferred_initializers__);

@@ -299,3 +299,30 @@ textarea.inp { resize: vertical; min-height: 84px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ── 3c «Стекло» (0.7.4, Fable № 15): тот же вид, что владелец видит во «Витрине» приложения — изумруд, Inter и
+   Inter Tight, светлое стекло с белой кромкой. Горы не рисуем: это знак ARUU, а здесь витрина бизнеса. Блюра нет —
+   на дешёвых телефонах он дорогой; стекло — плотная белая заливка над мягким светлым фоном. ── */
+@font-face { font-family: AInter; src: url(f/inter-400.woff) format('woff'); font-weight: 400 500; font-display: swap; }
+@font-face { font-family: AInter; src: url(f/inter-600.woff) format('woff'); font-weight: 600 900; font-display: swap; }
+@font-face { font-family: ATight; src: url(f/tight-600.woff) format('woff'); font-weight: 400 600; font-display: swap; }
+@font-face { font-family: ATight; src: url(f/tight-700.woff) format('woff'); font-weight: 700 900; font-display: swap; }
+:root {
+  --bg: #EDF3EF; --surface: rgba(255,255,255,.84); --surface2: rgba(255,255,255,.62); --line: rgba(255,255,255,.9);
+  --ink: #0D1F18; --ink2: #22352C; --ink3: #4C5E55;
+  --primary: #0B7A56; --primary-ink: #0A6A4B; --primary-soft: rgba(11,122,86,.14);
+  --hero-top: #0B7A56; --hero-bottom: #05472F; --pill-sel: #0B7A56; --pill-sel-ink: #FFFFFF;
+  --shadow: 0 6px 22px rgba(13,31,24,.07); --lift: 0 10px 30px rgba(13,31,24,.12);
+  --font: AInter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) body { background: linear-gradient(180deg, #E4EFE9 0%, #F1F5F2 42%, #EEF2EF 100%) fixed; } }
+:root[data-theme="light"] body { background: linear-gradient(180deg, #E4EFE9 0%, #F1F5F2 42%, #EEF2EF 100%) fixed; }
+.h2, .grp, .who h1, .plain .bar2 h1, .hero h2, .money, .cartbar .money, .tot { font-family: ATight, var(--font); letter-spacing: -.01em; }
+.item, .hit, .tile { border-color: var(--line); box-shadow: var(--shadow); }
+.item { border-radius: 20px; }
+.tile { border-radius: 22px; }
+.pill { background: var(--surface); border-color: var(--line); }
+/* панель категорий прозрачная, пока не прилипла; прилипла — стекло (Fable № 25) */
+.cats { background: transparent; }
+.cats.stuck { background: var(--bg); box-shadow: 0 1px 0 var(--line); }
+.cartbar { background: linear-gradient(135deg, #0B7A56, #05472F); }

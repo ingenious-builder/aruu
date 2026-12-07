@@ -4,7 +4,10 @@
 (function () {
   var s = document.getElementById('splash');
   if (!s) return;
-  var t = /[?&]theme=(dark|light)/.exec(location.search);
+  // 07.12: по умолчанию светлая; тёмная — если человек сам выбрал её в приложении (shared_preferences: flutter.aruu_theme)
+  var t = /[?&]theme=(dark|light)/.exec(location.search), saved = null;
+  try { saved = JSON.parse(localStorage.getItem('flutter.aruu_theme') || 'null'); } catch (e) {}
+  if (!t && (saved === 'dark' || (saved === 'system' && matchMedia('(prefers-color-scheme: dark)').matches))) t = [0, 'dark'];
   if (t) {
     var dark = t[1] === 'dark';
     var bg = dark ? '#0F1311' : '#F3F3EF';

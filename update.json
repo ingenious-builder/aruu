@@ -1,8 +1,8 @@
 {
-    "version":  "0.7.1",
-    "build":  28,
-    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.7.1/ARUU-v0.7.1-arm64.apk",
-    "sha256":  "9d54185925b4887424caee4af353a3394dfd377d94c91067716d7aa4b58eb12b",
-    "notes":  "Новый дизайн «стекло над горами» во всём приложении: «Для себя», CRM, витрина, ИИ-фото.",
+    "version":  "0.7.2",
+    "build":  29,
+    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.7.2/ARUU-v0.7.2-arm64.apk",
+    "sha256":  "5b48e89c9e9f7d64ce73f59fbe2a733fbd0d5385b12454380ec5af408aebb77b",
+    "notes":  "Быстрее открывается и плавнее работает. Нижняя панель с кнопкой «Спросить», выбор темы в настройках.",
     "force":  false
 }

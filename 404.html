@@ -28,8 +28,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://mugzpapozmuryzkfqldr.supabase.co; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' blob: data: https://mugzpapozmuryzkfqldr.supabase.co wss://mugzpapozmuryzkfqldr.supabase.co https://www.gstatic.com https://fonts.gstatic.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="theme-color" content="#DCE9E1" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0D1411" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#DCE9E1">
   <meta name="description" content="ARUU: витрина, каталог, AI-фото и заказы для малого бизнеса Бишкека">
   <meta property="og:type" content="website">
   <meta property="og:title" content="ARUU — витрина и заказы для бизнеса">
@@ -103,11 +102,11 @@
               display: flex; align-items: center; font-size: 16px; font-weight: 600; }
     #ob .ld { position: absolute; left: 0; right: 0; bottom: 4px; text-align: center; font-size: 12px; color: #8A918D; }
     #ob img { box-shadow: none; }
-    @media (prefers-color-scheme: dark) {
+    @media not all { /* 07.12: тёмная заставка — только по выбору в приложении (splash.js), не по системе */
       #ob { color: #ECEFEA !important; } #ob .card { background: #16231D; } #ob .t { background: #1E2A24; color: #ECEFEA; box-shadow: none; }
       #ob .t i { background: #24382E; } #ob .hd span, #ob p { color: #A9B1AC; } #ob .dots i { background: #39413C; }
     }
-    @media (prefers-color-scheme: dark) {
+    @media not all { /* 07.12: тёмная заставка — только по выбору в приложении (splash.js), не по системе */
       html, body, #splash { background: #0D1411; } #splash { background: linear-gradient(180deg, #121C18, #0D1411 60%, #0F1A14); }
       #splash .w { color: #ECEFEA; }
       #splash .bar { background: rgba(52, 184, 136, .18); }

@@ -1,10 +1,10 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,D={
-b3b(d){var y,x=null,w=$.a8n()
-if(w.b.test(d))return new A.pr("assets/"+d+".webp",x,x)
-y=A.BS(d)
-return y==null?x:new A.my(y,1,x,C.jE)},
-cgx(d){var y
+b3s(d){var y,x=null,w=$.a8y()
+if(w.b.test(d))return new A.pw("assets/"+d+".webp",x,x)
+y=A.BW(d)
+return y==null?x:new A.mE(y,1,x,C.jF)},
+chd(d){var y
 A:{if("tires"===d||"sto"===d){y="tires"
 break A}if("carwash"===d){y="carwash"
 break A}if("beauty"===d){y="salon"
@@ -29,23 +29,23 @@ break A}return y}},B
 A=c[0]
 C=c[2]
 D=a.updateHolder(c[23],D)
-B=c[53]
+B=c[55]
 var z=a.updateTypes(["hC<Y>?(m)"]);(function installTearOffs(){var y=a._static_1
-y(D,"cBN","b3b",0)})();(function constants(){B.nb=new A.v(1,0.054901960784313725,0.48627450980392156,0.4,C.x)
-B.lz=new A.H(63025,"MaterialIcons",!1)
-B.qz=new A.H(983198,"MaterialIcons",!1)
-B.Pk=new A.H(983632,"MaterialIcons",!1)
-B.KI=new A.v(1,0.06666666666666667,0.07058823529411765,0.0784313725490196,C.x)
-B.u3=new A.v(1,0.9490196078431372,0.7019607843137254,0.23921568627450981,C.x)
-B.pF=new A.v(1,0.12156862745098039,0.43529411764705883,0.9215686274509803,C.x)
-B.BB=new A.v(1,0.48627450980392156,0.22745098039215686,0.9294117647058824,C.x)
-B.h6=new A.v(1,0.9607843137254902,0.6196078431372549,0.043137254901960784,C.x)
-B.Bx=new A.v(1,1,0.9607843137254902,0.9725490196078431,C.x)
-B.pM=new A.v(1,0.8588235294117647,0.15294117647058825,0.4666666666666667,C.x)
-B.tV=new A.v(1,0.9176470588235294,0.34509803921568627,0.047058823529411764,C.x)
-B.pG=new A.v(1,0.7843137254901961,0.6627450980392157,0.49411764705882355,C.x)
-B.Pm=new A.H(983730,"MaterialIcons",!1)
-B.Lb=new A.v(1,0.984313725490196,0.9607843137254902,0.9254901960784314,C.x)
-B.OS=new A.H(62987,"MaterialIcons",!1)})();(function lazyInitializers(){var y=a.lazyFinal
-y($,"d9u","a8n",()=>A.ah("^demo/[a-z0-9_]{1,40}$",!0,!1))})()};
-(a=>{a["jaBJvuvL92SrKrlv50O/xT4Ipq8="]=a.current})($__dart_deferred_initializers__);
+y(D,"cCC","b3s",0)})();(function constants(){B.nd=new A.v(1,0.054901960784313725,0.48627450980392156,0.4,C.x)
+B.lA=new A.H(63025,"MaterialIcons",!1)
+B.qE=new A.H(983198,"MaterialIcons",!1)
+B.Po=new A.H(983632,"MaterialIcons",!1)
+B.KK=new A.v(1,0.06666666666666667,0.07058823529411765,0.0784313725490196,C.x)
+B.u9=new A.v(1,0.9490196078431372,0.7019607843137254,0.23921568627450981,C.x)
+B.pK=new A.v(1,0.12156862745098039,0.43529411764705883,0.9215686274509803,C.x)
+B.BD=new A.v(1,0.48627450980392156,0.22745098039215686,0.9294117647058824,C.x)
+B.hb=new A.v(1,0.9607843137254902,0.6196078431372549,0.043137254901960784,C.x)
+B.Bz=new A.v(1,1,0.9607843137254902,0.9725490196078431,C.x)
+B.pR=new A.v(1,0.8588235294117647,0.15294117647058825,0.4666666666666667,C.x)
+B.u0=new A.v(1,0.9176470588235294,0.34509803921568627,0.047058823529411764,C.x)
+B.pL=new A.v(1,0.7843137254901961,0.6627450980392157,0.49411764705882355,C.x)
+B.Pq=new A.H(983730,"MaterialIcons",!1)
+B.Ld=new A.v(1,0.984313725490196,0.9607843137254902,0.9254901960784314,C.x)
+B.OW=new A.H(62987,"MaterialIcons",!1)})();(function lazyInitializers(){var y=a.lazyFinal
+y($,"dan","a8y",()=>A.ae("^demo/[a-z0-9_]{1,40}$",!0,!1))})()};
+(a=>{a["++QXXKMf1eFupJiI6Awi8vnpYeM="]=a.current})($__dart_deferred_initializers__);

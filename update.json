@@ -1,8 +1,8 @@
 {
-    "version":  "0.7.8",
-    "build":  35,
-    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.7.8/ARUU-v0.7.8-arm64.apk",
-    "sha256":  "e11258b7a49b668aae78cfa3f3010b2ec46a8e770db0aea2c5a289eb8f3ed103",
-    "notes":  "Что нового: ИИ-тексты, «Анализ ниши», реклама, советы по продажам и опрос CRM отвечают за секунды — без очереди видеокарты. Доставка с витрины видна в заказе. Кыргызский перевод снова полный.",
+    "version":  "0.7.9",
+    "build":  36,
+    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.7.9/ARUU-v0.7.9-arm64.apk",
+    "sha256":  "4620bc3dd1316aaaacacddae2658566cd931740ee3297a2e38215930a3872c6d",
+    "notes":  "Что нового: доставка с ценой и зоной — стоимость считает сервер; «Меню с фото» читает ИИ за секунды; склад в CRM (остатки, приход, расход, что заканчивается); отчёт PDF в «Анализе ниши».",
     "force":  false
 }

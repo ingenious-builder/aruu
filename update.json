@@ -1,8 +1,8 @@
 {
-    "version":  "0.7.6",
-    "build":  33,
-    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.7.6/ARUU-v0.7.6-arm64.apk",
-    "sha256":  "9fab9016857c6731fa8c7e9feb9e6382e01cefccd00c7eab5e4b09d931e989ac",
-    "notes":  "Шапки-пилюли у «Мой бизнес» и «Заказы»; маски телефона +996 и госномера; «Любой свободный мастер» при записи; заставка с горами; «Хиты» под категориями; карточка «Сегодня» для услуг",
+    "version":  "0.7.7",
+    "build":  34,
+    "apk":  "https://github.com/ingenious-builder/aruu/releases/download/v0.7.7/ARUU-v0.7.7-arm64.apk",
+    "sha256":  "6948c173bc52d5ca537aeffba1dc3357678748454db796401322cfed577457f4",
+    "notes":  "Навигация под большой палец",
     "force":  false
 }

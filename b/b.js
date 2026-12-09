@@ -215,6 +215,35 @@
     return WD[d.getDay()] + ', ' + d.getDate() + ' ' + MON[d.getMonth()] + t(' в ') + S.time;
   }
 
+  // 0.8.1: телефон Кыргызстана «+996 (555) 12-34-56» по мере ввода — как в приложении ARUU (core/masks.dart).
+  // «0555…», «555…», «996…», «+996…» приводятся к одному виду; чужой номер с «+» (не +996) не трогаем.
+  function kgMask(raw) {
+    var s = String(raw == null ? '' : raw).trim();
+    if (!s) return '';
+    var d = s.replace(/\D/g, ''), rest;
+    if (s.charAt(0) === '+') { if (d.indexOf('996') !== 0) return '+' + d; rest = d.slice(3); }
+    else if (d.length >= 12 && d.indexOf('996') === 0) rest = d.slice(3);
+    else if (d.charAt(0) === '0') rest = d.slice(1);
+    else rest = d;
+    rest = rest.slice(0, 9);
+    if (!rest) return s.charAt(0) === '+' ? '+996' : '';
+    var o = '+996 (';
+    for (var i = 0; i < rest.length; i++) { if (i === 3) o += ') '; if (i === 5 || i === 7) o += '-'; o += rest.charAt(i); }
+    if (rest.length === 3) o += ')';
+    return o;
+  }
+  function bindKgMask(inp) {
+    var prev = inp.value;
+    inp.addEventListener('beforeinput', function () { prev = inp.value; }); // значение могли подставить кодом — помним то, что было перед нажатием
+    inp.addEventListener('input', function () {
+      var v = inp.value, core = function (x) { return x.replace(/\D/g, ''); };
+      if (v.length < prev.length && core(v) === core(prev) && v) v = v.replace(/\d(\D*)$/, '$1'); // стёрли знак маски — стираем и цифру
+      var out = kgMask(v);
+      if (out === '+996' && v.length < prev.length) out = '';
+      inp.value = out;
+      prev = out;
+    });
+  }
   function field(lbl, attrs) {
     app.appendChild(el('label', null, lbl));
     var i = el(attrs.tag || 'input');
@@ -232,7 +261,8 @@
     card.appendChild(el('div', 's', when() + ' · ' + dur(S.svc.duration_min)));
     app.appendChild(card);
     var name = field(t('Ваше имя'), { autocomplete: 'given-name', maxlength: '60', id: 'n' });
-    var phone = field(t('Телефон'), { type: 'tel', autocomplete: 'tel', inputmode: 'tel', placeholder: '0555 123 456', maxlength: '20', id: 'p' });
+    var phone = field(t('Телефон'), { type: 'tel', autocomplete: 'tel', inputmode: 'tel', placeholder: '+996 (555) 12-34-56', maxlength: '20', id: 'p' });
+    bindKgMask(phone);
     var plate = S.b.kind === 'auto' ? field(t('Госномер (необязательно)'), { placeholder: '01 KG 123 ABC', maxlength: '14', autocapitalize: 'characters', id: 'g' }) : null;
     var cmt = field(t('Комментарий (необязательно)'), { tag: 'textarea', rows: '2', maxlength: '200', id: 'c' });
     var hp = el('input', 'hp'); hp.tabIndex = -1; hp.setAttribute('autocomplete', 'off'); hp.setAttribute('aria-hidden', 'true'); hp.name = 'website';

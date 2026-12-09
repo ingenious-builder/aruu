@@ -94,6 +94,35 @@
 
   // ── безопасные адреса ──
   function digits(v) { return String(v || '').replace(/[^0-9]/g, ''); }
+  // 0.8.1: телефон Кыргызстана «+996 (555) 12-34-56» по мере ввода — как в приложении ARUU (core/masks.dart).
+  // «0555…», «555…», «996…», «+996…» приводятся к одному виду; чужой номер с «+» (не +996) не трогаем.
+  function kgMask(raw) {
+    var s = String(raw == null ? '' : raw).trim();
+    if (!s) return '';
+    var d = s.replace(/\D/g, ''), rest;
+    if (s.charAt(0) === '+') { if (d.indexOf('996') !== 0) return '+' + d; rest = d.slice(3); }
+    else if (d.length >= 12 && d.indexOf('996') === 0) rest = d.slice(3);
+    else if (d.charAt(0) === '0') rest = d.slice(1);
+    else rest = d;
+    rest = rest.slice(0, 9);
+    if (!rest) return s.charAt(0) === '+' ? '+996' : '';
+    var o = '+996 (';
+    for (var i = 0; i < rest.length; i++) { if (i === 3) o += ') '; if (i === 5 || i === 7) o += '-'; o += rest.charAt(i); }
+    if (rest.length === 3) o += ')';
+    return o;
+  }
+  function bindKgMask(inp) {
+    var prev = inp.value;
+    inp.addEventListener('beforeinput', function () { prev = inp.value; }); // значение могли подставить кодом — помним то, что было перед нажатием
+    inp.addEventListener('input', function () {
+      var v = inp.value, core = function (x) { return x.replace(/\D/g, ''); };
+      if (v.length < prev.length && core(v) === core(prev) && v) v = v.replace(/\d(\D*)$/, '$1'); // стёрли знак маски — стираем и цифру
+      var out = kgMask(v);
+      if (out === '+996' && v.length < prev.length) out = '';
+      inp.value = out;
+      prev = out;
+    });
+  }
   function kg(v) { var d = digits(v); if (d.length === 9) d = '996' + d; else if (d.length === 10 && d.charAt(0) === '0') d = '996' + d.slice(1); return d; }
   function nick(v) { return String(v || '').replace(/^https?:\/\/(www\.)?(instagram\.com|t\.me|telegram\.me)\//i, '').replace(/^@/, '').replace(/[/?#].*$/, '').replace(/[^A-Za-z0-9_.]/g, '').slice(0, 32); }
   function safeUrl(v) { return /^https:\/\/[A-Za-z0-9.-]{1,80}(\/[^\s<>"'\\`]*)?$/.test(v || '') ? v : ''; }
@@ -241,7 +270,7 @@
   };
   B.booking = function (b) {
     var opts = (b.p && Array.isArray(b.p.opts) ? b.p.opts : []).filter(function (x) { return typeof x === 'string' && x; }).slice(0, 20);
-    var f = { name: h('input', { type: 'text', maxlength: 40, autocomplete: 'name', placeholder: u('name'), 'aria-label': u('name') }), phone: h('input', { type: 'tel', maxlength: 20, autocomplete: 'tel', inputmode: 'tel', placeholder: '+996 ___ ___ ___', 'aria-label': u('phone') }) };
+    var f = { name: h('input', { type: 'text', maxlength: 40, autocomplete: 'name', placeholder: u('name'), 'aria-label': u('name') }), phone: h('input', { type: 'tel', maxlength: 20, autocomplete: 'tel', inputmode: 'tel', placeholder: '+996 (555) 12-34-56', 'aria-label': u('phone') }) }; bindKgMask(f.phone);
     var sel = null, date = null, msg = null;
     if (opts.length) { sel = h('select', { 'aria-label': u('service') }, [h('option', { value: '', text: u('service') + '…' })].concat(opts.map(function (o) { return h('option', { value: o, text: o }); }))); }
     if (pick(b, 'date', true) !== false) date = h('input', { type: 'text', maxlength: 40, placeholder: u('date'), 'aria-label': u('date') });

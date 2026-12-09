@@ -212,6 +212,35 @@
     if (!q) return h('button', { class: 'add', 'aria-label': 'В корзину', text: '+', on: { click: function () { add(p, 1); } } });
     return h('div', { class: 'qty' }, [h('button', { text: '−', 'aria-label': 'Меньше', on: { click: function () { add(p, -1); } } }), h('b', { text: String(q) }), h('button', { text: '+', 'aria-label': 'Больше', on: { click: function () { add(p, 1); } } })]);
   }
+  // 0.8.1: телефон Кыргызстана «+996 (555) 12-34-56» по мере ввода — как в приложении ARUU (core/masks.dart).
+  // «0555…», «555…», «996…», «+996…» приводятся к одному виду; чужой номер с «+» (не +996) не трогаем.
+  function kgMask(raw) {
+    var s = String(raw == null ? '' : raw).trim();
+    if (!s) return '';
+    var d = s.replace(/\D/g, ''), rest;
+    if (s.charAt(0) === '+') { if (d.indexOf('996') !== 0) return '+' + d; rest = d.slice(3); }
+    else if (d.length >= 12 && d.indexOf('996') === 0) rest = d.slice(3);
+    else if (d.charAt(0) === '0') rest = d.slice(1);
+    else rest = d;
+    rest = rest.slice(0, 9);
+    if (!rest) return s.charAt(0) === '+' ? '+996' : '';
+    var o = '+996 (';
+    for (var i = 0; i < rest.length; i++) { if (i === 3) o += ') '; if (i === 5 || i === 7) o += '-'; o += rest.charAt(i); }
+    if (rest.length === 3) o += ')';
+    return o;
+  }
+  function bindKgMask(inp) {
+    var prev = inp.value;
+    inp.addEventListener('beforeinput', function () { prev = inp.value; }); // значение могли подставить кодом — помним то, что было перед нажатием
+    inp.addEventListener('input', function () {
+      var v = inp.value, core = function (x) { return x.replace(/\D/g, ''); };
+      if (v.length < prev.length && core(v) === core(prev) && v) v = v.replace(/\d(\D*)$/, '$1'); // стёрли знак маски — стираем и цифру
+      var out = kgMask(v);
+      if (out === '+996' && v.length < prev.length) out = '';
+      inp.value = out;
+      prev = out;
+    });
+  }
   function field(label, attrs) { var i = h(attrs.long ? 'textarea' : 'input', attrs.long ? { maxlength: attrs.max || 500, rows: 3 } : { type: attrs.type || 'text', maxlength: attrs.max || 120, inputmode: attrs.mode }); return { el: h('label', { class: 'fld' }, [h('span', { text: label }), i]), i: i }; }
   function done(title, text) { return h('div', { class: 'card done' }, [h('div', { class: 'ok', text: '✓' }), h('h3', { text: title }), h('p', { text: text })]); }
   function phoneOk(v) { var d = v.replace(/[^0-9]/g, ''); return d.length >= 9 && d.length <= 15; }
@@ -276,7 +305,7 @@
       }
       var masters = (P(b, 'masters', []) || []).filter(function (x) { return typeof x === 'string'; });
       var nm = field('Имя', { max: 40 }), ph = field('Телефон', { type: 'tel', max: 20, mode: 'tel' });
-      nm.i.value = st.name || ''; ph.i.value = st.phone || '';
+      nm.i.value = st.name || ''; ph.i.value = kgMask(st.phone || ''); bindKgMask(ph.i);
       nm.i.addEventListener('input', function () { st.name = nm.i.value; }); ph.i.addEventListener('input', function () { st.phone = ph.i.value; });
       var send = h('button', { class: 'btn', text: st.busy ? 'Отправляем…' : 'Записаться', disabled: st.busy, on: { click: function () {
         if (!st.svc || !st.day || !st.time) return toast('Выберите услугу, день и время');
@@ -304,7 +333,7 @@
       var st = b._st || (b._st = {});
       if (st.placed) return h('section', {}, [done('Заказ № ' + st.placed.number + ' принят', 'Сумма ' + money(st.placed.total) + '. Мы скоро свяжемся с вами'), h('button', { class: 'btn ghost', text: 'Новый заказ', on: { click: function () { st.placed = null; render(); } } })]);
       if (!S.cart.length) return h('section', {}, [head(P(b, 'title', ''), P(b, 'note', '')), h('div', { class: 'card muted', text: 'Корзина пуста — добавьте товары кнопкой «+»' })]);
-      var nm = field('Имя', { max: 40 }), ph = field('Телефон', { type: 'tel', max: 20, mode: 'tel' }), cm = field('Комментарий', { max: 200 });
+      var nm = field('Имя', { max: 40 }), ph = field('Телефон', { type: 'tel', max: 20, mode: 'tel' }), cm = field('Комментарий', { max: 200 }); bindKgMask(ph.i);
       [[nm, 'name'], [ph, 'phone'], [cm, 'cm']].forEach(function (x) { x[0].i.value = st[x[1]] || ''; x[0].i.addEventListener('input', function () { st[x[1]] = x[0].i.value; }); });
       return h('section', {}, [head(P(b, 'title', ''), P(b, 'note', '')),
         h('div', { class: 'card' }, S.cart.map(function (l) { return h('div', { class: 'cl' }, [pic(l.p, 'sm'), h('span', { text: s(l.p.title, 80) }), addBtn(l.p), h('b', { text: money(l.p.price * l.q) })]); }).concat([h('div', { class: 'tot' }, [h('span', { text: 'Итого' }), h('b', { text: money(sum()) })])])),
@@ -380,7 +409,7 @@
         return e.el;
       });
       var nm = field('Имя *', { max: 40 }), ph = field('Телефон *', { type: 'tel', max: 20, mode: 'tel' });
-      nm.i.value = st.name || ''; ph.i.value = st.phone || '';
+      nm.i.value = st.name || ''; ph.i.value = kgMask(st.phone || ''); bindKgMask(ph.i);
       nm.i.addEventListener('input', function () { st.name = nm.i.value; }); ph.i.addEventListener('input', function () { st.phone = ph.i.value; });
       return h('section', {}, [head(P(b, 'title', ''), P(b, 'text', '')), h('div', { class: 'card' }, els.concat([nm.el, ph.el, h('button', { class: 'btn', disabled: st.busy, text: st.busy ? 'Отправляем…' : s(P(b, 'btn', 'Отправить'), 24), on: { click: function () {
         for (var i = 0; i < fs.length; i++) if (fs[i].req && !(st.v[fs[i].id] || '').trim()) return toast('Заполните «' + s(fs[i].l, 40) + '»');

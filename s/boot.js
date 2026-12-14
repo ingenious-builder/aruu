@@ -37,6 +37,11 @@
   if (!fn) return;
   // GET без своих заголовков — «простой» запрос: браузер не тратит лишний круг на OPTIONS
   var url = C.supa + '/rest/v1/rpc/' + fn + '?' + k + '=' + encodeURIComponent(v) + '&apikey=' + C.anon;
-  C.first = { key: fn + ':' + v, res: fetch(url, { credentials: 'omit', cache: 'no-store' }) };
+  // aruu_site_get и aruu_app_site пишут счётчик лимита — GET у PostgREST только читает (405), поэтому они — POST
+  var body = {}; body[k] = v;
+  var req = fn === 'aruu_site_get' || fn === 'aruu_app_site'
+    ? fetch(C.supa + '/rest/v1/rpc/' + fn, { method: 'POST', credentials: 'omit', cache: 'no-store', headers: { apikey: C.anon, Authorization: 'Bearer ' + C.anon, 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+    : fetch(url, { credentials: 'omit', cache: 'no-store' });
+  C.first = { key: fn + ':' + v, res: req };
   C.first.res.catch(function () {});
 })();

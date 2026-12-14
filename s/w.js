@@ -9,7 +9,10 @@
   if (window.__aruuFramed || !window.ARUU) return;
   var SUPA = window.ARUU.supa, ANON = window.ARUU.anon, HTML = document.documentElement;
   var Q = new URLSearchParams(location.search);
-  var raw = (Q.get('w') || '').trim().toLowerCase();
+  // общий хостинг сайтов (Cloudflare, C:\dev\aruu\sites): имя и данные приходят в самой странице (#aruu-data → boot.js сайтов)
+  var SITES_HOME = ''; // включить после выкладки sites/: 'https://aruu-sites.pages.dev/'
+  var HOSTED = window.ARUU.data && typeof window.ARUU.data === 'object' ? window.ARUU.data : null;
+  var raw = HOSTED ? String(window.ARUU.slug || '') : (Q.get('w') || '').trim().toLowerCase();
   var PREVIEW = raw === '_p';
   var slug = /^[a-z0-9][a-z0-9-]{1,38}[a-z0-9]$/.test(raw) ? raw : '';
   var app = document.getElementById('app');
@@ -138,7 +141,7 @@
   function gis(addr) { return 'https://2gis.kg/bishkek/search/' + encodeURIComponent(addr); }
   function gmap(addr) { return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(addr + ', Бишкек'); }
   function img(p) {
-    if (typeof p === 'string' && /^demo\/[a-z0-9_]{1,40}$/.test(p)) return new URL('../assets/assets/' + p + '.webp', location.href).href;
+    if (typeof p === 'string' && /^demo\/[a-z0-9_]{1,40}$/.test(p)) return new URL(window.ARUU.demo ? window.ARUU.demo + p.slice(5) + '.webp' : '../assets/assets/' + p + '.webp', location.href).href;
     return typeof p === 'string' && /^[0-9a-f-]{36}\/(pub\/)?[\w.-]+$/.test(p) && p.indexOf('..') < 0 ? SUPA + '/storage/v1/object/public/aruu-public/' + p : null;
   }
   function money(v) { return String(Math.round(Number(v) || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ' + u('som'); }
@@ -386,8 +389,13 @@
   // ── запуск ──
   function startPublic() {
     if (!slug) { show(UI.ru.notfound, UI.ru.notfound2); return; }
+    // старый адрес …/aruu/s/?w=<имя> после переезда сайтов в облако — сразу на постоянный адрес (QR и ссылки клиентов не ломаются)
+    if (!HOSTED && SITES_HOME) { location.replace(SITES_HOME + encodeURIComponent(slug)); return; }
+    if (HOSTED) { if (!HOSTED.config) { show(UI.ru.notfound, UI.ru.notfound2); return; } S.cfg = HOSTED.config; S.store = HOSTED.store || null; render(); return; }
     var early = window.ARUU.first && window.ARUU.first.key === 'aruu_site_get:' + slug ? window.ARUU.first.res : null;
-    var p = early || fetch(SUPA + '/rest/v1/rpc/aruu_site_get?p_slug=' + encodeURIComponent(slug) + '&apikey=' + ANON, { credentials: 'omit', cache: 'no-store' });
+    var post = function () { return fetch(SUPA + '/rest/v1/rpc/aruu_site_get', { method: 'POST', credentials: 'omit', cache: 'no-store', headers: { apikey: ANON, Authorization: 'Bearer ' + ANON, 'Content-Type': 'application/json' }, body: JSON.stringify({ p_slug: slug }) }); };
+    // GET из boot.js у aruu_site_get падает (405: RPC пишет счётчик лимита, а GET у PostgREST только читает) — тогда POST
+    var p = (early || post()).then(function (r) { return r.status === 405 && early ? post() : r; });
     p.then(function (r) { return r.json().catch(function () { return null; }).then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (r) {
         if (!r.ok || !r.j || !r.j.config) { show(UI.ru.notfound, UI.ru.notfound2); return; }

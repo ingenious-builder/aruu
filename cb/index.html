@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>ARUU — возвращаемся в приложение</title>
+<!-- Возврат после входа (Google, письма) для ARUU на Android: сервер входа присылает сюда ?code=…,
+     страница сразу открывает приложение по aruu://login-callback?code=… (у сборки kg.aruu.rn нет схемы kg.aruu://).
+     Ничего не грузит со сторонних адресов; код без ключа из телефона бесполезен. -->
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #F2F4F1; color: #0E1311; }
+  @media (prefers-color-scheme: dark) { body { background: #0E1311; color: #F2F4F1; } .card { background: rgba(255,255,255,0.06) !important; } p { color: #B7C0BB !important; } }
+  .card { width: min(92vw, 400px); padding: 28px 24px; border-radius: 28px; background: rgba(255,255,255,0.7); box-shadow: 0 12px 40px -20px rgba(0,0,0,0.35); text-align: center; }
+  .mark { width: 52px; height: 52px; border-radius: 16px; background: #0F8A62; color: #fff; font-weight: 700; font-size: 26px; line-height: 52px; margin: 0 auto 14px; }
+  h1 { font-size: 20px; margin: 0 0 8px; }
+  p { margin: 0 0 18px; color: #4A544F; font-size: 15px; line-height: 1.45; }
+  a.btn { display: block; height: 52px; line-height: 52px; border-radius: 16px; background: #0F8A62; color: #fff; text-decoration: none; font-weight: 600; font-size: 16px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="mark">A</div>
+  <h1 id="t">Возвращаемся в ARUU…</h1>
+  <p id="m">Если приложение не открылось само, нажмите кнопку.</p>
+  <a class="btn" id="go" href="#">Открыть ARUU</a>
+</div>
+<script>
+(function () {
+  var keep = ['code', 'error', 'error_code', 'error_description', 'access_token', 'refresh_token', 'expires_in', 'expires_at', 'token_type', 'type'];
+  var src = [new URLSearchParams(location.search), new URLSearchParams(location.hash.replace(/^#/, ''))];
+  var out = new URLSearchParams();
+  keep.forEach(function (k) { for (var i = 0; i < src.length; i++) { var v = src[i].get(k); if (v) { out.set(k, v); break; } } });
+  var q = out.toString();
+  var tail = 'login-callback' + (q ? '?' + q : '');
+  var android = /Android/i.test(navigator.userAgent);
+  var url = android ? 'intent://' + tail + '#Intent;scheme=aruu;package=kg.aruu.rn;end' : 'aruu://' + tail;
+  document.getElementById('go').href = url;
+  if (!q) {
+    document.getElementById('t').textContent = 'Откройте ARUU';
+    document.getElementById('m').textContent = 'Ссылка пустая. Вернитесь в приложение и войдите ещё раз.';
+  }
+  // код не оставляем в адресной строке и истории
+  try { history.replaceState(null, '', location.pathname); } catch (e) {}
+  location.replace(url);
+})();
+</script>
+</body>
+</html>

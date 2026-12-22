@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="ru">
-  <head><script>window.__OG_BASEMAP_URL='basemap.json';window.__OG_NET=1;for(const k of['pushState','replaceState']){const o=history[k].bind(history);history[k]=(s)=>{try{o(s,'')}catch{}}}</script>
+  <head><script>window.__OG_BASEMAP_URL='basemap.json';window.__OG_NET=1;for(const k of['pushState','replaceState']){const o=history[k].bind(history);history[k]=(s)=>{try{o(s,'',location.href)}catch{}}}{const add=Node.prototype.appendChild;Node.prototype.appendChild=function(n){const js=n.tagName==='SCRIPT'&&n.src,css=n.tagName==='LINK'&&n.rel==='stylesheet'&&n.href,u=(js||css||'').replace(location.origin+'/f/',new URL('f/',document.baseURI).href);if(!u.startsWith('https://raw.githubusercontent.com/'))return add.call(this,n);
+fetch(u).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const e=document.createElement(js?'script':'style');e.textContent=t;add.call(document.head,e);n.dispatchEvent(new Event('load'))}).catch(()=>n.dispatchEvent(new Event('error')));return n};Element.prototype.append=function(...a){for(const x of a)this.appendChild(x instanceof Node?x:document.createTextNode(x))};
+const m=new Map(),st={getItem:k=>m.has(k)?m.get(k):null,setItem:(k,v)=>{m.set(k,String(v))},removeItem:k=>{m.delete(k)},clear:()=>m.clear(),key:i=>[...m.keys()][i]??null,get length(){return m.size}};Object.defineProperty(window,'localStorage',{value:st})}</script>
     <meta charset="utf-8" />
     <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />

@@ -1,0 +1,2419 @@
+{
+  "id": "67419251-d1de-43f6-a4a8-bc7c276d6437",
+  "createdAt": "2026-12-20T01:06:38.041Z",
+  "runtimeVersion": "azyr-job-0.1.0",
+  "launchAsset": {
+    "hash": "Cau7WOcIN3fiaX4C3qPLHtnIK5mfCktOTd0Kk0dS4UM",
+    "key": "0593317cc10320263c0f4fb68f093522",
+    "contentType": "application/javascript",
+    "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/bundles/0593317cc10320263c0f4fb68f093522.hbc"
+  },
+  "assets": [
+    {
+      "hash": "mtuMXvypMuK3MrKT2oE70uMZUiYwVrzp4lF_7A8LanY",
+      "key": "0a328cd9c1afd0afe8e3b1ec5165b1b4",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/0a328cd9c1afd0afe8e3b1ec5165b1b4"
+    },
+    {
+      "hash": "LN_rjlzN55dvcBL7jM5zryIpAp7iHU8VCf7RFIccbNg",
+      "key": "7d40544b395c5949f4646f5e150fe020",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/7d40544b395c5949f4646f5e150fe020"
+    },
+    {
+      "hash": "K3RDqaWOksoRpXW9wRWYYVpX3eMFzYznDWAmBrMCzZg",
+      "key": "a132ecc4ba5c1517ff83c0fb321bc7fc",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/a132ecc4ba5c1517ff83c0fb321bc7fc"
+    },
+    {
+      "hash": "Pd0Hc-0n4j0leJ8wFzGzrEVa2L5aonoKG4OPicbSciU",
+      "key": "0ea69b5077e7c4696db85dbcba75b0e1",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/0ea69b5077e7c4696db85dbcba75b0e1"
+    },
+    {
+      "hash": "ku2BdqyMtENipfxqNwNiagAGrGt8snLumfWFAmLsBw4",
+      "key": "2d0a9133e39524f138be6d4db9f4851f",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/2d0a9133e39524f138be6d4db9f4851f"
+    },
+    {
+      "hash": "yGu0he7mh-BsUA_EI09RpnhLRTDCrhHQx2SBEQvOMQU",
+      "key": "3cd68ccdb8938e3711da2e8831b85493",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/3cd68ccdb8938e3711da2e8831b85493"
+    },
+    {
+      "hash": "0Dpc16Zu8QxRR5FvnVh4stCgpa1G9AWjHNmWfvqlWv0",
+      "key": "61ca7e64b7d605716c57706cef640b9a",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/61ca7e64b7d605716c57706cef640b9a"
+    },
+    {
+      "hash": "q1YT0s5w-mfFkm6DE1NmSUUZn8GV-m_nbF_jzsRS4xo",
+      "key": "aff2c65b39a296d4f7e96d0f58169170",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/aff2c65b39a296d4f7e96d0f58169170"
+    },
+    {
+      "hash": "xOVOagp95jaqFTN4-8YupKQWlb_t-Af5Dfexj_1zP2c",
+      "key": "d8e7601e3df962f83c62371ac14964d8",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/d8e7601e3df962f83c62371ac14964d8"
+    },
+    {
+      "hash": "IyXFOnPlTEOMu8YN_92LUT1HG6QuL1ZxPvQEuV4Mofw",
+      "key": "0747a1317bbe9c6fc340b889ef8ab3ae",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/0747a1317bbe9c6fc340b889ef8ab3ae"
+    },
+    {
+      "hash": "sbwYEMoj4sOM12lxxDWR1yYWEGEkDYt5KwV1cZbdtSg",
+      "key": "d84e297c3b3e49a614248143d53e40ca",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/d84e297c3b3e49a614248143d53e40ca"
+    },
+    {
+      "hash": "y9-SE-VfZcSNB2rNhCO3ya7k8bgRAf9slaOMTNioZGE",
+      "key": "1190ab078c57159f4245a328118fcd9a",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/1190ab078c57159f4245a328118fcd9a"
+    },
+    {
+      "hash": "0FydMNefRaeOVYWi5-xnxqBqiD3ZE34dUFnoyHszznY",
+      "key": "78c625386b4d0690b421eb0fc78f7b9c",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/78c625386b4d0690b421eb0fc78f7b9c"
+    },
+    {
+      "hash": "3Fa5dr1FY44RJfZol0NSXmiGrgvvLI9GUZlIM2hagx8",
+      "key": "dad2fa9f4394a630f0f9a0d6dabd44bc",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/dad2fa9f4394a630f0f9a0d6dabd44bc"
+    },
+    {
+      "hash": "7xP8DfxS7COBdYX9fhCfvfWTo7JUnEDOcaybDtoSzCw",
+      "key": "f3a81967828232c893d547162e922764",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/f3a81967828232c893d547162e922764"
+    },
+    {
+      "hash": "tDSnzxjC1M50fHCULqL-4tRBLZOWftkrNy-BC7kmHqU",
+      "key": "d62ddc38b69aff346c20a28774933d6a",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/d62ddc38b69aff346c20a28774933d6a"
+    },
+    {
+      "hash": "wV7HKnTROVchGAgxPVw13rf3YGxtItvdzrAADU4FR60",
+      "key": "d1ea1496f9057eb392d5bbf3732a61b7",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/d1ea1496f9057eb392d5bbf3732a61b7"
+    },
+    {
+      "hash": "ppou21tsYLhDPVttI8afUgzNimAvP2DnmW5Ilxi8F1w",
+      "key": "19eeb73b9593a38f8e9f418337fc7d10",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/19eeb73b9593a38f8e9f418337fc7d10"
+    },
+    {
+      "hash": "J_TSKdRAklv3IS1d__pF1Zayx7O7KQXJa4ObIIGh2-s",
+      "key": "ab19f4cbc543357183a20571f68380a3",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/ab19f4cbc543357183a20571f68380a3"
+    },
+    {
+      "hash": "cIp5z1YbiipIUM4CVFhNOlIxBGvgj7f630tu39sxF4s",
+      "key": "d8b800c443b8972542883e0b9de2bdc6",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/d8b800c443b8972542883e0b9de2bdc6"
+    },
+    {
+      "hash": "rPaRlXo7zOfRlYVtzpilzxTc4QvqKKpcELNVDAeOI7U",
+      "key": "412dd9275b6b48ad28f5e3d81bb1f626",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/412dd9275b6b48ad28f5e3d81bb1f626"
+    },
+    {
+      "hash": "beyjK1a5f6H6h_rNaZa0bMRRkKVTQA5_698dIJMJm1c",
+      "key": "017bc6ba3fc25503e5eb5e53826d48a8",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/017bc6ba3fc25503e5eb5e53826d48a8"
+    },
+    {
+      "hash": "78edo8TJffsVcb_2IClYqwUpxaox6DkmAFeLPjWdFEc",
+      "key": "20e71bdf79e3a97bf55fd9e164041578",
+      "fileExtension": ".png",
+      "contentType": "image/png",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/20e71bdf79e3a97bf55fd9e164041578"
+    },
+    {
+      "hash": "CKnVtRPPlH4i7egemoQ72Nd2OmNETNIUhL_edmLMZUM",
+      "key": "3f78af31cca60105799838a1a7a59fbd",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/3f78af31cca60105799838a1a7a59fbd"
+    },
+    {
+      "hash": "FvkimFh7qytGm8E8DfxtXRcbyhC60MkFOtFrwCO_cX0",
+      "key": "31b5ffea3daddc69dd01a1f3d6cf63c5",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/31b5ffea3daddc69dd01a1f3d6cf63c5"
+    },
+    {
+      "hash": "pcrrTTlcXjLx1aMKyzgq68Zk8brf0UkxmQfyIV5OPiY",
+      "key": "140c53a7643ea949007aa9a282153849",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/140c53a7643ea949007aa9a282153849"
+    },
+    {
+      "hash": "AriOrZGt5XENfKGO20Omllpx2TcywG8pDMB6bdJJ6Yc",
+      "key": "ca4b48e04dc1ce10bfbddb262c8b835f",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/ca4b48e04dc1ce10bfbddb262c8b835f"
+    },
+    {
+      "hash": "lNq58dWxPqB2nRJKLaDQJDPzuZ1t6loHwERqdxWBAMA",
+      "key": "b49ae8ab2dbccb02c4d11caaacf09eab",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/b49ae8ab2dbccb02c4d11caaacf09eab"
+    },
+    {
+      "hash": "qljzPyOaD7AvXHpsRcBD16msmgkzNYBmlOzW1O3A1qg",
+      "key": "b06871f281fee6b241d60582ae9369b9",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/b06871f281fee6b241d60582ae9369b9"
+    },
+    {
+      "hash": "xlG4pn0xkyBvYiw8Ow-8pKLycnEIxCErUsHiouhMmzE",
+      "key": "1f77739ca9ff2188b539c36f30ffa2be",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/1f77739ca9ff2188b539c36f30ffa2be"
+    },
+    {
+      "hash": "PQavHzHNg6znomWgFLj7Xe4Vdw7KyPelVVUZDmJ-A8I",
+      "key": "605ed7926cf39a2ad5ec2d1f9d391d3d",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/605ed7926cf39a2ad5ec2d1f9d391d3d"
+    },
+    {
+      "hash": "BvTQCSPqJGl99d8LkphBdZkdi9JXdqAtUxu0AeOT7EI",
+      "key": "3b89dd103490708d19a95adcae52210e",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/3b89dd103490708d19a95adcae52210e"
+    },
+    {
+      "hash": "ZPn7YjaB8RImHpovl4JngkOfOSXeqPRKV9Hk25W6bP0",
+      "key": "370dd5af19f8364907b6e2c41f45dbbf",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/370dd5af19f8364907b6e2c41f45dbbf"
+    },
+    {
+      "hash": "MfCZwT9uS6BfG0cb8XDLVJMklHQiKRc3LePKXPKeaho",
+      "key": "adec7d6f310bc577f05e8fe06a5daccf",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/adec7d6f310bc577f05e8fe06a5daccf"
+    },
+    {
+      "hash": "vIRLWwLT862rtRTeTgwCCCUtMSNBO9A_Yof6RGrO6Fk",
+      "key": "56c8d80832e37783f12c05db7c8849e2",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/56c8d80832e37783f12c05db7c8849e2"
+    },
+    {
+      "hash": "fh3QPdTOkLZYBSVUzXRZ3xZxZxc4mlUvpMbVal-JM-Y",
+      "key": "e20945d7c929279ef7a6f1db184a4470",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/e20945d7c929279ef7a6f1db184a4470"
+    },
+    {
+      "hash": "-iq30lV4GbK_5QCeRoRO-nFwzxd753NdQ6oqwSlfHVQ",
+      "key": "b4eb097d35f44ed943676fd56f6bdc51",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/b4eb097d35f44ed943676fd56f6bdc51"
+    },
+    {
+      "hash": "YeirpaTpgf4iz3yOi82-oAR251xiw38Bv37jM2HWhCg",
+      "key": "6e435534bd35da5fef04168860a9b8fa",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/6e435534bd35da5fef04168860a9b8fa"
+    },
+    {
+      "hash": "7xSfCL3S_wmk4shXNHa3sPP7sVtiOVSt5ZiZ5xdb7do",
+      "key": "4e85bc9ebe07e0340c9c4fc2f6c38908",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/4e85bc9ebe07e0340c9c4fc2f6c38908"
+    },
+    {
+      "hash": "m8TZ9emU53S9w--amofadJr19QuGFHPvfRzD1vgikmc",
+      "key": "871378c6eab492a3e689a9385dc45a12",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/871378c6eab492a3e689a9385dc45a12"
+    },
+    {
+      "hash": "P1Ad2wXHCCm7tRz-nKn_9X854GBFfCV7PM8l33Z_CHA",
+      "key": "d2285965fe34b05465047401b8595dd0",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/d2285965fe34b05465047401b8595dd0"
+    },
+    {
+      "hash": "3Y7kA7vL9eWLd9ykrAPrr6E6KEo9h9jqnKSQQ1qG-kg",
+      "key": "1681f34aaca71b8dfb70756bca331eb2",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/1681f34aaca71b8dfb70756bca331eb2"
+    },
+    {
+      "hash": "2DKN1sCU6cez2HrqhBCcBHVsTFV_-bjifvZ07Mz6EDY",
+      "key": "6ada14d1ff9f0b08d0fed9bea6dec5fd",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/6ada14d1ff9f0b08d0fed9bea6dec5fd"
+    },
+    {
+      "hash": "sJ4BSUvpSF-5LLgCq5YyqPrwWqp5GFRqeY7mgQR_EeA",
+      "key": "744eb70aeff6dae03f0cc0134da38105",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/744eb70aeff6dae03f0cc0134da38105"
+    },
+    {
+      "hash": "MRuum-So0RcYn4ExLzEt-KIdkIa8TWAVnIQvnlsuLrc",
+      "key": "222e1c1057d6141e2fe8d2a2ead1eb17",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/222e1c1057d6141e2fe8d2a2ead1eb17"
+    },
+    {
+      "hash": "wYcYhoTXUVu40KrD1eS7NqXIyP6YwyK0SMcqB4a7e34",
+      "key": "f9a5e8a9b15dc42350b45155c8b8377b",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/f9a5e8a9b15dc42350b45155c8b8377b"
+    },
+    {
+      "hash": "j5LZaq3aQEz-Z0roOEjNj0UiVRgtxnkzmVc8VOprvmc",
+      "key": "94235d754c8a52649139f23499875add",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/94235d754c8a52649139f23499875add"
+    },
+    {
+      "hash": "tZ2jlCFkKMnZPmBnJtsttm04AR8Z4iCZoRoT7aLy2X0",
+      "key": "963decd968fb590bfa35bf236c664a2b",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/963decd968fb590bfa35bf236c664a2b"
+    },
+    {
+      "hash": "3ssoyT7KOF4wYed-7sanPk-iu_JvJrXF2Wd6NxkgEbU",
+      "key": "2231b69205a2f6f1a193fae8ed363b66",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/2231b69205a2f6f1a193fae8ed363b66"
+    },
+    {
+      "hash": "VcINKeJtePdRvGN3EIWAZ9qt2Wbz8fxBpBOLs35XX4Y",
+      "key": "cc86df3ed611e53ea0f9f78ac14c6c4f",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/cc86df3ed611e53ea0f9f78ac14c6c4f"
+    },
+    {
+      "hash": "EElzzrMf46NCaC-P390lCZ5N0WlRzemDslJt1Cqhf5o",
+      "key": "ece463b660265629886b13e271f4d4dc",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/ece463b660265629886b13e271f4d4dc"
+    },
+    {
+      "hash": "U31GaRnFJjup90Mv6HwCH5YG7p4wc1MiqlJcJRl88vc",
+      "key": "7518da7b5060745828a26f81ea057585",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/7518da7b5060745828a26f81ea057585"
+    },
+    {
+      "hash": "VD5rrSbWO4Ngh9tmBzWrX3QCkNnCWZ2R7ZyHiAkW10o",
+      "key": "19e7efcb72edc8544ffabe1a97e17089",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/19e7efcb72edc8544ffabe1a97e17089"
+    },
+    {
+      "hash": "Cm1l7WiyyDeKxPkJy-pSVEk0stUJk3dWXF21dqeVSmM",
+      "key": "77f3689f73335c9d6a4330418dd437ee",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/77f3689f73335c9d6a4330418dd437ee"
+    },
+    {
+      "hash": "TDG07DxM2Pk6Upc3y5ruVT_Z8mtXIIx9XGtCnQOj9sE",
+      "key": "6d80b82839e8be1a8d0e060be6155c68",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/6d80b82839e8be1a8d0e060be6155c68"
+    },
+    {
+      "hash": "VK8loCijRel042VnKKj6nlJb0oxHdE6CkU62kMwRt0g",
+      "key": "2b3bad5085c038382bf7da5c1f65d58b",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/2b3bad5085c038382bf7da5c1f65d58b"
+    },
+    {
+      "hash": "6X-qLLTN3f4G9oaWnKdCjgZ6N_F26jMovMKjx3xOysk",
+      "key": "85e820aafc329dd2611203639f8bde5f",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/85e820aafc329dd2611203639f8bde5f"
+    },
+    {
+      "hash": "_y83O4oHE-JDFPvuAxb8V97eUY4BO8v6IpIo0CWx8ZU",
+      "key": "05bf76177cd89001de87f2812e3f249d",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/05bf76177cd89001de87f2812e3f249d"
+    },
+    {
+      "hash": "pxlaKpssCybCGRREe_R43KGBaLFci0k0RgZp2DdW-ew",
+      "key": "0b6b86e72e643630a95caed07aec6b32",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/0b6b86e72e643630a95caed07aec6b32"
+    },
+    {
+      "hash": "vmehmOLCEkyTIyKkmm4xQlBlC7K0fZm_ySEuhNq7Pfo",
+      "key": "e04dcfc1db9ef6fef521a24971e2173e",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/e04dcfc1db9ef6fef521a24971e2173e"
+    },
+    {
+      "hash": "VDOrE0ZULri8SYPFMiWfN-SDyIhdnIJHKlmZL-8wmz4",
+      "key": "0da3c431015b86b846a76d3e2a067787",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/0da3c431015b86b846a76d3e2a067787"
+    },
+    {
+      "hash": "1SZQQihNdGQQL02BrymhDFEafhZd6koNVDe1VGXdohw",
+      "key": "87efdf1d114788cb7c6820a1ef619dcf",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/87efdf1d114788cb7c6820a1ef619dcf"
+    },
+    {
+      "hash": "3aXQjE-PxH9Lir-NBgM8eHwxgxrdGGpNgj4ikM0NkjI",
+      "key": "5cbbb24495b521cbbdb85aae4654410a",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/5cbbb24495b521cbbdb85aae4654410a"
+    },
+    {
+      "hash": "O3OUpmSTjV7AFHp1ipOi7fEM6FpDeWdCBulTZNuDvN8",
+      "key": "8071f1345520a821844fad695cebb5f5",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/8071f1345520a821844fad695cebb5f5"
+    },
+    {
+      "hash": "WbESYeOb8LH40zJrrZa6KOETVQgDweQ0xWL6pPhXHVg",
+      "key": "bbe134929826795a4b69acb287fb468f",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/bbe134929826795a4b69acb287fb468f"
+    },
+    {
+      "hash": "I8gTPyq2DkvCapQXSNRFhRQAZCtcHTwLG6wIbpNt33I",
+      "key": "4665753e24de4ef14d16a19a9e928bef",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/4665753e24de4ef14d16a19a9e928bef"
+    },
+    {
+      "hash": "R_7gUBfHcg6Q2mPF62u1_d0tIZGIzC9yHTIJ-SGT6Og",
+      "key": "c145093ff919a93e86fe5ebd0bc2f4c3",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/c145093ff919a93e86fe5ebd0bc2f4c3"
+    },
+    {
+      "hash": "aIyJ9uiW6KaJjp_Ep0s50QEi3LIesHg0RwdPZiGz-to",
+      "key": "4ddfcae40a07e4707d2b3d8fbe447461",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/4ddfcae40a07e4707d2b3d8fbe447461"
+    },
+    {
+      "hash": "5Lq8fUTUWd7fT_ysvUy41LAMcb464NxGwL4S2Uyu-dg",
+      "key": "7ebc1c162988fafb4319f53aef6ab2ba",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/7ebc1c162988fafb4319f53aef6ab2ba"
+    },
+    {
+      "hash": "TZaUmy1-51bR_7MCyyjT3DYCXha5TS24c0EAP1KDUjw",
+      "key": "316ea884ad8b095993aaa15ee9d073e4",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/316ea884ad8b095993aaa15ee9d073e4"
+    },
+    {
+      "hash": "iO4ScJWR3vZTmXGe95BCZ3hRIQYnMoCx7g8B4IkrHVw",
+      "key": "b3a82aca1897b4d952ffbf75c4ff8655",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/b3a82aca1897b4d952ffbf75c4ff8655"
+    },
+    {
+      "hash": "Lf4TG8wVjOLQzaF5xr566T8jAFKMex15ebnxd0V8GMo",
+      "key": "fa0894f8999d43e46a31058bb3e024d5",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/fa0894f8999d43e46a31058bb3e024d5"
+    },
+    {
+      "hash": "PSKRVmIUE6ssdMNuFxH4Qm3aQPXSG11hK6KHfiBTiiI",
+      "key": "1369b22fbc22d59893bfb858e0d64cbb",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/1369b22fbc22d59893bfb858e0d64cbb"
+    },
+    {
+      "hash": "AZOXNrv8Klacbk00ngNXUXYIHUgYMNoZF9a_hcstYu0",
+      "key": "d3651aa3d966324c447e7be5ed866690",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/d3651aa3d966324c447e7be5ed866690"
+    },
+    {
+      "hash": "CAdDQaeYBVMsgbyIcrcjxbdikB-KdWj2_Wz4sKQY1D0",
+      "key": "26ec7c2d8433fa4f258c45ad621d86da",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/26ec7c2d8433fa4f258c45ad621d86da"
+    },
+    {
+      "hash": "FK4ilP1kkwItSfPaAqH8_PGbKgk3cdGHqg-ZSwieioM",
+      "key": "643909c2f6d0a31d3de605546e4851af",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/643909c2f6d0a31d3de605546e4851af"
+    },
+    {
+      "hash": "_6YvJNzMGtrnigS9hyJnuRF_qG8ANoGh5eChZLZ4q0Q",
+      "key": "4d9f235082389d00f58502161ca4c829",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/4d9f235082389d00f58502161ca4c829"
+    },
+    {
+      "hash": "RIVM8tXLf5f8BOjw8ZH-IkCHjR5mjkhVk2frd7E-qd0",
+      "key": "bdd0959fba60558979f86e21d7b18193",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/bdd0959fba60558979f86e21d7b18193"
+    },
+    {
+      "hash": "GwhqMtijfw6LHlJM1BIymjixz7aR0FL5HYQjamChFFA",
+      "key": "499fbdf14ced10e464fc8672ede82883",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/499fbdf14ced10e464fc8672ede82883"
+    },
+    {
+      "hash": "dcdAxQAl1fYXgLB743Jd2ovnzS5o5IyYogp8Bd2EGYY",
+      "key": "e3ff4f60782a2baefa0e1ebb1445e010",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/e3ff4f60782a2baefa0e1ebb1445e010"
+    },
+    {
+      "hash": "hXHW_NJ0vaKAnl2rEtS_LR9jfVtH-kuz1mVO_QdTKBg",
+      "key": "0ecfcd35e49a9a2e5a31a2343ee87004",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/0ecfcd35e49a9a2e5a31a2343ee87004"
+    },
+    {
+      "hash": "sO4PEh2lBW77Z1vZLeIiaY7vZxYWer3iZ5vbFjPdhAQ",
+      "key": "01264a4f0aebb676305c872022462670",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/01264a4f0aebb676305c872022462670"
+    },
+    {
+      "hash": "BkPevtyiDkQ4u16uC8vRGmyNnDqHODS9eqPTz4sGp_A",
+      "key": "24da65f8c1686ead919264ebbf0d5595",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/24da65f8c1686ead919264ebbf0d5595"
+    },
+    {
+      "hash": "LkpOg1u-esHg9JxsnYHYAVhvSSqS--8yWihURzZxa6A",
+      "key": "41c901f8a1dfa3e0a8162e854a570f86",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/41c901f8a1dfa3e0a8162e854a570f86"
+    },
+    {
+      "hash": "9OnTYXRWUa8q_IsWMWOyx1d6muOYb9pAQU9OR4tkhT0",
+      "key": "6020563649b1089009fbabaa7a7797bf",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/6020563649b1089009fbabaa7a7797bf"
+    },
+    {
+      "hash": "cigpRYIZnKD_IwQwY6Sn_J2ooanU-8_EQsYbd7iGt9M",
+      "key": "b75341b930e9aec1aa85530a71480709",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/b75341b930e9aec1aa85530a71480709"
+    },
+    {
+      "hash": "hPkMqWTqeMEod0PJq_L2ESCFIuSRSjR0Z14EymeG5DE",
+      "key": "7922dcbcceb8ccec50499f1ebee4b332",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/7922dcbcceb8ccec50499f1ebee4b332"
+    },
+    {
+      "hash": "q3PHvJibi1qPNWi0liVvS73nCOdri3myCB_vp2qwWqo",
+      "key": "547b09906ae1933a9f75449290659486",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/547b09906ae1933a9f75449290659486"
+    },
+    {
+      "hash": "vWj0HeTfLbKSKfBdJChcxDwftRRyW0871PWP2P5_-t0",
+      "key": "ab7f404548cf4d591770f02a47907cff",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/ab7f404548cf4d591770f02a47907cff"
+    },
+    {
+      "hash": "IQITgL8oduFsRlVNEr6QOHEZArmB-ptB1Fay71Gh_H8",
+      "key": "7cff33719e3a7bd5a68915fa30a1c1f9",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/7cff33719e3a7bd5a68915fa30a1c1f9"
+    },
+    {
+      "hash": "mJ903zCPPgxqYVeL9I9agXMQzi6OfhgsPc-ViBz9c90",
+      "key": "1448d405c04ae1c5e0171cb8eaa5902e",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/1448d405c04ae1c5e0171cb8eaa5902e"
+    },
+    {
+      "hash": "5hm7Yuu6X4YbXYbN_e1Tey5ckn1fFjuq2Dp3xxrYgYo",
+      "key": "40ac8812b2ffeec72992940f617d3c2f",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/40ac8812b2ffeec72992940f617d3c2f"
+    },
+    {
+      "hash": "lxSgkGktBjLoFJtuypSexrKA4L_gGL3q-EnGqtDxEtQ",
+      "key": "abaa60a90d29c62751ac57ba6268b8e2",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/abaa60a90d29c62751ac57ba6268b8e2"
+    },
+    {
+      "hash": "PlkhE_MRuZKor_sf53qw5BmhQO4slJqdUoZ2rZnvwFk",
+      "key": "24bac9a5e20420cdbea9e370552abb1b",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/24bac9a5e20420cdbea9e370552abb1b"
+    },
+    {
+      "hash": "jStzuSKIW_Ffsf6wg4KB2KxaOhToP8it6L0IH8R_cCY",
+      "key": "73cc03f9a0505d99e7df29d570df0bf0",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/73cc03f9a0505d99e7df29d570df0bf0"
+    },
+    {
+      "hash": "NBtsTJw6ot0iEtHn5U5jLBgqz8uJ8F4Q1TrCXjpEVzo",
+      "key": "d6d35762327bb8bac39311b8b5732aaa",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/d6d35762327bb8bac39311b8b5732aaa"
+    },
+    {
+      "hash": "bQ8Gs-HWRKolLxYvoUPdPjaHUlQOe0_OAPaRazYCjmo",
+      "key": "7351dc4a92e6cef67e7d85948cc1155e",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/7351dc4a92e6cef67e7d85948cc1155e"
+    },
+    {
+      "hash": "lTvdW5CsGboSIW5m8Rd5KPbTfL7Dg6zPZK2ofdUkYFA",
+      "key": "670fbc8cf94d5949f42c5234a534c7d3",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/670fbc8cf94d5949f42c5234a534c7d3"
+    },
+    {
+      "hash": "ctSx-o84EgRGZglmucq2-mefel-C8M-FFFoB0wwplgg",
+      "key": "c8fb0c6516b450e86959ca725527dbc6",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/c8fb0c6516b450e86959ca725527dbc6"
+    },
+    {
+      "hash": "PyeVn5d619a7sXz3IzlmpZPQw_UeLiKVXf1WWTcXJyA",
+      "key": "55080e0a3d31ca200912e7e42125c043",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/55080e0a3d31ca200912e7e42125c043"
+    },
+    {
+      "hash": "O2aRGp5dyplAyz267hno-w7We5t51ZIUD8Q9L5kpmzY",
+      "key": "eb6ead4ff4176970c58442bbd998ca5c",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/eb6ead4ff4176970c58442bbd998ca5c"
+    },
+    {
+      "hash": "KSE7K0BSPBeHEbudDrClWtas6ME330u-j82T1Kazuws",
+      "key": "863a82d44582788620feca2da8731ad6",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/863a82d44582788620feca2da8731ad6"
+    },
+    {
+      "hash": "2Winp12RsrHAAdiJCUSm9U_17_MNIDiXE9KAftXUTxk",
+      "key": "2f42c31997b89501903c237573e92edd",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/2f42c31997b89501903c237573e92edd"
+    },
+    {
+      "hash": "U9h7vjwvkeKVdIwRku2a0sNmSzJwu7rUs_oZrVpxBIk",
+      "key": "8ccc982eb08222dd54fd3589f4461f05",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/8ccc982eb08222dd54fd3589f4461f05"
+    },
+    {
+      "hash": "Dd2WMHe0zB_l49LP98dzfvOMlUOayJQvIcp02uax-pY",
+      "key": "7a66f29e45f9e74f80b3f00c61903168",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/7a66f29e45f9e74f80b3f00c61903168"
+    },
+    {
+      "hash": "RYtI5BV6heCGl95Dx2-i8va9Ldj1X3m-8q4jGuonGaU",
+      "key": "5eac2cfa22c72ef2d63f12c57be9a120",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/5eac2cfa22c72ef2d63f12c57be9a120"
+    },
+    {
+      "hash": "R0fQYphsJV87tpVbss5t6B3h7PgXxcUkd11auygaGf4",
+      "key": "bc4e2658a403a4de89cd3eb8bfb8592e",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/bc4e2658a403a4de89cd3eb8bfb8592e"
+    },
+    {
+      "hash": "5MtTFfad9j0VlkUicnKoMKfVDz5_ej6fWO3OnAU_bBY",
+      "key": "96077117d3b9023b98062021f0ce93dd",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/96077117d3b9023b98062021f0ce93dd"
+    },
+    {
+      "hash": "fZWWfQvaI8RKCzQ7XI687nxFHiWBDGx-lMsCdgp_4Hs",
+      "key": "e94e53c254b552d3d2d2f55cf485c204",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/e94e53c254b552d3d2d2f55cf485c204"
+    },
+    {
+      "hash": "qN0LwMUWvjU354tnRDBEoe6gv2bvYQOJKcGvw5Ch8do",
+      "key": "ddd06344e2a27d5d73ad901fd1116d0f",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/ddd06344e2a27d5d73ad901fd1116d0f"
+    },
+    {
+      "hash": "8YvRUcVFQnlW2wmz236l_8IKIJMfmYdpgpwestTCTbk",
+      "key": "1723a5ecf7c48e90a6532ad8524a6568",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/1723a5ecf7c48e90a6532ad8524a6568"
+    },
+    {
+      "hash": "1KZ_58QWWozv3AT3-tz1o81MNONGlWvWlJvnHC6uMAQ",
+      "key": "5ae2121a5f5cf6bcb4cc3f0d7bfdd6ee",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/5ae2121a5f5cf6bcb4cc3f0d7bfdd6ee"
+    },
+    {
+      "hash": "BdpLNY6tn0U68vaULiHtaNa6DtBPmR8NZXGqTJKT-Wg",
+      "key": "8a05dbee83d2fba2a8ded08eb6e7401b",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/8a05dbee83d2fba2a8ded08eb6e7401b"
+    },
+    {
+      "hash": "25zK-CBWdMVnaCH8O-xIisjVgNh4ZTKT4BPV4xLWvvg",
+      "key": "83f675f5319f10e3d50d9c528cd5404f",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/83f675f5319f10e3d50d9c528cd5404f"
+    },
+    {
+      "hash": "5IKSGe9OgFNet5_xtiIFzhgLmME_bZ2NL_0eKFGvATM",
+      "key": "e975122507a64a9c9f59e25ccf11fc34",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/e975122507a64a9c9f59e25ccf11fc34"
+    },
+    {
+      "hash": "B6CHet_v1c7zPs79h1949VUlvAEkL64Dx9HMUs-akrQ",
+      "key": "bace132958303eeb0de9be173f827b40",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/bace132958303eeb0de9be173f827b40"
+    },
+    {
+      "hash": "LQ0qBli-CenOtl0TZVfP3PXwE8uRGezHre3p0u93LtM",
+      "key": "b0f84239f63a2e3703baf3038f287f99",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/b0f84239f63a2e3703baf3038f287f99"
+    },
+    {
+      "hash": "kSeqpdXA5mYFTZDvfo-Mo7DuHUEpMm3HXZeqfPtKU50",
+      "key": "68cd32b06a5c207b4aec0492d3650f90",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/68cd32b06a5c207b4aec0492d3650f90"
+    },
+    {
+      "hash": "Er4KKT50qGPkOnQSVGb6KA5xTFS-AR6B08zX8StA4is",
+      "key": "477346fed5bb5155dc51fef33d081c39",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/477346fed5bb5155dc51fef33d081c39"
+    },
+    {
+      "hash": "86hgVim2PwO1aHaTVKYCfgQ6Q8lrlWq8qS7NvioAI6c",
+      "key": "95569d243939b1d2a797a98b91960f02",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/95569d243939b1d2a797a98b91960f02"
+    },
+    {
+      "hash": "tBa6_NKv9zy8Voh5N_5DVPm38ipk-3onNB9MAUSqozE",
+      "key": "4746399814bf81ab94dbbf31bebedbda",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/4746399814bf81ab94dbbf31bebedbda"
+    },
+    {
+      "hash": "uiMxoig1oNp1NU4lOYYKo0zFTJm4DpDMUdFLM1SNmfw",
+      "key": "ddb7db4731973467f4df64ecd2ca2ea2",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/ddb7db4731973467f4df64ecd2ca2ea2"
+    },
+    {
+      "hash": "y4mPlddTn5X7UZMPsqm2MOYPOlEu_KLjgum3CzvfHUw",
+      "key": "9b91f31539d2f10aaf6529c62fcb2307",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/9b91f31539d2f10aaf6529c62fcb2307"
+    },
+    {
+      "hash": "0MTxAT6XYvsGrlGDgcJ9H0o2edMvcKxXmKuvTNwRxiA",
+      "key": "8e22357c93007653a41725150c1ff425",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/8e22357c93007653a41725150c1ff425"
+    },
+    {
+      "hash": "viNDokvX_9kDH7POT0NHwYEUqClGaoZLuua-azP42vM",
+      "key": "0e20844152b7b97062e75c86ca69ae5e",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/0e20844152b7b97062e75c86ca69ae5e"
+    },
+    {
+      "hash": "YYBIA9NXvVnEcH013-OezrQRoYKaDy_sQzcUg7yW7gI",
+      "key": "7df5aae3d38e3972e4c2467b7abf2eab",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/7df5aae3d38e3972e4c2467b7abf2eab"
+    },
+    {
+      "hash": "16-yFwswwwkvXaGnM6dpT1Iqk3bRmV1KdMbkgoHTzDQ",
+      "key": "78b442121a70ba0161d1e6baaaeb2bca",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/78b442121a70ba0161d1e6baaaeb2bca"
+    },
+    {
+      "hash": "lZXnNcpJfIhDEIAGMrl_m5PqEjVpwGZRlgq9BWMVRRk",
+      "key": "04169a3d794cd338d5bfb829ebf0162e",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/04169a3d794cd338d5bfb829ebf0162e"
+    },
+    {
+      "hash": "TsbtjvAzHZN_UokG9R4-6arWEymOdGPQsThu4IrTzK0",
+      "key": "e67d53856d2b9e1c865e88b020f84312",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/e67d53856d2b9e1c865e88b020f84312"
+    },
+    {
+      "hash": "smqGnJ9Z5U7irbcWTD0gg2rNdu3liqC9WGrVT5eoEZw",
+      "key": "5655570de710688dbed8c4732f141746",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/5655570de710688dbed8c4732f141746"
+    },
+    {
+      "hash": "yPUoMPXi8WU_yQPIeZLcnYLOXO0SEfp8iBGD-uaKG2M",
+      "key": "5559863eeea15f001b844052b0f2b967",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/5559863eeea15f001b844052b0f2b967"
+    },
+    {
+      "hash": "Xmr9fBjZug1PywTNiUHHe5zRcoGL4Ruvz8wKN4zCCNo",
+      "key": "4aeffaabd95472f4b0335dc3139fa08c",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/4aeffaabd95472f4b0335dc3139fa08c"
+    },
+    {
+      "hash": "zt8bSe16lpY_OQ4AQ89rpEl8G_cPVrtiuYVGsoEFubY",
+      "key": "d0fe21890256ea1dd9a58d909a5ff1b8",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/d0fe21890256ea1dd9a58d909a5ff1b8"
+    },
+    {
+      "hash": "UwyBpXT1tpqpTBLQFZGRdV1JpAnr67Y_4H3d-sdhBOw",
+      "key": "247d16cc4258aa344ef2c9dba7a91a67",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/247d16cc4258aa344ef2c9dba7a91a67"
+    },
+    {
+      "hash": "f7M_NdR1Ctxzt2_1z4yzGTfUfm1gfmROQVHUZbpnB_k",
+      "key": "f3ac4f7d4556b027f3832e3d79a28f6a",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/f3ac4f7d4556b027f3832e3d79a28f6a"
+    },
+    {
+      "hash": "pwX-0PB_xRnqwnbROxDHT_I4Kn_p7oiRBkhIDkZe7KY",
+      "key": "2dd306fbafd0b333858b0d6fcd1768f0",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/2dd306fbafd0b333858b0d6fcd1768f0"
+    },
+    {
+      "hash": "o_EGRsXef7Rn4AiTvDUSNeq4dRjh9Pks5BYiq0tCO1g",
+      "key": "bc14a3292e172b8977eb2017d26c9210",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/bc14a3292e172b8977eb2017d26c9210"
+    },
+    {
+      "hash": "i_xly0ZvG6sphfjid1L6CJWLekhufa3_PswAOn3Dfzs",
+      "key": "a4050ae9b02185669c83b2ed49459ef8",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/a4050ae9b02185669c83b2ed49459ef8"
+    },
+    {
+      "hash": "au9anjXyXvj9zJ_jwFQcaa9Vqv74yvSVxsLQtCsN7Bk",
+      "key": "bb69106d7127977c7a7ae9729b2d97eb",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/bb69106d7127977c7a7ae9729b2d97eb"
+    },
+    {
+      "hash": "jUIpalCXPX8EkCyNqcSGhsA6hUkLJvoPfX5Fp0IwPu0",
+      "key": "ff31a28f50f97438f76fcd67ad63b585",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/ff31a28f50f97438f76fcd67ad63b585"
+    },
+    {
+      "hash": "og3qk7ctFbrW7Hb94uZ8XMl-kgU_nLEwZ5VfoIqsAco",
+      "key": "d4cad1d54a0eae68951c70f59f036019",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/d4cad1d54a0eae68951c70f59f036019"
+    },
+    {
+      "hash": "i8UN8Bl1Ep4Gl4ee3PNH9QB0-Ejcn27udJhyriY7D54",
+      "key": "568f35579a86c1a4e7e90993134b9394",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/568f35579a86c1a4e7e90993134b9394"
+    },
+    {
+      "hash": "0-4HQqsMoyJghA22XvmsG7FSzDQpkjBv7mxLi0_W6Po",
+      "key": "1ac8f7c781e0781113c1e3e38da40bd4",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/1ac8f7c781e0781113c1e3e38da40bd4"
+    },
+    {
+      "hash": "EypM2qgCBMt294Q71IR_Y49qi7tijvSalOrW_MpJiEw",
+      "key": "69aef26d912c98992c67e03bf7ba2b54",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/69aef26d912c98992c67e03bf7ba2b54"
+    },
+    {
+      "hash": "4jRgQaHHqvMO-k-Wp_uEr55ATcrmAq9UwV8LjbzGSYE",
+      "key": "5fcfd73b53baec2d88d10ea24020b223",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/5fcfd73b53baec2d88d10ea24020b223"
+    },
+    {
+      "hash": "jjbo1FjuYY40Ov29yd0HIwDZFcAbudntgYx9opH9M5w",
+      "key": "acc2b8f845f109a1eff4af5ce01a17a5",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/acc2b8f845f109a1eff4af5ce01a17a5"
+    },
+    {
+      "hash": "1LjdMnBddima-m5upgMkhbsps5kf_WH9bgAFJT7-4Vk",
+      "key": "1bc1e0ea1733e36b0ba799c2fbb1cc95",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/1bc1e0ea1733e36b0ba799c2fbb1cc95"
+    },
+    {
+      "hash": "Rcl0XUet024QlWx0JjfXpf0-GnxY8FBY_74lRWXfD-g",
+      "key": "83b18c6239d444d2a980bfbca14f4bc3",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/83b18c6239d444d2a980bfbca14f4bc3"
+    },
+    {
+      "hash": "_VQDcjmhEVMUsNxXYQmto3wQskbSkLKbIJsdj4h2CMY",
+      "key": "23220962bd41c0d55c2423c66dd4e48f",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/23220962bd41c0d55c2423c66dd4e48f"
+    },
+    {
+      "hash": "HdE7fAY37nu-BZ_U9i1lIyBpHrkuqKQVqjB4dQKWYgI",
+      "key": "6abe36e9cc1853a107c5e33550a194fc",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/6abe36e9cc1853a107c5e33550a194fc"
+    },
+    {
+      "hash": "of2l9I-MwET90ADPLvMixDDon66Mh6SOGZoIDWkPVjY",
+      "key": "dcb1b29e38aaec3e139b91c8f417f18c",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/dcb1b29e38aaec3e139b91c8f417f18c"
+    },
+    {
+      "hash": "93KYD76mnAkQyjVi77p9bozL1RsRDRXBdERg1_pjOSM",
+      "key": "486cd981329dd7fc21aba6b270d2520a",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/486cd981329dd7fc21aba6b270d2520a"
+    },
+    {
+      "hash": "J1AGSKI1Kg-x-hXA8U-LzD4QOzuYNZqK0Xyvo_5CodQ",
+      "key": "c6dfd810d0ba3be5f3a5f2652fb8a998",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/c6dfd810d0ba3be5f3a5f2652fb8a998"
+    },
+    {
+      "hash": "jihLTxkuWInhW808-1-zCV5YhQbrjVQ6gX_C16L6JHI",
+      "key": "b920b330b40bd62abe443e17dc33def9",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/b920b330b40bd62abe443e17dc33def9"
+    },
+    {
+      "hash": "sWkqIt_cW1kkXoKJA6SSuLCvNd5Q7OZHwDZ515MJmog",
+      "key": "c11428cbed975c7e2f77734d20ccedb0",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/c11428cbed975c7e2f77734d20ccedb0"
+    },
+    {
+      "hash": "im2r0GUnJk9V1jqX799oPj3i2MyEjgXFES2mz5h3kkQ",
+      "key": "0988cb642de99e84171f0ba1d748377c",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/0988cb642de99e84171f0ba1d748377c"
+    },
+    {
+      "hash": "rwfgVl1CgPVQQH-kuxmQyhORnKHad1g4RIlRGQkTVTU",
+      "key": "2fd52737237814fa439f3de7feb01e3c",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/2fd52737237814fa439f3de7feb01e3c"
+    },
+    {
+      "hash": "9_xlH3Tne_y-G0uhktZ5EXufBVIWJxib84my3syRN30",
+      "key": "a24228a1c3ac53583a4368e46d289254",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/a24228a1c3ac53583a4368e46d289254"
+    },
+    {
+      "hash": "I4QR1nSkjvdXhxNXoT3_yC08jo_RUTDckD61VUo8Yn8",
+      "key": "7380e4f9fdf94cb2e38b0921105d36a5",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/7380e4f9fdf94cb2e38b0921105d36a5"
+    },
+    {
+      "hash": "i18JwF_VjWMA-3woYAIuiLVAUeAKesdfNObKJlAQX-Q",
+      "key": "652ded7e1e60e962f49d680f7b03c61c",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/652ded7e1e60e962f49d680f7b03c61c"
+    },
+    {
+      "hash": "fmTVHDyhGl_DSaN8N22zvmcmxFlKSsb-h3GOoEI3BV0",
+      "key": "9c3f759244750d4e8f565b131980235c",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/9c3f759244750d4e8f565b131980235c"
+    },
+    {
+      "hash": "vf_Zp-8Yd-ep5EHfAU3MexwLMvQEdwtpWDXBHiE0bLg",
+      "key": "d91de6985e35eb94fed9220df72b2810",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/d91de6985e35eb94fed9220df72b2810"
+    },
+    {
+      "hash": "OvIcmM-F8t2wnfjy3eQ0FP0ZBYM0fEy4Sg3V8c1wdx4",
+      "key": "013cea63148d0adcd00db976e41e2d2b",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/013cea63148d0adcd00db976e41e2d2b"
+    },
+    {
+      "hash": "klBxgmLWxljB8JabzHZ-AFwL2waH3Pc0oSPJjOfXFto",
+      "key": "b4a31e2cf13baddd3449211d604ddefc",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/b4a31e2cf13baddd3449211d604ddefc"
+    },
+    {
+      "hash": "asQjyMToutUr4qa2yXsX3FwTJqRwCYSziCPn-MXFTUQ",
+      "key": "ee66b6282d9ffb430c6922310611d0ef",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/ee66b6282d9ffb430c6922310611d0ef"
+    },
+    {
+      "hash": "kc1np03_9wWU5ms4msFzTXOCGB-Rg_vESwioA_xc750",
+      "key": "3e312ce24fb2d526449836ea27739b41",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/3e312ce24fb2d526449836ea27739b41"
+    },
+    {
+      "hash": "25AwHfHbh_sAhTBwKDvARhyNu7LM6VKUDLSzB-TpyzY",
+      "key": "2b8290255fe2b11fd4cef4a6451b5d09",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/2b8290255fe2b11fd4cef4a6451b5d09"
+    },
+    {
+      "hash": "aZHCG7llzsIIdln4jxN4uOK0Vx7Hdgag_kI2f_espeQ",
+      "key": "c3f98a3e84de4172c4a8a154c601bd46",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/c3f98a3e84de4172c4a8a154c601bd46"
+    },
+    {
+      "hash": "RCmdEJ0l_cf8bChNgacY75IrdBh1MKPhrTz5-wfeiO8",
+      "key": "d3e65d96ab22f41278ea81486f99ba42",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/d3e65d96ab22f41278ea81486f99ba42"
+    },
+    {
+      "hash": "qXAGIiApoWgLY86VyYA9-EbokBQ-c44nQq57rjJXi7Y",
+      "key": "b729de3260f05ad652097fddb1837f75",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/b729de3260f05ad652097fddb1837f75"
+    },
+    {
+      "hash": "Z7WqRD0_yZ9WA2oerGo9htcSBPQvDFpIpxXfNnZ45Uw",
+      "key": "1e4daa9004e52a1dcc217eddb6e26245",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/1e4daa9004e52a1dcc217eddb6e26245"
+    },
+    {
+      "hash": "GFzRtEX4RrNv7eI6sRH9YQbzbVyIHx5SFCn6fXkrhT0",
+      "key": "b6a7463262773523a9064545d89b1290",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/b6a7463262773523a9064545d89b1290"
+    },
+    {
+      "hash": "dxRTiCtutxWZdhRuCCjXavx6uWew6Pc8teazTP1Ve50",
+      "key": "acd56c86522a6bfdfebfa949708403ee",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/acd56c86522a6bfdfebfa949708403ee"
+    },
+    {
+      "hash": "8Ljv18Imd38ecdVcis2vEaNL1zFNoyvQZv_JU547nW8",
+      "key": "e5bbdeafe789de8be12cb7c67b5366e1",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/e5bbdeafe789de8be12cb7c67b5366e1"
+    },
+    {
+      "hash": "24sWONqPXelhYT0eJR6hCa_VEHUGYjR_b5ZQwbJ-_88",
+      "key": "46fbe01ffe27393d41f4a08229e6a7f6",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/46fbe01ffe27393d41f4a08229e6a7f6"
+    },
+    {
+      "hash": "9baT9kdFSUNWvqXfN4rfAE2QHR8N32ipatM6iUP39xs",
+      "key": "7d66e0d97776745d57edf2c4a1d151df",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/7d66e0d97776745d57edf2c4a1d151df"
+    },
+    {
+      "hash": "jrnqTnEZgllHKEV5UUwizX28Mwm1FIJyTE3nSsmTAUY",
+      "key": "368d457c664382671068f0045cb65615",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/368d457c664382671068f0045cb65615"
+    },
+    {
+      "hash": "lC5ugzlgSUH2vkCeihakMn81BR7YxvWOYrmT7YMCE98",
+      "key": "4135597ade25d8f90f27be95927c8ce2",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/4135597ade25d8f90f27be95927c8ce2"
+    },
+    {
+      "hash": "P9tFQCH3KlyCuvEiHQjFnrBEb9Cup2RX7zszTf8OBso",
+      "key": "67052d8a9b3bf93b487351828f12f7bd",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/67052d8a9b3bf93b487351828f12f7bd"
+    },
+    {
+      "hash": "TRLDDQru9VIQ-KM3Yh8yLN4a5n6gDk9brT8INrQGwoM",
+      "key": "fbb1bc456036529e7cf7812e754c536a",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/fbb1bc456036529e7cf7812e754c536a"
+    },
+    {
+      "hash": "AqYB9LZLVOqrZUnmUqkiqNT6N_pQkhxMDv5-6-tZ7Ao",
+      "key": "2fe8cf6221dd9e8821c1227528419da0",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/2fe8cf6221dd9e8821c1227528419da0"
+    },
+    {
+      "hash": "cxRdQKAFz32vv4nLvkptMKKnCz2bZ3IDOhyHkP0FAIk",
+      "key": "487b9c7134a0159632f924b1429f4f6c",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/487b9c7134a0159632f924b1429f4f6c"
+    },
+    {
+      "hash": "N-xxLn-GczTpxT26E3Lrkowb-8KSbtRkt8rqT8DNfNQ",
+      "key": "eff50e2e6f548e47373a6cbcfc4144a1",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/eff50e2e6f548e47373a6cbcfc4144a1"
+    },
+    {
+      "hash": "ZwiPhcGMMS_NKY030oLRKZ8JbgoYrfmZgU6wvy4oIx4",
+      "key": "a1e3d2145de352ea944c157e29183e2a",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/a1e3d2145de352ea944c157e29183e2a"
+    },
+    {
+      "hash": "DTS2bjSX1QdGp01aERFpP18VCj_O9v63uyhHU_s0ImE",
+      "key": "cac3f8e0873222054c52883e95ca01a3",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/cac3f8e0873222054c52883e95ca01a3"
+    },
+    {
+      "hash": "1stsgYbCZ3dl_MtcL4MXWFKzH6wYvNxaAmZETfsBQZo",
+      "key": "1c0a79b082b4c80008143a1f07f434b2",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/1c0a79b082b4c80008143a1f07f434b2"
+    },
+    {
+      "hash": "l9PUpNx9JjbqXAe2P3S9W6Ow10YIUXd11NHqPmw2AXk",
+      "key": "a2407d292292f237275f93d10fc9b45d",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/a2407d292292f237275f93d10fc9b45d"
+    },
+    {
+      "hash": "UkWBnM3LFAX92pZSiSO0eldVPyyyficWkBKxwvDJ6DU",
+      "key": "b8fba47a520d11845a9bd963acff2496",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/b8fba47a520d11845a9bd963acff2496"
+    },
+    {
+      "hash": "0JPS-JdJoAFqh9cRukYkf6dq6N3QQ4iS-3dT4KAIMDc",
+      "key": "a35ca1eba5adb49f331f1303334e724f",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/a35ca1eba5adb49f331f1303334e724f"
+    },
+    {
+      "hash": "NKjyuoOswEoAWSWEsD6zzprEhANmtADW7qUGtiKR2GY",
+      "key": "91d0f525612fe52e9799f00e84500e2d",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/91d0f525612fe52e9799f00e84500e2d"
+    },
+    {
+      "hash": "LJu7_YqbCls7wVvOQhO4Dy-Gc2MHePtKlwdvMtgNHVg",
+      "key": "13a68e0f0a55db59a9d48183cc290565",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/13a68e0f0a55db59a9d48183cc290565"
+    },
+    {
+      "hash": "0qS6N_QAwSOI4NGpMAftdcKHCNNYjjpFlCmgsgokz0Q",
+      "key": "32a70719712fb1d6b8e592d3a2a262ce",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/32a70719712fb1d6b8e592d3a2a262ce"
+    },
+    {
+      "hash": "iofEHa_P-hRTLUtzX16_bOh73t11RYB95DHqbwgkV80",
+      "key": "921aa30cf7ae09dffec9262f0741e14b",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/921aa30cf7ae09dffec9262f0741e14b"
+    },
+    {
+      "hash": "qA_IuwayX0C1yF8LP3hgjuwMJCid4OWkN9L2eFkJ5vo",
+      "key": "9de77c5224319ea913fcdf95d23ed6f6",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/9de77c5224319ea913fcdf95d23ed6f6"
+    },
+    {
+      "hash": "PKNh-DrkzCrCCRAuf78AvgbkPIe0Ey23wR72vrs-zSM",
+      "key": "595628c01dede6223e57f8efee566ced",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/595628c01dede6223e57f8efee566ced"
+    },
+    {
+      "hash": "Zsux8oSnXbi_V4liYU4iHLOOf66c4gqg0Xw7yXC0A0M",
+      "key": "b6abece0a0fb88566059cef7929f2813",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/b6abece0a0fb88566059cef7929f2813"
+    },
+    {
+      "hash": "4X2-fMb5_bovy7z8uxAex604smx6cw7uoRabZ4aT5o0",
+      "key": "2a9cc968dbd2b9d46affb927a1e63a3a",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/2a9cc968dbd2b9d46affb927a1e63a3a"
+    },
+    {
+      "hash": "FTlXToZ3rr6yO4LEnT_sKZseiRujpGWUZo5lquols-0",
+      "key": "28f2bf28e3fcd09a1ec830c6fcce86a3",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/28f2bf28e3fcd09a1ec830c6fcce86a3"
+    },
+    {
+      "hash": "ukMBQnaXjMM8TxSfmIaGtp8gbH5nkR_k1k-QaoEUI-I",
+      "key": "0ae324ed173591ca6f63d254255dd579",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/0ae324ed173591ca6f63d254255dd579"
+    },
+    {
+      "hash": "YZqTwkXuZeLDxi-3_HpcS9RFe2yOywF8cwmhip35zJw",
+      "key": "22a383e5c96a0d059dd0f74b38406981",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/22a383e5c96a0d059dd0f74b38406981"
+    },
+    {
+      "hash": "QPaJZGye252Nyw_-WTQK_qE2RMie7WVVBKCt8ukmfbo",
+      "key": "9587fd709bfd2e6479c0f4146394031d",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/9587fd709bfd2e6479c0f4146394031d"
+    },
+    {
+      "hash": "hZZ42JOK6D3HcBlN-dPEONO7SaG3CujW3hWnunPr3VI",
+      "key": "3e0b875cecef4bf4b4eef9aeec532a51",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/3e0b875cecef4bf4b4eef9aeec532a51"
+    },
+    {
+      "hash": "ZeIOnwdVgkvAaI9mkf6PtggFrBg8DLsvIvNflgMR21E",
+      "key": "b1c497993832806234d86033f6b5d1bf",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/b1c497993832806234d86033f6b5d1bf"
+    },
+    {
+      "hash": "jCD0cyRslN1X8yyq6tcY-SHX3tG-9spFy-m2SyBJvOk",
+      "key": "8cbd5cce0139d00a66e7c94cf51ea309",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/8cbd5cce0139d00a66e7c94cf51ea309"
+    },
+    {
+      "hash": "U01X6TfX55WihlqzkivlaJoSK7d5pnPd4ArMYuB5i0c",
+      "key": "81b90e2186f43b3f739ac01553a3b1f2",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/81b90e2186f43b3f739ac01553a3b1f2"
+    },
+    {
+      "hash": "fw8ebLGa6FonYQMAJtvMz9r1OtC9Av5YHZmqHkNw3p8",
+      "key": "b77ca14c43c62ce163f650485b9b8256",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/b77ca14c43c62ce163f650485b9b8256"
+    },
+    {
+      "hash": "LLs2IOOGQhzgmc31WMo2yQjKzl0kxoKYoR5_4hToXW4",
+      "key": "9157bf4618373a8da16b0c198aaea01d",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/9157bf4618373a8da16b0c198aaea01d"
+    },
+    {
+      "hash": "pQpUfFtZGYECJCfJ3v806JcQTOLBlkNmVsoguO603Wk",
+      "key": "8d6259529f7636833664d74d3a913ba4",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/8d6259529f7636833664d74d3a913ba4"
+    },
+    {
+      "hash": "ubQeZmq6pjOqtHQWzLLHt6unnOXjJjxDEcreO5UYHiE",
+      "key": "600a695c7266be18b68a2c7136c4ef6f",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/600a695c7266be18b68a2c7136c4ef6f"
+    },
+    {
+      "hash": "BIF0l69yTzvHSuYwUv5EOlmS7yBxZZi__yX1Y7GOiVI",
+      "key": "0b4fb81cdbbd4e48476d3958f75ee3f4",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/0b4fb81cdbbd4e48476d3958f75ee3f4"
+    },
+    {
+      "hash": "mt5Wy9871s9QS1xMmU9YoCp7fda3cddlWIDY_3VtRcE",
+      "key": "0e9994f929f243e9fd327bf4537b919b",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/0e9994f929f243e9fd327bf4537b919b"
+    },
+    {
+      "hash": "NqxdcBLe-y90X5EKTmt6mdH8ougwp8RJWBCpRMl1744",
+      "key": "9d9e811eabbd04a4dbef211cd596d27c",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/9d9e811eabbd04a4dbef211cd596d27c"
+    },
+    {
+      "hash": "lraGQfUtu1Sfob1-DiqcwxG12Ggg9BYvAhZzlwhs7y0",
+      "key": "0a24e317d2875a211b667307352da661",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/0a24e317d2875a211b667307352da661"
+    },
+    {
+      "hash": "dnmObJcLEcggZ3pBX_hJDcJvSJC0wO47pRGUidZFnEc",
+      "key": "3bdb3e91a793ccdf1a1dd0012635b875",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/3bdb3e91a793ccdf1a1dd0012635b875"
+    },
+    {
+      "hash": "eIhJ8YQrH2OJhVifUAmNj6BvlgZeLL-FfZTfHWvauKE",
+      "key": "fd80fa1a6c74c7a2c353cc14084d5446",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/fd80fa1a6c74c7a2c353cc14084d5446"
+    },
+    {
+      "hash": "m3b-J8xGjNGMw8UOesd7PUlCJ5yPWdvGT2OMdCunT7k",
+      "key": "6c97088c80e8189576cfc78e7ffbf52f",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/6c97088c80e8189576cfc78e7ffbf52f"
+    },
+    {
+      "hash": "d6a1bosucuncds-tBeYkr-sBOAYzwT0kiZpa6E56ImM",
+      "key": "6014dc57d91883e1a6fd041bf7c8a5a3",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/6014dc57d91883e1a6fd041bf7c8a5a3"
+    },
+    {
+      "hash": "RlPDJexh4DexwbABnMZ7b7M0K4wZpTugKfic0YYg2SQ",
+      "key": "f29d9fe2177abd4a19b6bb6ddc3d93d1",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/f29d9fe2177abd4a19b6bb6ddc3d93d1"
+    },
+    {
+      "hash": "eWtYYNDD3cKsW3Icb9igyGnqcc4DYmgnHahmPNm_ncU",
+      "key": "2e88d3bfe3eba97b5087ed3567ad1b19",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/2e88d3bfe3eba97b5087ed3567ad1b19"
+    },
+    {
+      "hash": "hSwALdIfSKOj89iXWuiHyz6DJ8EhVMy9XrwDfYrFCdM",
+      "key": "eb681cede6e429a75179aff80189499c",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/eb681cede6e429a75179aff80189499c"
+    },
+    {
+      "hash": "PwDrLJnKEUVCuAhya4igRxlcUW7J12vqdvBqrVYziC8",
+      "key": "fec62216cc82f5426b123e3aa43dac8a",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/fec62216cc82f5426b123e3aa43dac8a"
+    },
+    {
+      "hash": "0J5TkRXCRDs1G62QkcafI8gDpbKPmCETG6SddtL8W6s",
+      "key": "095ab26d631e6049fb80161fd1f3fbc1",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/095ab26d631e6049fb80161fd1f3fbc1"
+    },
+    {
+      "hash": "XS9nCzpzhqYNYYampFTmYcVjTC7Y3vqqtokRikLSY40",
+      "key": "59cc045d1e1acd3b05a8be47c68acd44",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/59cc045d1e1acd3b05a8be47c68acd44"
+    },
+    {
+      "hash": "m8rttCfY89_xdXnB3P1-3sSJF7GGQcyt6sMSQtUm5R0",
+      "key": "cd815c5e61953ec76bd37697cc26c010",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/cd815c5e61953ec76bd37697cc26c010"
+    },
+    {
+      "hash": "13hA775N4uF6yHhkeO3AYv23UtHT0YEwk2G3ldqSwFc",
+      "key": "4c58caea17a9e9085aaef21c8f7f7019",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/4c58caea17a9e9085aaef21c8f7f7019"
+    },
+    {
+      "hash": "72y3twWg6SQmmV0RRS0UXIMy2efq1fsowA5p4WScUrI",
+      "key": "09d642ee7605fd3adffa6d284bb6e03e",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/09d642ee7605fd3adffa6d284bb6e03e"
+    },
+    {
+      "hash": "z88CRPAzLyi5hesDtNClMWkLFbuRr5H9qnx-BY4kcII",
+      "key": "acd948d4eac8b1200215ed8b5f278001",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/acd948d4eac8b1200215ed8b5f278001"
+    },
+    {
+      "hash": "LOegtLCQ0ELV-10sJ72gjBX1ve3rB8zM-gspQP3Xidk",
+      "key": "43a6ba60e6c61465276e56f12ed14ca7",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/43a6ba60e6c61465276e56f12ed14ca7"
+    },
+    {
+      "hash": "kkOE67yF46qzLE6taQ4Ohu4fCuNzPm_8Hj87l4CjUKE",
+      "key": "888b663fd822fce3b086b47e868b3f2b",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/888b663fd822fce3b086b47e868b3f2b"
+    },
+    {
+      "hash": "-wlNoRzvDVTl-Gj2OIzMsaUO8SqlIuJK2PoBSUuFw2A",
+      "key": "b3da69595f3d2d6644ba759475941984",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/b3da69595f3d2d6644ba759475941984"
+    },
+    {
+      "hash": "qm7156d7eR4D8GmGunKM1etGUT3w4nYXc076szdZT1Y",
+      "key": "0b35443a9154daf0c443be89623cb3d0",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/0b35443a9154daf0c443be89623cb3d0"
+    },
+    {
+      "hash": "CNGgcb4s70lWaJeR2KsVQa51lnkiRuyHvCepXEBS0Xs",
+      "key": "6f681eb7b29d0fcd2534cb54c1cbe319",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/6f681eb7b29d0fcd2534cb54c1cbe319"
+    },
+    {
+      "hash": "CCzS7Oe70Mt40gZ7r-ceZsGMdDHTH2cHrjv1amyu_SU",
+      "key": "e589305993b71a0f9cc4d69a6388331a",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/e589305993b71a0f9cc4d69a6388331a"
+    },
+    {
+      "hash": "7zs_J0JoORbum_bHicZMLm0xwi04gCOwQVvkJf9tAaM",
+      "key": "02efcc6f347193ac72a38ba9f02f5a64",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/02efcc6f347193ac72a38ba9f02f5a64"
+    },
+    {
+      "hash": "aUfdjqgopcJueadZAx4PSW_10hlodTzHrSPgRVMEsWw",
+      "key": "3357a8f5b7e14790556c584b95699e65",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/3357a8f5b7e14790556c584b95699e65"
+    },
+    {
+      "hash": "bSXKFnO-d1reid7Z2UG1XmzdMOR8eVrOXhRvnnUOvMs",
+      "key": "10ca4b4f7dd5d52391aa64eec7352c6e",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/10ca4b4f7dd5d52391aa64eec7352c6e"
+    },
+    {
+      "hash": "VMRyLLrveO3S3ceKQOfwH1DK3lqWeZU21UeSNpgKJ0s",
+      "key": "6c87aaf1f955ec27719d54b2454c650a",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/6c87aaf1f955ec27719d54b2454c650a"
+    },
+    {
+      "hash": "FurB0ej30ccicHO72LeRHni0PeGHqIgcXgd5DdSUncQ",
+      "key": "d0068550c1c895a3d6f055ad82afd8f8",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/d0068550c1c895a3d6f055ad82afd8f8"
+    },
+    {
+      "hash": "I_3JXorNAe9K_4-oDXxLLMRpiSAJzR2TMxJsTDt3Tr0",
+      "key": "6b9b31a2f1b2a785b490dcd68b4cf7d0",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/6b9b31a2f1b2a785b490dcd68b4cf7d0"
+    },
+    {
+      "hash": "oWM8nxklAq1GqtSEK2gXJAfaX0RxSth01ewrEGV2oko",
+      "key": "b8a47732d897056aaaf986601508dfce",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/b8a47732d897056aaaf986601508dfce"
+    },
+    {
+      "hash": "35Q5n1UGuR2ihjTxXHNKJYtM4wkVcqsiIZWm_Wert1g",
+      "key": "0fdd7cbea1d0c47e0419f5b6a186efd6",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/0fdd7cbea1d0c47e0419f5b6a186efd6"
+    },
+    {
+      "hash": "0l7popARWis0ZGF56S5Pn4nV8qe6Q92Jr0fLhQC5jhE",
+      "key": "3b67ed5225d01ce945ab34c345b2aaf0",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/3b67ed5225d01ce945ab34c345b2aaf0"
+    },
+    {
+      "hash": "TI8rbVOHzgWXEkR-4EjWGaUogIy2twgzuy6KfVkgAF0",
+      "key": "d00bc76b9814feecf83bc267a60f252e",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/d00bc76b9814feecf83bc267a60f252e"
+    },
+    {
+      "hash": "XrP4Pc0VzBrsFnJRecg0JW_4k7riSODOePE6BV5KxWE",
+      "key": "5901e02b3217840f605de2c269bf3a3f",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/5901e02b3217840f605de2c269bf3a3f"
+    },
+    {
+      "hash": "LwLmCjQvGuwaEdXXpFJsdu1Y_eGOy9yZReYI-naC6Tc",
+      "key": "e6afc8c1bb2fe2e8e5c8329647a0c321",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/e6afc8c1bb2fe2e8e5c8329647a0c321"
+    },
+    {
+      "hash": "VRmdbawI_Nt7Du66GmNMVeNvBbQb4szjR97UQKKD_uk",
+      "key": "ee847ecffa56bc6b9bb687ef60e62062",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/ee847ecffa56bc6b9bb687ef60e62062"
+    },
+    {
+      "hash": "Uzej56hPAp7NWW8JqHzgIGsgvGAG5SWhfMufu7wFdyQ",
+      "key": "e37ba62372dd67429730569cde84390e",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/e37ba62372dd67429730569cde84390e"
+    },
+    {
+      "hash": "X92_Sarmss8inmJlbI9MH4CWAgofQn151E8ozDYA6TQ",
+      "key": "c06c5c6234053bc5d946fe2f0e550182",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/c06c5c6234053bc5d946fe2f0e550182"
+    },
+    {
+      "hash": "R-SE-34Yl0L-5rWcWlYIluXDU8qXXAdQxml3tZKCCZg",
+      "key": "4480e960e00feaf5f7c905ba6c251537",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/4480e960e00feaf5f7c905ba6c251537"
+    },
+    {
+      "hash": "OonKvlSFD8xMEBcnjFeFxKzuCNQ0Q6qr29p6dlDnPpM",
+      "key": "e4cdc8cf16e6e8ca49875fdee3923404",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/e4cdc8cf16e6e8ca49875fdee3923404"
+    },
+    {
+      "hash": "lc55aQIH4kd0EOn0ve-rNwZIFwZG6K4K-sPMupjq6EI",
+      "key": "71a209b0a2102f0166a92464f6e2e1b0",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/71a209b0a2102f0166a92464f6e2e1b0"
+    },
+    {
+      "hash": "O_dB0LMJFXJ8LbKgr9n5cGgzIRbYRoPgkKWzgSDbc6s",
+      "key": "557d21cec89817e4db6ac993a322063e",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/557d21cec89817e4db6ac993a322063e"
+    },
+    {
+      "hash": "Sd4v2ir6QbM8IWUKjhfg9VXLX7MaauX_ySGldZ3OOgY",
+      "key": "683ae79c5a4e1b260d43c23bde331184",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/683ae79c5a4e1b260d43c23bde331184"
+    },
+    {
+      "hash": "fjiv1I4P8lQawDmNHpuR_4E1bKy3ntCJN4AMQTkLyMw",
+      "key": "20eefddebcc025173bfd4b77b639e087",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/20eefddebcc025173bfd4b77b639e087"
+    },
+    {
+      "hash": "BTX1k502Y7P8yi3KdPo0EKfiSsl7nvf4xXEWQ7dVtJ8",
+      "key": "955dd43193658d0838a01143c362ad1b",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/955dd43193658d0838a01143c362ad1b"
+    },
+    {
+      "hash": "dGld1x9DVQ6M4ZHYJIkEng7yKCjq4ixSQ3yGnbHu8mc",
+      "key": "7efa892cac62c3e922efead241c42ee8",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/7efa892cac62c3e922efead241c42ee8"
+    },
+    {
+      "hash": "DHpDPEXhJb36LT4ChiuC9oVvd5FIQacuH6_oMPDX1L8",
+      "key": "9ff6b2a38456b76b9a3084fe5a97d3b3",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/9ff6b2a38456b76b9a3084fe5a97d3b3"
+    },
+    {
+      "hash": "9S-BtQncxWFYOBU5Dzw3R5UU6pcxBU-5MM15aUVYc0Q",
+      "key": "893ef0ce68c9a7b0e7ff0ee55e81092d",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/893ef0ce68c9a7b0e7ff0ee55e81092d"
+    },
+    {
+      "hash": "fI4o5wOYUkIBGeuMrC4DU4SosU_YQZuijm9HnG8w-jU",
+      "key": "9dc7c85f95cb91e522c0b5eec1397ff4",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/9dc7c85f95cb91e522c0b5eec1397ff4"
+    },
+    {
+      "hash": "UmHVgTYyEZmqSpXSN09lW5-pGEySWMD99Q9oVTPQ5Rg",
+      "key": "277687c42cdf30fc92d29d9432069807",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/277687c42cdf30fc92d29d9432069807"
+    },
+    {
+      "hash": "1Cq0dyEhCrQgZsGXh-sNOrK8TBIPwguibZEHGeSuh38",
+      "key": "302309016178508ff4b68c4bd1ec6380",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/302309016178508ff4b68c4bd1ec6380"
+    },
+    {
+      "hash": "3RhjLiWagSvoqpLlkMB-u8K5S1LED7bPeF5GTcdeNVM",
+      "key": "a177902df365cf169cb2d8acf6248636",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/a177902df365cf169cb2d8acf6248636"
+    },
+    {
+      "hash": "LPtJsoykYNK83EAY0vilALxq6Z9EksGErK6Zd51RVxM",
+      "key": "28909d9714a29663aa3b4d5bd6e83d8e",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/28909d9714a29663aa3b4d5bd6e83d8e"
+    },
+    {
+      "hash": "QA6TCe4A-j-lbOUCkS0bXweaVwibaBq-A9i9mWMUkS4",
+      "key": "697054a104932f7ab998ecea183e47bc",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/697054a104932f7ab998ecea183e47bc"
+    },
+    {
+      "hash": "kvt64OvSI8HwfkD1J_oN4U9t8TnjSttiof-P054GIo0",
+      "key": "568a056e94ad5fd2bc3634df1f7358b5",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/568a056e94ad5fd2bc3634df1f7358b5"
+    },
+    {
+      "hash": "i2Wj57CYhLaom554ihw2A_cnxR3-6v07yMzvyA20Mfo",
+      "key": "43d84163575100c19525396dbddad316",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/43d84163575100c19525396dbddad316"
+    },
+    {
+      "hash": "OMELuRf55kN7UjZXuSIL_hhu3CwUmcGZB1WOzOCvx-I",
+      "key": "016fbb7c36998b376ac802d474e93542",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/016fbb7c36998b376ac802d474e93542"
+    },
+    {
+      "hash": "OoHQNLu-ugoCvZR8knuOFqvLQ5v79raGAL6Bl4qZ77I",
+      "key": "ccce55beceb243ef49660a3ccb178161",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/ccce55beceb243ef49660a3ccb178161"
+    },
+    {
+      "hash": "hRXbTojsjKy1DxqmY8Gxrx1KzqCD4i4neFH5JW23uoA",
+      "key": "f0be47ecf3a9fe8eb6cf60bfd68ed301",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/f0be47ecf3a9fe8eb6cf60bfd68ed301"
+    },
+    {
+      "hash": "9_jk3dqgd0zehpMJl9wyNwWtUSgXfzTeqDJ9GXe1MdE",
+      "key": "bdafb025cb6af6983dd1674ebc6e4438",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/bdafb025cb6af6983dd1674ebc6e4438"
+    },
+    {
+      "hash": "NumiwexX-Dw8UqWw2GV84nLOWVrGqs_sAzRudwZ3UK4",
+      "key": "0e412c1ce372a7684c76456888b6333f",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/0e412c1ce372a7684c76456888b6333f"
+    },
+    {
+      "hash": "XQAFEYP3g6tA8pW53dzqK_qECnDYriegB_frVSXM6oY",
+      "key": "212a569d5e007280679a1699d53570d6",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/212a569d5e007280679a1699d53570d6"
+    },
+    {
+      "hash": "_y80FnNXKVb3bdPu-UTPUglI62DLnIR9zwKncVT1cQQ",
+      "key": "c05fe11ec5b2ee94ec2e4ad42c36cfce",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/c05fe11ec5b2ee94ec2e4ad42c36cfce"
+    },
+    {
+      "hash": "IOzUmSPsKrnIV-JV-RgTRM9fP6Is5TWx4rxI1nLQKro",
+      "key": "9c42364a567085871c226467b8b83b6c",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/9c42364a567085871c226467b8b83b6c"
+    },
+    {
+      "hash": "ja_fwVooM6vRdU5PSvVnIIILoIkU4OMF5oI_rCeuT-c",
+      "key": "597a17ab9830e558299227508a6d12b8",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/597a17ab9830e558299227508a6d12b8"
+    },
+    {
+      "hash": "dTlSiOAP7FJWGBW0mSIhKsYCT1AKjzIniAmrGODVfis",
+      "key": "e273e6ae3a03d3884fbe5750975200a9",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/e273e6ae3a03d3884fbe5750975200a9"
+    },
+    {
+      "hash": "Ug9lpL8BRsTyGJHe-Avi_iCyAQBfb0u6yU2ueZGMD78",
+      "key": "ac903c115517cb56059fb467fcc53a36",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/ac903c115517cb56059fb467fcc53a36"
+    },
+    {
+      "hash": "eO9BfJqxdNy8QxUAXESpJP7GrPTGPmbxPJJafpzUuUE",
+      "key": "4f3c33f75f14362cd67f0b25236cdd68",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/4f3c33f75f14362cd67f0b25236cdd68"
+    },
+    {
+      "hash": "x68bnVjsGLzYaPWWER9s2-eAfuZFmmvd9upAumFXq5Q",
+      "key": "d0e724c23fb28e17fce5562df4513c0a",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/d0e724c23fb28e17fce5562df4513c0a"
+    },
+    {
+      "hash": "SIGEwIoqic7uNnnnNmeliXUbH4k_5E0cCMq6UtGVvPI",
+      "key": "5c609e342bb5e55bcb634caa6baabf5e",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/5c609e342bb5e55bcb634caa6baabf5e"
+    },
+    {
+      "hash": "3CTLbg8G5IHzZ_jEUAk_hUmf1vMA4ozDO4n5-c6HCe8",
+      "key": "8e1154e5a9797dc806a80287bdee0c1e",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/8e1154e5a9797dc806a80287bdee0c1e"
+    },
+    {
+      "hash": "_CRYH4-XE7KQJWD9gf5ICK670jrc7VSmUc1AYnTCEOc",
+      "key": "72f474d01e97bd16714ee6f90ab27cbe",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/72f474d01e97bd16714ee6f90ab27cbe"
+    },
+    {
+      "hash": "8M8pl_CKP74HPq2gtLYmYDLuNXTQbqIyfRQhjaejvQE",
+      "key": "a2a9714c4fc9f4eeb36e98b6a4689b50",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/a2a9714c4fc9f4eeb36e98b6a4689b50"
+    },
+    {
+      "hash": "NDX8_sJshuX3QeZU3UsIbN1VbSamGDT5wiseDA43dFI",
+      "key": "78562dfe5dcf3f5550cfd3fd8417d493",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/78562dfe5dcf3f5550cfd3fd8417d493"
+    },
+    {
+      "hash": "tqpTgwKd9cYvwnsWucWtNoVIqw_lNdnIEOZn13h2D4c",
+      "key": "333f948434d22881d8cc2a8628a12a48",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/333f948434d22881d8cc2a8628a12a48"
+    },
+    {
+      "hash": "B0tabsg3f4siy0WOP5fDcgrBBqgVroizbFBacyNGhR8",
+      "key": "fe82bfb4073f1f247a4306ca5cd073d5",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/fe82bfb4073f1f247a4306ca5cd073d5"
+    },
+    {
+      "hash": "Rx6TjqpIqD_IKhaXbcQYQ999GdaiDC7MYqF0v0JDzEA",
+      "key": "d4831f07caaa291e539085b74ece5e2e",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/d4831f07caaa291e539085b74ece5e2e"
+    },
+    {
+      "hash": "DBIB1G89mb3MnoWOZekv2ESCXrpFMCCEVJETleTnIcc",
+      "key": "38d1790f3a9920a3aa1d2c8ef3f39735",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/38d1790f3a9920a3aa1d2c8ef3f39735"
+    },
+    {
+      "hash": "XTui_GzKWKRBjAoV19aXN1kDhBoypdEftRcqTfeGQjQ",
+      "key": "1b8e7aee67a057ac78536b0be97750fd",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/1b8e7aee67a057ac78536b0be97750fd"
+    },
+    {
+      "hash": "gOpTa3-xscOtGr3HGFOMzZNJFVsfhwylgY4Shm99UFg",
+      "key": "1b91e21c8a0ccee2f3666fe1413c6448",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/1b91e21c8a0ccee2f3666fe1413c6448"
+    },
+    {
+      "hash": "sTWttvktL1h3nMevB-L1pH04HWkwYjDTjpwyrWrnvaY",
+      "key": "80301c6a553e64604cb34818a968751e",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/80301c6a553e64604cb34818a968751e"
+    },
+    {
+      "hash": "7tfg1XN36v9tGsFDlx0DhzZrcd5GfUrNPb1ffxi4Y38",
+      "key": "d60dc119df437f714a398da69ae77d96",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/d60dc119df437f714a398da69ae77d96"
+    },
+    {
+      "hash": "ZI78lklGCRyUnE-MjEMJDfhZEOT2F641LdW-dcyafco",
+      "key": "814d064fbd922dcd677d6ee97499d065",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/814d064fbd922dcd677d6ee97499d065"
+    },
+    {
+      "hash": "seqc0JZsN8nBjOcqSs6J9GPNjWCC6F6xzoLSHGjYqQs",
+      "key": "52a7c09f461abb0945cbfe0e995d7824",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/52a7c09f461abb0945cbfe0e995d7824"
+    },
+    {
+      "hash": "xfKwDCbGR71S653Rtto3MXH0yPycES31zPADrhkIDuw",
+      "key": "5c7b14f9288588c46c306618b2c9f9bd",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/5c7b14f9288588c46c306618b2c9f9bd"
+    },
+    {
+      "hash": "vAJVREipD47g7Q9JvGx5ov71o8EW5-ZAFJ71fdjo27M",
+      "key": "11142bdd06d0a755d0ff81c79f172a5f",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/11142bdd06d0a755d0ff81c79f172a5f"
+    },
+    {
+      "hash": "9dy0mI-OgAUodBZRgX2P-oRvH2PVxK3hQOoJ0FhMTu4",
+      "key": "d024593897e7ccadf627ff7c491d0444",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/d024593897e7ccadf627ff7c491d0444"
+    },
+    {
+      "hash": "JrHcFEcRIrsZngMD2cRMVqeHGNTZyrLsS_FPmz5AXbg",
+      "key": "910083e5cf865f536dbc7350ede93cb2",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/910083e5cf865f536dbc7350ede93cb2"
+    },
+    {
+      "hash": "iNM0D9w8EltiAx6MlnR2mKuKMiCyOiYSE5KDqiFBOE0",
+      "key": "61be0d22ece064a6a9cf9333bf1f813a",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/61be0d22ece064a6a9cf9333bf1f813a"
+    },
+    {
+      "hash": "6HPyZ1HRCLXIYeyUrQCXPIfGhE1Ck2sif0bO4a1yPwk",
+      "key": "049588e572d0647828ef723ee5a9eec4",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/049588e572d0647828ef723ee5a9eec4"
+    },
+    {
+      "hash": "6gY8MOlKrcqOljY2jL6v4Ncnl4bfwvF771npUs8VrzA",
+      "key": "760c664a40c888de9a2831889c8cd057",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/760c664a40c888de9a2831889c8cd057"
+    },
+    {
+      "hash": "wN9yjMXw9YqTrHb0D6EbZuIO6dmeOGlBxBTmXLzlPAU",
+      "key": "b610640f99791785dea14ef278b3fcd5",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/b610640f99791785dea14ef278b3fcd5"
+    },
+    {
+      "hash": "YlKLIoY_2D3SrFKcKj8DJvrrK9aHBVlMp8_tOcSv0pc",
+      "key": "b222baf670546184a88ce1e8db5cd8ae",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/b222baf670546184a88ce1e8db5cd8ae"
+    },
+    {
+      "hash": "6jx20GViAuCGbq2LjGTKaXzyuorWbfh-Xr9WIAv0Mcg",
+      "key": "01d16d66081d9bcd83315ed2e42e1613",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/01d16d66081d9bcd83315ed2e42e1613"
+    },
+    {
+      "hash": "JE2QMW8sJlllV-x0_b_3vhM35tXz48Y-lRsF4xWaWHQ",
+      "key": "009d11aca60de25b936de71e9f304c2d",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/009d11aca60de25b936de71e9f304c2d"
+    },
+    {
+      "hash": "BYjQXx68JIZlo-TmVuwWJVLhgXRq1i5naKn53eWi8tA",
+      "key": "37f47494a4f5a6601bed84990280ff26",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/37f47494a4f5a6601bed84990280ff26"
+    },
+    {
+      "hash": "I4TvEEX89FQYCEeM8wgFXVJxbLSuYb-3CcIjasGZbug",
+      "key": "efb9ddecec895fd9f9ae251c742e5921",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/efb9ddecec895fd9f9ae251c742e5921"
+    },
+    {
+      "hash": "db-BrsZ__K6cAcsU9su-PA-lKA1ICbsofme-5OOTZk4",
+      "key": "2d6f6bcb58bfca7d1570dcba6c64fdb9",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/2d6f6bcb58bfca7d1570dcba6c64fdb9"
+    },
+    {
+      "hash": "3zjJlzzkexygxl8wJJawTZuJz-FaM_lBJy0cpDzed9Y",
+      "key": "1bb272beca41774ceed7d8f69130d1d2",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/1bb272beca41774ceed7d8f69130d1d2"
+    },
+    {
+      "hash": "R0n8N9rUW4IB6gO7DcaMQWytn1uawXTlxsSp4EjxB8E",
+      "key": "ad64c798f3e5ce0917b78e6f1d59f3e7",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/ad64c798f3e5ce0917b78e6f1d59f3e7"
+    },
+    {
+      "hash": "j6PIlf9GlNszlA82VLNrlHTUyIGCqvZNnaIqp9aOqNQ",
+      "key": "4542bd4aac17bc548eb2727847d50932",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/4542bd4aac17bc548eb2727847d50932"
+    },
+    {
+      "hash": "jO2F1TTHs69GWTV8uab8RydmdsmFmpXCLn8fVu7yWDw",
+      "key": "b69306bd8484e26a8258b1e4585b0473",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/b69306bd8484e26a8258b1e4585b0473"
+    },
+    {
+      "hash": "bTAq5PwSmdnVz8Pk9JqglY6C0O-pZeIaIPAyAag9Zng",
+      "key": "31fe26f4020e3cd80c1e35a2abeb9ef2",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/31fe26f4020e3cd80c1e35a2abeb9ef2"
+    },
+    {
+      "hash": "TU2YNCAHeR5fIu3dfUXhVwRUZK6n1k03vCt4nHuNCg0",
+      "key": "a1330fd8b8d003620fdea4ce5885c0d8",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/a1330fd8b8d003620fdea4ce5885c0d8"
+    },
+    {
+      "hash": "X6ADLzqz2qxphXZB9tJsem9HGOaUSXBb5uhhEJy0hf0",
+      "key": "a3d8dcdcdf613da151a5a9c1467425c8",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/a3d8dcdcdf613da151a5a9c1467425c8"
+    },
+    {
+      "hash": "r-Bm5lL1VWiHWpf6IAB_sTENGfRBA-rW8-3Uf9iky6w",
+      "key": "de3b70cd4b981e241a2516a2a675dbc5",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/de3b70cd4b981e241a2516a2a675dbc5"
+    },
+    {
+      "hash": "yFj0o3erY39_Vh5e-4_wYFFjuau0Gq6bTfvU3rJypAw",
+      "key": "e19327ad4b94131eb6809889fd2538a7",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/e19327ad4b94131eb6809889fd2538a7"
+    },
+    {
+      "hash": "RqaPpTC9NwOWFe9cGSvgZgb932E5lYOKWF4hyIfuZXI",
+      "key": "c1716b9921a503e06fac0aabd148a87e",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/c1716b9921a503e06fac0aabd148a87e"
+    },
+    {
+      "hash": "TtCoLFwlGXR2wApUxIUzUTKGvmc5UXRXBZAXEXpe7xc",
+      "key": "e85feee60ef11306f4ee4021bff35d9e",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/e85feee60ef11306f4ee4021bff35d9e"
+    },
+    {
+      "hash": "AZYZxxwhyJONxA7QJXXiu_E3RubkoNImyivXEoMt7yI",
+      "key": "f6b71d06f689fe9f8186237ac487a332",
+      "fileExtension": ".webp",
+      "contentType": "image/webp",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/f6b71d06f689fe9f8186237ac487a332"
+    },
+    {
+      "hash": "Q_z_irbADBojlwRmAFB2V7LOOnHZYUI0x9OxGwowVhg",
+      "key": "72f6d73d67941488f9ce91953482280b",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/72f6d73d67941488f9ce91953482280b"
+    },
+    {
+      "hash": "ujky7ElaZiXIC_qxcPWaNAe4CvBMt2-0rcBA6N5LsYQ",
+      "key": "657c2dc972c64a4b2cd07dc7cbb72b75",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/657c2dc972c64a4b2cd07dc7cbb72b75"
+    },
+    {
+      "hash": "zQfqlQ_GcA6cblckuAx3f6p2OPbmPC5ghVU5QvR2VoA",
+      "key": "c4cd2bb759ee68f6b2015ce91180ef3d",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/c4cd2bb759ee68f6b2015ce91180ef3d"
+    },
+    {
+      "hash": "eYSTRdzlZzhrCFvSt37U0Q715KVPsp5iFPOZepwJul0",
+      "key": "a36ce16440160564d89ca00b2d983a2a",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/a36ce16440160564d89ca00b2d983a2a"
+    },
+    {
+      "hash": "XFaf8Uyszlf3JrPdFVrJu4sDu_i03fNzPyT2M4QyiZI",
+      "key": "6bb8726ab257ee35a90b66dcb0c09868",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/6bb8726ab257ee35a90b66dcb0c09868"
+    },
+    {
+      "hash": "aQ9-XTwfOBiuzK0Pc5IoKcr406W6MjgdtFjD67WXOFc",
+      "key": "5cbf23007ff3c24ca2c0f076f424be4a",
+      "fileExtension": ".ttf",
+      "contentType": "font/ttf",
+      "url": "https://raw.githubusercontent.com/ingenious-builder/aruu/ota/ios/azyr-job-0.1.0/assets/5cbf23007ff3c24ca2c0f076f424be4a"
+    }
+  ],
+  "metadata": {},
+  "extra": {
+    "expoClient": {
+      "name": "Azyr Job",
+      "slug": "azyr-job",
+      "scheme": "azyrjob",
+      "version": "0.1.0",
+      "orientation": "portrait",
+      "icon": "./assets/icon.png",
+      "userInterfaceStyle": "automatic",
+      "backgroundColor": "#FAF5EC",
+      "ios": {
+        "supportsTablet": false,
+        "bundleIdentifier": "kg.azyr.job",
+        "buildNumber": "1",
+        "infoPlist": {
+          "ITSAppUsesNonExemptEncryption": false,
+          "CFBundleDevelopmentRegion": "ru",
+          "LSApplicationQueriesSchemes": [
+            "dgis"
+          ],
+          "NSCameraUsageDescription": "Камера сканирует коды товаров, ячеек и пакетов и снимает заказ, оставленный у двери.",
+          "NSLocationWhenInUseUsageDescription": "Пока вы везёте заказ и приложение открыто, покупатель видит на карте, где вы."
+        }
+      },
+      "android": {
+        "package": "kg.azyr.job",
+        "versionCode": 1,
+        "adaptiveIcon": {
+          "backgroundColor": "#141012",
+          "foregroundImage": "./assets/adaptive-icon.png"
+        },
+        "permissions": [
+          "android.permission.CAMERA",
+          "android.permission.ACCESS_COARSE_LOCATION",
+          "android.permission.ACCESS_FINE_LOCATION"
+        ]
+      },
+      "web": {
+        "bundler": "metro",
+        "output": "single",
+        "favicon": "./assets/favicon.png",
+        "name": "Azyr Job",
+        "shortName": "Azyr Job",
+        "themeColor": "#141012",
+        "backgroundColor": "#FAF5EC"
+      },
+      "plugins": [
+        [
+          "expo-router",
+          {
+            "asyncRoutes": false
+          }
+        ],
+        "expo-font",
+        [
+          "expo-secure-store",
+          {
+            "configureAndroidBackup": true,
+            "faceIDPermission": false
+          }
+        ],
+        [
+          "expo-camera",
+          {
+            "cameraPermission": "Камера сканирует коды товаров, ячеек и пакетов и снимает заказ, оставленный у двери.",
+            "microphonePermission": false,
+            "recordAudioAndroid": false,
+            "barcodeScannerEnabled": true
+          }
+        ],
+        [
+          "expo-location",
+          {
+            "locationWhenInUsePermission": "Пока вы везёте заказ и приложение открыто, покупатель видит на карте, где вы.",
+            "locationAlwaysAndWhenInUsePermission": false,
+            "locationAlwaysPermission": false,
+            "isIosBackgroundLocationEnabled": false,
+            "isAndroidBackgroundLocationEnabled": false
+          }
+        ],
+        "expo-updates",
+        [
+          "expo-splash-screen",
+          {
+            "image": "./assets/splash-blank.png",
+            "backgroundColor": "#FAF5EC",
+            "imageWidth": 220,
+            "resizeMode": "contain",
+            "dark": {
+              "image": "./assets/splash-blank.png",
+              "backgroundColor": "#0F0C0C"
+            }
+          }
+        ]
+      ],
+      "experiments": {
+        "typedRoutes": false
+      },
+      "updates": {
+        "url": "https://mugzpapozmuryzkfqldr.supabase.co/functions/v1/aruu-ota",
+        "enabled": true,
+        "checkAutomatically": "ON_LOAD",
+        "fallbackToCacheTimeout": 0
+      },
+      "sdkVersion": "58.0.0",
+      "platforms": [
+        "ios",
+        "android",
+        "web"
+      ],
+      "runtimeVersion": "azyr-job-0.1.0",
+      "extra": {
+        "router": {
+          "asyncRoutes": false
+        }
+      }
+    },
+    "azyr": {
+      "message": "Владелец и управляющий видят сводку: заказы, деньги, лавки",
+      "version": "0.1.0",
+      "publishedAt": "2026-12-20T01:06:38.047Z"
+    }
+  }
+}
